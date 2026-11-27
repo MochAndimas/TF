@@ -13,7 +13,7 @@ from streamlit_app.functions.metrics import _render_metric_with_growth, _campaig
 from streamlit_app.page.campaign_components.common import PAGE_STYLE
 from streamlit_app.page.ois_components.analysis import LABELS, frame, totals
 from streamlit_app.page.ois_components import charts
-from streamlit_app.page.ois_components.registrations import show_register_revenue
+from streamlit_app.page.ois_components.registrations import show_register_revenue, prepare
 
 
 def render_period_filter():
@@ -55,13 +55,15 @@ async def show_ois_page(host: str) -> None:
     dates = render_period_filter()
     if dates is None:
         return
-    new_users = await show_performance(host, dates)
+    registration_result = await fetch_api_result(st=st, host=host, uri="ois/registrations", params={
+        "start_date": dates[0].isoformat(), "end_date": dates[1].isoformat()})
+    new_users = await show_performance(host, dates, registration_result=registration_result)
     st.divider()
     st.markdown("## Register & Revenue")
-    await show_register_revenue(host, dates, new_users=new_users)
+    await show_register_revenue(host, dates, new_users=new_users, registration_result=registration_result)
 
 
-async def show_performance(host: str, dates) -> float | None:
+async def show_performance(host: str, dates, *, registration_result=None) -> float | None:
     with st.spinner("Loading OIS analytics..."):
         result = await fetch_api_result(st=st, host=host, uri="ois/analytics", params={
             "start_date": dates[0].isoformat(), "end_date": dates[1].isoformat()})
@@ -102,12 +104,40 @@ async def show_performance(host: str, dates) -> float | None:
     st.markdown("## OIS Overview")
     now, before = totals(current), totals(previous)
     summary = {"previous_period": {"start_date": data["previous_start"], "end_date": data["previous_end"]}}
-    specs = ["new_users", "active_users", "engaged_sessions"]
-    for column, field in zip(st.columns(3, gap="small"), specs):
-        change = (now[field] / before[field] - 1) * 100 if before[field] else None
+    if registration_result is None:
+        registration_result = await fetch_api_result(st=st, host=host, uri="ois/registrations", params={
+            "start_date": dates[0].isoformat(), "end_date": dates[1].isoformat()})
+    registers = previous_registers = None
+    if registration_result.ok:
+        def register_count(rows):
+            records = prepare(rows)
+            for acquisition_field, register_field in (
+                ("first_user_source", "utm_source"),
+                ("first_user_medium", "utm_medium"),
+                ("first_user_campaign_name", "utm_campaign"),
+            ):
+                selected = selections.get(acquisition_field, [])
+                if selected:
+                    records = records[records[register_field].isin(selected)]
+            return int(records.tf_id.nunique())
+        registers = register_count(registration_result.data["current_rows"])
+        previous_registers = register_count(registration_result.data["previous_rows"])
+    else:
+        st.warning("Register metrics are unavailable. " + (registration_result.message or "Unable to load OIS registrations."))
+    conversion = registers / now["new_users"] * 100 if registers is not None and now["new_users"] else None
+    previous_conversion = previous_registers / before["new_users"] * 100 if previous_registers is not None and before["new_users"] else None
+    specs = [
+        ("New users", now["new_users"], before["new_users"], False, None),
+        ("Register", registers, previous_registers, False, None),
+        ("New User to Register (%)", conversion, previous_conversion, True, None),
+        (LABELS["engaged_sessions"], now["engaged_sessions"], before["engaged_sessions"], False, None),
+    ]
+    for column, (label, value, baseline, percentage, help_text) in zip(st.columns(4, gap="small"), specs):
+        change = (value / baseline - 1) * 100 if value is not None and baseline else None
+        display = "—" if value is None else (f"{value:.2f}%" if percentage else _campaign_format_number(value))
         with column, st.container(border=True):
-            _render_metric_with_growth(st, LABELS[field], _campaign_format_number(now[field]),
-                                       delta=_campaign_format_growth(change, summary))
+            _render_metric_with_growth(st, label, display,
+                                       delta=_campaign_format_growth(change, summary), help=help_text)
     st.markdown("## Acquisition Performance")
     with st.container(border=True):
         field = st.selectbox("Performance Metric", ["new_users", "engaged_sessions"],

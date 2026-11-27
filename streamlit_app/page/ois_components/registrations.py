@@ -53,10 +53,12 @@ async def chart(figure, key, compare):
         await compare.render(figure, width="stretch", key=key)
 
 
-async def show_register_revenue(host, dates, *, new_users=None):
+async def show_register_revenue(host, dates, *, new_users=None, registration_result=None):
     with st.spinner("Loading OIS register & revenue..."):
-        result = await fetch_api_result(st=st, host=host, uri="ois/registrations", params={
-            "start_date": dates[0].isoformat(), "end_date": dates[1].isoformat()})
+        result = registration_result
+        if result is None:
+            result = await fetch_api_result(st=st, host=host, uri="ois/registrations", params={
+                "start_date": dates[0].isoformat(), "end_date": dates[1].isoformat()})
     if not result.ok:
         st.error(result.message or "Unable to load register & revenue.")
         return

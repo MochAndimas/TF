@@ -72,17 +72,17 @@ async def show_overview_management_page(host: str) -> None:
             comparison = await comparison_rows(host, dates, "all_deposit", ("daily_all_deposit",))
             _render_amount_qty_chart(result.data["daily_all_deposit"], "Daily All Deposit", comparison, dates)
 
+    with st.container(border=True, key="management_section_first_deposit"):
+        _render_first_deposit(result.data)
+        await _render_first_deposit_chart(result.data["daily_first_deposit"], host, dates)
+        _render_first_deposit_breakdown(result.data)
+
     with st.container(border=True, key="management_section_all_subscription"):
         st.markdown('<div class="metric-section-title">All Subscription</div>', unsafe_allow_html=True)
         _render_amount_qty_cards(result.data, "all_subscription", "Total Subscription", "Average Subscription")
         with st.container(border=True):
             comparison = await comparison_rows(host, dates, "all_subscription", ("daily_all_subscription",))
             _render_amount_qty_chart(result.data["daily_all_subscription"], "Daily All Subscription", comparison, dates)
-
-    with st.container(border=True, key="management_section_first_deposit"):
-        _render_first_deposit(result.data)
-        await _render_first_deposit_chart(result.data["daily_first_deposit"], host, dates)
-        _render_first_deposit_breakdown(result.data)
 
     with st.container(border=True, key="management_section_first_subscription"):
         st.markdown('<div class="metric-section-title">First Subscription</div>', unsafe_allow_html=True)
