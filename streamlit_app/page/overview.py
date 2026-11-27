@@ -480,9 +480,11 @@ async def show_overview_page(host: str) -> None:
             key="overview_cost_to_revenue_type",
         )
     selected_cost_to_revenue = cost_to_revenue_options[selected_cost_to_revenue_label]
-    cost_to_revenue_modes = leads_data.get("cost_to_revenue_modes", {})
+    revenue_compare = ChartComparison(host, selected_dates, "overview_cost_revenue", "overview/leads-acquisition", leads_data).for_section("cost_revenue")
+    revenue_data = await revenue_compare.metrics_payload()
+    cost_to_revenue_modes = revenue_data.get("cost_to_revenue_modes", {})
     selected_cost_to_revenue_payload = cost_to_revenue_modes.get(selected_cost_to_revenue["key"], {})
-    selected_cost_to_revenue_metrics = selected_cost_to_revenue_payload.get("metrics_with_growth") or leads_data.get("metrics_with_growth", {})
+    selected_cost_to_revenue_metrics = selected_cost_to_revenue_payload.get("metrics_with_growth") or revenue_data.get("metrics_with_growth", {})
     render_overview_cost_to_revenue_metric_cards(
         st,
         selected_cost_to_revenue_metrics,
@@ -491,8 +493,8 @@ async def show_overview_page(host: str) -> None:
         revenue_label=selected_cost_to_revenue["revenue_label"],
     )
 
-    cost_to_revenue_rows = (selected_cost_to_revenue_payload.get("chart") or leads_data.get("cost_to_revenue_chart", {})).get("rows", [])
-    compare = ChartComparison(host, selected_dates, "overview_cost_revenue", "overview/leads-acquisition", leads_data)
+    cost_to_revenue_rows = (selected_cost_to_revenue_payload.get("chart") or revenue_data.get("cost_to_revenue_chart", {})).get("rows", [])
+    compare = revenue_compare
     def comparison_revenue_rows(data):
         return (data.get("cost_to_revenue_modes", {}).get(selected_cost_to_revenue["key"], {}).get("chart")
                 or data.get("cost_to_revenue_chart", {})).get("rows", [])

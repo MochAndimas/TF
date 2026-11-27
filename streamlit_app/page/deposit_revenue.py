@@ -153,6 +153,9 @@ async def render_report_with_comparison(data, compare):
     if not data.get('daily_rows'):
         st.info('No deposit data for this period. Run All Depo from Update Data to populate this report.')
         return
+    default_data = data
+    compare = compare.for_section('overview')
+    data = await compare.metrics_payload()
     totals = data['current_period']['metrics']
     st.markdown('## Deposit Overview')
     card_rows = [
@@ -181,6 +184,8 @@ async def render_report_with_comparison(data, compare):
     ]:
         with col, st.container(border=True):
             await compare.render(compare.figure(lambda data, dates: trend_figure(daily_frame(data), fields, title, amount=amount)), width='stretch')
+    data = default_data
+    totals = data['current_period']['metrics']
     st.markdown('## Closing Method')
     closing_cards = [
         [

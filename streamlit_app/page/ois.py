@@ -56,11 +56,11 @@ async def show_ois_page(host: str) -> None:
     if dates is None:
         return
     registration_result = await fetch_api_result(st=st, host=host, uri="ois/registrations", params={
-        "start_date": dates[0].isoformat(), "end_date": dates[1].isoformat()})
+        "start_date": dates[0].isoformat(), "end_date": dates[1].isoformat()}, growth_scope="ois/analytics")
     new_users = await show_performance(host, dates, registration_result=registration_result)
     st.divider()
     st.markdown("## Register & Revenue")
-    await show_register_revenue(host, dates, new_users=new_users, registration_result=registration_result)
+    await show_register_revenue(host, dates, new_users=new_users)
 
 
 async def show_performance(host: str, dates, *, registration_result=None) -> float | None:
@@ -106,7 +106,7 @@ async def show_performance(host: str, dates, *, registration_result=None) -> flo
     summary = {"previous_period": {"start_date": data["previous_start"], "end_date": data["previous_end"]}}
     if registration_result is None:
         registration_result = await fetch_api_result(st=st, host=host, uri="ois/registrations", params={
-            "start_date": dates[0].isoformat(), "end_date": dates[1].isoformat()})
+            "start_date": dates[0].isoformat(), "end_date": dates[1].isoformat()}, growth_scope="ois/analytics")
     registers = previous_registers = None
     if registration_result.ok:
         def register_count(rows):

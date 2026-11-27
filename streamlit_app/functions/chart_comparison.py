@@ -12,11 +12,14 @@ from streamlit_app.functions.api import fetch_api_result
 from app.utils.period_comparison import previous_period_range
 
 
-def comparison_period(dates, key):
+def comparison_period(dates, key, *, growth_scope=None):
     """Render independent controls and resolve an inclusive comparison window."""
-    if not st.toggle("Compare", key=f"{key}_compare"):
+    from streamlit_app.functions.comparison import update_chart_growth
+    callback = dict(on_change=update_chart_growth,
+                    args=(key, tuple(dates), str(st.query_params.get("page", "")), growth_scope))
+    if not st.toggle("Compare", key=f"{key}_compare", **callback):
         return None
-    mode = st.selectbox("Compare with", ["Previous period", "Previous year", "Custom"], key=f"{key}_compare_mode")
+    mode = st.selectbox("Compare with", ["Previous period", "Previous year", "Custom"], key=f"{key}_compare_mode", **callback)
     start, end = dates
     length = (end - start).days + 1
     if mode == "Previous period":
@@ -31,6 +34,7 @@ def comparison_period(dates, key):
             "Comparison date range",
             value=(start - timedelta(days=length), start - timedelta(days=1)),
             key=f"{key}_compare_dates",
+            **callback,
         )
         if len(selected) != 2 or selected[0] > selected[1]:
             st.warning("Select a valid comparison date range.")
@@ -152,10 +156,33 @@ def _find_path(tree, target, path=()):
 class ChartComparison:
     """Fetch a comparison payload once per period and rebuild each chart normally."""
 
-    def __init__(self, host, dates, page, uri, payload, params=None):
+    def __init__(self, host, dates, page, uri, payload, params=None, *, growth_scope=None):
         self.host, self.dates, self.page = host, dates, page
         self.uri, self.payload, self.params = uri, payload, params or {}
         self._payloads = {}
+        self.growth_scope = growth_scope or uri
+
+    def for_section(self, section):
+        """Create an isolated metrics/chart group while keeping the source payload."""
+        return ChartComparison(self.host, self.dates, self.page + "_" + section,
+                               self.uri, self.payload, self.params,
+                               growth_scope=f"{self.uri}:{section}")
+
+    async def metrics_payload(self):
+        """Reload this section's metrics only when its comparison is enabled."""
+        from streamlit_app.functions.comparison import active_chart_comparison
+        if self.host is None or active_chart_comparison(self.dates, self.growth_scope) is None:
+            return self.payload
+        result = await fetch_api_result(
+            st=st, host=self.host, uri=self.uri,
+            params={**self.params, "start_date": self.dates[0].isoformat(),
+                    "end_date": self.dates[1].isoformat()},
+            growth_scope=self.growth_scope,
+        )
+        if not result.ok:
+            st.error(result.message or "Could not load the section's comparison metrics.")
+            return self.payload
+        return result.data
 
     def figure(self, builder):
         """Build current and comparison figures with the same transforms."""
@@ -183,13 +210,14 @@ class ChartComparison:
             path = _find_path(self.payload, source) if source is not None else None
             if path is None:
                 raise ValueError(f"A comparison builder is required for {self.page}: {title}")
-        period = comparison_period(self.dates, widget_key)
+        period = comparison_period(self.dates, widget_key, growth_scope=self.growth_scope)
         if period is not None:
             cache_key = (period, self.uri, json.dumps(self.params, sort_keys=True))
             if cache_key not in self._payloads:
                 result = await fetch_api_result(
                     st=st, host=self.host, uri=self.uri,
                     params={**self.params, "start_date": period[0].isoformat(), "end_date": period[1].isoformat()},
+                    use_chart_growth=False,
                 )
                 self._payloads[cache_key] = result
             result = self._payloads[cache_key]

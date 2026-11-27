@@ -28,8 +28,8 @@ async def fetch_ois_payload(session: AsyncSession, start_date: date, end_date: d
         return {name: value.isoformat() if isinstance(value := getattr(row, name), date) else value
                 for name in columns}
     return {
-        "current_rows": [serialize(row) for row in rows if row.date >= start_date],
-        "previous_rows": [serialize(row) for row in rows if row.date < start_date],
+        "current_rows": [serialize(row) for row in rows if start_date <= row.date <= end_date],
+        "previous_rows": [serialize(row) for row in rows if previous_start <= row.date <= previous_end],
         "previous_start": previous_start.isoformat(),
         "previous_end": previous_end.isoformat(),
     }
@@ -54,11 +54,14 @@ async def fetch_ois_registrations(session: AsyncSession, start_date: date, end_d
     for record in result.mappings():
         serialized = {field: value.isoformat() if isinstance(value, date) else value
                       for field, value in record.items()}
-        if record["registration_date"] >= start_date:
+        if start_date <= record["registration_date"] <= end_date:
             contacts.append({field: serialized[field] for field in (
                 "tf_id", "email", "phone", "username", "tgl_regis", "utm_source", "utm_medium", "utm_campaign")})
         for field in ("email", "phone", "username"):
             serialized.pop(field)
-        (current if record["registration_date"] >= start_date else previous).append(serialized)
+        if start_date <= record["registration_date"] <= end_date:
+            current.append(serialized)
+        if previous_start <= record["registration_date"] <= previous_end:
+            previous.append(serialized)
     return {"current_rows": current, "previous_rows": previous, "contact_rows": contacts,
             "previous_start": previous_start.isoformat(), "previous_end": previous_end.isoformat()}

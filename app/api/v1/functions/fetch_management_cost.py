@@ -20,7 +20,7 @@ async def fetch_management_cost(
     deposit_rows,
     subscription_rows,
 ) -> dict:
-    start, end = previous[0], current[1]
+    start, end = min(previous[0], current[0]), max(previous[1], current[1])
     ads = defaultdict(Decimal)
     for model, cost in (
         (GoogleAds, GoogleAds.cost),

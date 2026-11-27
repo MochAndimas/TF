@@ -935,7 +935,12 @@ async def show_instagram_page(host: str) -> None:
     hashtag_df = _hashtag_dataframe(payload.get("hashtag_rows", []))
     best_time = payload.get("best_time", {})
     best_time_df = _best_time_dataframe(best_time.get("rows", []) if isinstance(best_time, dict) else [])
-    await render_revenue_with_comparison(payload.get("revenue"), compare)
+    base_compare = compare
+    revenue_compare = base_compare.for_section("revenue")
+    revenue_payload = await revenue_compare.metrics_payload()
+    await render_revenue_with_comparison(revenue_payload.get("revenue"), revenue_compare)
+    compare = base_compare.for_section("account")
+    payload = await compare.metrics_payload()
     st.markdown("## Account insights")
     _render_metrics(payload.get("metrics", {}))
 
@@ -956,6 +961,8 @@ async def show_instagram_page(host: str) -> None:
     with st.container(border=True):
         _render_daily_table(df)
 
+    compare = base_compare.for_section("media")
+    payload = await compare.metrics_payload()
     st.markdown("## Media Insights")
     _render_media_metrics(payload.get("media_summary", {}))
 
@@ -976,6 +983,9 @@ async def show_instagram_page(host: str) -> None:
     with st.container(border=True):
         _render_media_table(media_df)
 
+    compare = base_compare.for_section("best_time")
+    payload = await compare.metrics_payload()
+    best_time = payload.get("best_time", {})
     st.markdown("## Best Time to Post")
     _render_best_time_metrics(best_time if isinstance(best_time, dict) else {})
 
@@ -987,6 +997,7 @@ async def show_instagram_page(host: str) -> None:
     with st.container(border=True):
         _render_best_time_table(best_time_df)
 
+    compare = base_compare.for_section("hashtags")
     st.markdown("## Hashtag Insights")
     hashtag_figure = compare.figure(lambda data, dates: _build_hashtag_figure(_hashtag_dataframe(data.get("hashtag_rows", []))))
     hashtag_figure.update_layout(height=430)

@@ -62,12 +62,21 @@ async def fetch_api_result(
     params=None,
     method: str = "GET",
     json_payload: dict | None = None,
+    growth_scope: str | None = None,
+    use_chart_growth: bool = True,
 ) -> ApiClientResult:
     """Fetch a protected API endpoint and return a stable result wrapper."""
     st_module = st if st is not None else stlib
     if params and "start_date" in params and "end_date" in params:
         params = dict(params)
         params.setdefault("comparison", st_module.session_state.get("analytics_comparison", "previous_period"))
+        from streamlit_app.functions.comparison import active_chart_comparison
+        from datetime import date
+        selected = active_chart_comparison((date.fromisoformat(str(params["start_date"])),
+                                            date.fromisoformat(str(params["end_date"]))), scope=growth_scope or uri) if use_chart_growth else None
+        if selected:
+            params["comparison_start"] = selected["period"][0].isoformat()
+            params["comparison_end"] = selected["period"][1].isoformat()
     try:
         access_token = get_access_token()
         if not access_token:

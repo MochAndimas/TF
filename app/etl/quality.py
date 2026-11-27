@@ -296,12 +296,13 @@ def validate_youtube_daily_insight_dataframe(df: pd.DataFrame) -> None:
             f"DQ failed: YouTube daily insight data has {int(invalid_dates)} rows with invalid dates."
         )
 
+    # YouTube can return negative daily likes after removals/corrections.
+    # Preserve this signed API value; other activity counts stay nonnegative.
     nonnegative_columns = [
         "views",
         "watch_hours",
         "subscribers_gained",
         "subscribers_lost",
-        "likes",
         "comments",
         "shares",
         "average_view_duration",

@@ -9,7 +9,8 @@ from streamlit_app.functions.chart_comparison import comparison_period
 
 
 async def comparison_rows(host, dates, key, path):
-    period = comparison_period(dates, key)
+    section = "cost_to_revenue" if key.startswith("cost_revenue_") else key
+    period = comparison_period(dates, key, growth_scope=f"management:{section}")
     if period is None:
         return None
     first, last = period
@@ -20,6 +21,7 @@ async def comparison_rows(host, dates, key, path):
         result = await fetch_api_result(
             st=st, host=host, uri="deposit-revenue/register-total",
             params={"start_date": first.isoformat(), "end_date": last.isoformat()},
+            use_chart_growth=False,
         )
         if not result.ok:
             st.error(result.message or "Could not load comparison data.")

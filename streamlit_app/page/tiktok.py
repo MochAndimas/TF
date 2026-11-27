@@ -444,7 +444,12 @@ async def show_tiktok_page(host: str) -> None:
     media_daily_df = _media_daily_dataframe(payload.get("media_daily_rows", []))
     media_df = _media_dataframe(payload.get("media_rows", []))
 
-    await render_revenue_with_comparison(payload.get("revenue"), compare)
+    base_compare = compare
+    revenue_compare = base_compare.for_section("revenue")
+    revenue_payload = await revenue_compare.metrics_payload()
+    await render_revenue_with_comparison(revenue_payload.get("revenue"), revenue_compare)
+    compare = base_compare.for_section("account")
+    payload = await compare.metrics_payload()
     st.markdown("## Account insights")
     _render_metrics(payload.get("metrics", {}))
     followers_figure = compare.figure(lambda data, dates: _build_followers_figure(_daily_dataframe(data.get("daily_rows", []))))
@@ -458,6 +463,8 @@ async def show_tiktok_page(host: str) -> None:
     with st.container(border=True):
         _render_daily_table(daily_df)
 
+    compare = base_compare.for_section("media")
+    payload = await compare.metrics_payload()
     st.markdown("## Media Insights")
     _render_media_metrics(payload.get("media_summary", {}))
     media_daily_figure = compare.figure(lambda data, dates: _build_media_daily_figure(_media_daily_dataframe(data.get("media_daily_rows", []))))

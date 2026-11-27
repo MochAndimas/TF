@@ -121,7 +121,10 @@ async def fetch_register_total(session: AsyncSession, start_date: date, end_date
     )
     current_days, previous_days = [], []
     for row in daily_deposits:
-        (current_days if row.date >= start_date else previous_days).append(row)
+        if start_date <= row.date <= end_date:
+            current_days.append(row)
+        if previous_start <= row.date <= previous_end:
+            previous_days.append(row)
     payload["daily_register"] = [
         {"date": row.date.isoformat(), "total_register": row.register_qty} for row in current_days
     ]
@@ -144,7 +147,10 @@ async def fetch_register_total(session: AsyncSession, start_date: date, end_date
     ))
     current_ads, previous_ads = [], []
     for row in await session.execute(ads_deposits):
-        (current_ads if row.tanggal_regis >= start_date else previous_ads).append(row)
+        if start_date <= row.tanggal_regis <= end_date:
+            current_ads.append(row)
+        if previous_start <= row.tanggal_regis <= previous_end:
+            previous_ads.append(row)
     ads_current = _ads_first_deposit_metrics(current_ads)
     ads_previous = _ads_first_deposit_metrics(previous_ads)
     payload["ads_first_deposit"] = _deposit_with_growth(ads_current, ads_previous)
@@ -188,9 +194,12 @@ async def fetch_register_total(session: AsyncSession, start_date: date, end_date
         )
         current_rows, previous_rows = [], []
         for row in rows.mappings():
-            (current_rows if row["date"] >= start_date else previous_rows).append(row)
+            if start_date <= row["date"] <= end_date:
+                current_rows.append(row)
+            if previous_start <= row["date"] <= previous_end:
+                previous_rows.append(row)
         if key != "first_subscription":
-            revenue_rows[key] = current_rows + previous_rows
+            revenue_rows[key] = list({row["date"]: row for row in current_rows + previous_rows}.values())
         current_metrics = _summarize_daily_amount_qty(current_rows)
         previous_metrics = _summarize_daily_amount_qty(previous_rows)
         payload[key] = _deposit_with_growth(current_metrics, previous_metrics)
@@ -293,7 +302,7 @@ async def fetch_deposit_revenue_payload(session: AsyncSession, start_date: date,
     previous_start, previous_end = previous_period_range(start_date, end_date)
     by_date = {}
     for model, fields in ((AllDepo, ALL_FIELDS), (FirstDepo, FIRST_FIELDS)):
-        result = await session.execute(select(model).where(model.date.between(previous_start, end_date)).order_by(model.date))
+        result = await session.execute(select(model).where((model.date.between(start_date, end_date) | model.date.between(previous_start, previous_end))).order_by(model.date))
         for record in result.scalars():
             row = by_date.setdefault(record.date, {**dict.fromkeys(FIELDS), 'date': record.date.isoformat(), 'pull_date': record.pull_date.isoformat()})
             row.update({field: getattr(record, field) for field in fields})
@@ -302,7 +311,7 @@ async def fetch_deposit_revenue_payload(session: AsyncSession, start_date: date,
     for day, row in sorted(by_date.items()):
         if start_date <= day <= end_date:
             current.append(row)
-        elif previous_start <= day <= previous_end:
+        if previous_start <= day <= previous_end:
             previous.append(row)
     totals, baseline = summarize(current), summarize(previous)
     growth = {key: growth_percentage(value, baseline[key])

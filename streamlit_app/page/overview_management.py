@@ -43,7 +43,29 @@ async def show_overview_management_page(host: str) -> None:
         st.error(result.message or "Failed to fetch the register total.")
         return
 
+    from streamlit_app.functions.comparison import active_chart_comparison
+    section_payloads = {}
+
+    async def section_data(section):
+        scope = f"management:{section}"
+        selected = active_chart_comparison(dates, scope)
+        if selected is None:
+            return result.data
+        period = selected["period"]
+        if period not in section_payloads:
+            response = await fetch_api_result(
+                st=st, host=host, uri="deposit-revenue/register-total",
+                params={"start_date": start_date.isoformat(), "end_date": end_date.isoformat()},
+                growth_scope=scope,
+            )
+            if not response.ok:
+                st.error(response.message or "Could not load section comparison metrics.")
+                return result.data
+            section_payloads[period] = response.data
+        return section_payloads[period]
+
     with st.container(border=True, key="management_section_register"):
+        data = await section_data("register")
         st.markdown('<div class="metric-section-title">Register</div>', unsafe_allow_html=True)
         cards = (
             ("Total Register", "total_register", "growth_percentage"),
@@ -52,54 +74,60 @@ async def show_overview_management_page(host: str) -> None:
             ("Organic Register", "organic_register", "organic_growth_percentage"),
         )
         for card, (label, total_key, growth_key) in zip(st.columns(len(cards), gap="small"), cards):
-            total = result.data[total_key]
-            growth = result.data[growth_key]
+            total = data[total_key]
+            growth = data[growth_key]
             with card, st.container(border=True):
                 _render_metric_with_growth(
                     st,
                     label,
                     f"{total:,}" if total is not None else "—",
-                    delta=_campaign_format_growth(growth, result.data) if growth is not None else None,
+                    delta=_campaign_format_growth(growth, data) if growth is not None else None,
                 )
 
-        await _render_daily_register(result.data["daily_register"], start_date, end_date, host)
-        _render_register_breakdown(result.data)
+        await _render_daily_register(data["daily_register"], start_date, end_date, host)
+        _render_register_breakdown(data)
 
     with st.container(border=True, key="management_section_all_deposit"):
+        data = await section_data("all_deposit")
         st.markdown('<div class="metric-section-title">All Deposit</div>', unsafe_allow_html=True)
-        _render_amount_qty_cards(result.data, "all_deposit", "Total Deposit", "Average Deposit")
+        _render_amount_qty_cards(data, "all_deposit", "Total Deposit", "Average Deposit")
         with st.container(border=True):
             comparison = await comparison_rows(host, dates, "all_deposit", ("daily_all_deposit",))
-            _render_amount_qty_chart(result.data["daily_all_deposit"], "Daily All Deposit", comparison, dates)
+            _render_amount_qty_chart(data["daily_all_deposit"], "Daily All Deposit", comparison, dates)
 
     with st.container(border=True, key="management_section_first_deposit"):
-        _render_first_deposit(result.data)
-        await _render_first_deposit_chart(result.data["daily_first_deposit"], host, dates)
-        _render_first_deposit_breakdown(result.data)
+        data = await section_data("first_deposit")
+        _render_first_deposit(data)
+        await _render_first_deposit_chart(data["daily_first_deposit"], host, dates)
+        _render_first_deposit_breakdown(data)
 
     with st.container(border=True, key="management_section_all_subscription"):
+        data = await section_data("all_subscription")
         st.markdown('<div class="metric-section-title">All Subscription</div>', unsafe_allow_html=True)
-        _render_amount_qty_cards(result.data, "all_subscription", "Total Subscription", "Average Subscription")
+        _render_amount_qty_cards(data, "all_subscription", "Total Subscription", "Average Subscription")
         with st.container(border=True):
             comparison = await comparison_rows(host, dates, "all_subscription", ("daily_all_subscription",))
-            _render_amount_qty_chart(result.data["daily_all_subscription"], "Daily All Subscription", comparison, dates)
+            _render_amount_qty_chart(data["daily_all_subscription"], "Daily All Subscription", comparison, dates)
 
     with st.container(border=True, key="management_section_first_subscription"):
+        data = await section_data("first_subscription")
         st.markdown('<div class="metric-section-title">First Subscription</div>', unsafe_allow_html=True)
-        _render_amount_qty_cards(result.data, "first_subscription", "Total First Subscription", "Average First Subscription")
+        _render_amount_qty_cards(data, "first_subscription", "Total First Subscription", "Average First Subscription")
         with st.container(border=True):
             comparison = await comparison_rows(host, dates, "first_subscription", ("daily_first_subscription",))
-            _render_amount_qty_chart(result.data["daily_first_subscription"], "Daily First Subscription", comparison, dates)
+            _render_amount_qty_chart(data["daily_first_subscription"], "Daily First Subscription", comparison, dates)
 
     with st.container(border=True, key="management_section_topup"):
+        data = await section_data("topup")
         st.markdown('<div class="metric-section-title">Topup</div>', unsafe_allow_html=True)
-        _render_amount_qty_cards(result.data, "topup", "Total Topup", "Average Topup")
+        _render_amount_qty_cards(data, "topup", "Total Topup", "Average Topup")
         with st.container(border=True):
             comparison = await comparison_rows(host, dates, "topup", ("daily_topup",))
-            _render_amount_qty_chart(result.data["daily_topup"], "Daily Topup", comparison, dates)
+            _render_amount_qty_chart(data["daily_topup"], "Daily Topup", comparison, dates)
 
     with st.container(border=True, key="management_section_cost_to_revenue"):
-        await _render_cost_to_revenue(result.data["cost_to_revenue"], host, dates)
+        data = await section_data("cost_to_revenue")
+        await _render_cost_to_revenue(data["cost_to_revenue"], host, dates)
 
 async def _render_cost_to_revenue(data: dict, host, dates) -> None:
     st.markdown('<div class="metric-section-title">Cost to Revenue</div>', unsafe_allow_html=True)

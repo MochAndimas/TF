@@ -211,10 +211,12 @@ async def render_report_with_comparison(data, compare):
         default="Subscription",
         key="subscription_view",
     ) or "Subscription"
+    compare = compare.for_section("all" if view == "Subscription" else "first")
+    section_data = await compare.metrics_payload()
     if view == "Subscription":
-        await render_all_report_with_comparison(data, compare)
+        await render_all_report_with_comparison(section_data, compare)
     else:
-        await render_first_report_with_comparison(data, compare)
+        await render_first_report_with_comparison(section_data, compare)
 
 
 async def show_subscription_page(host: str) -> None:

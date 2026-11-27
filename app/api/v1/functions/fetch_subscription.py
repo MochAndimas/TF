@@ -45,16 +45,16 @@ async def fetch_subscription_payload(session: AsyncSession, start_date: date, en
     previous_start, previous_end = previous_period_range(start_date, end_date)
     result = await session.execute(
         select(AllSubscription).where(
-            AllSubscription.date.between(previous_start, end_date)
+            (AllSubscription.date.between(start_date, end_date) | AllSubscription.date.between(previous_start, previous_end))
         ).order_by(AllSubscription.date)
     )
     current, previous = [], []
     for record in result.scalars():
         row = {field: getattr(record, field) for field in DAILY_FIELDS}
         row.update(date=record.date.isoformat(), pull_date=record.pull_date.isoformat())
-        if record.date >= start_date:
+        if start_date <= record.date <= end_date:
             current.append(row)
-        elif record.date <= previous_end:
+        if previous_start <= record.date <= previous_end:
             previous.append(row)
     current_metrics, previous_metrics = summarize(current), summarize(previous)
     growth = {}
@@ -64,14 +64,14 @@ async def fetch_subscription_payload(session: AsyncSession, start_date: date, en
             growth_percentage(current_metrics[field], baseline)
             if current and previous and current_metrics[field] is not None and baseline is not None else None
         )
-    result = await session.execute(select(FirstSubs).where(FirstSubs.date.between(previous_start, end_date)).order_by(FirstSubs.date))
+    result = await session.execute(select(FirstSubs).where((FirstSubs.date.between(start_date, end_date) | FirstSubs.date.between(previous_start, previous_end))).order_by(FirstSubs.date))
     first_current, first_previous = [], []
     for record in result.scalars():
         row = {field: getattr(record, field) for field in FIRST_FIELDS}
         row.update(date=record.date.isoformat(), pull_date=record.pull_date.isoformat())
         if start_date <= record.date <= end_date:
             first_current.append(row)
-        elif previous_start <= record.date <= previous_end:
+        if previous_start <= record.date <= previous_end:
             first_previous.append(row)
     first_metrics, first_baseline = summarize_first(first_current), summarize_first(first_previous)
     first_growth = {field: growth_percentage(first_metrics[field], first_baseline[field])
