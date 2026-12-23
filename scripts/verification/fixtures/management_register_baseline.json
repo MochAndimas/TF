@@ -1,0 +1,1082 @@
+{
+  "data": {
+    "payload": {
+      "previous_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-01"
+      },
+      "total_register": 6,
+      "growth_percentage": 100.0,
+      "ads_register": 7,
+      "ads_growth_percentage": 75.0,
+      "socmed_register": 1,
+      "socmed_growth_percentage": 0.0,
+      "socmed_first_deposit": {
+        "metrics": {
+          "amount": 20000.0,
+          "qty": 1,
+          "average": 20000.0
+        },
+        "growth_percentage": {
+          "amount": 100.0,
+          "qty": 0.0,
+          "average": 100.0
+        }
+      },
+      "organic_register": -2,
+      "organic_growth_percentage": 0.0,
+      "daily_register": [
+        {
+          "date": "2026-11-02",
+          "total_register": 6
+        }
+      ],
+      "first_deposit": {
+        "metrics": {
+          "amount": 6.0,
+          "qty": 6,
+          "average": 1.0
+        },
+        "growth_percentage": {
+          "amount": 100.0,
+          "qty": 100.0,
+          "average": 0.0
+        }
+      },
+      "register_to_first_deposit": {
+        "metrics": {
+          "rate": 1.0
+        },
+        "growth_percentage": {
+          "rate": 0.0
+        }
+      },
+      "ads_first_deposit": {
+        "metrics": {
+          "amount": 40000.0,
+          "qty": 2,
+          "average": 20000.0
+        },
+        "growth_percentage": {
+          "amount": 100.0,
+          "qty": 0.0,
+          "average": 100.0
+        }
+      },
+      "organic_first_deposit": {
+        "metrics": {
+          "amount": -59994.0,
+          "qty": 3,
+          "average": -19998.0
+        },
+        "growth_percentage": {
+          "amount": -100.0,
+          "qty": 100.0,
+          "average": null
+        }
+      },
+      "daily_first_deposit": {
+        "Total": [
+          {
+            "date": "2026-11-02",
+            "amount": 6.0,
+            "qty": 6
+          }
+        ],
+        "Ads": [
+          {
+            "date": "2026-11-02",
+            "amount": 40000.0,
+            "qty": 2
+          }
+        ],
+        "Socmed": [
+          {
+            "date": "2026-11-02",
+            "amount": 20000.0,
+            "qty": 1
+          }
+        ],
+        "Organic": [
+          {
+            "date": "2026-11-02",
+            "amount": -59994.0,
+            "qty": 3
+          }
+        ]
+      },
+      "first_subscription": {
+        "metrics": {
+          "amount": 6.0,
+          "qty": 6,
+          "average": 1.0
+        },
+        "growth_percentage": {
+          "amount": 100.0,
+          "qty": 100.0,
+          "average": 0.0
+        }
+      },
+      "daily_first_subscription": [
+        {
+          "date": "2026-11-02",
+          "amount": 6.0,
+          "qty": 6
+        }
+      ],
+      "all_deposit": {
+        "metrics": {
+          "amount": 6.0,
+          "qty": 6,
+          "average": 1.0
+        },
+        "growth_percentage": {
+          "amount": 100.0,
+          "qty": 100.0,
+          "average": 0.0
+        }
+      },
+      "topup": {
+        "metrics": {
+          "amount": 0.0,
+          "qty": 0,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": 0.0,
+          "qty": 0.0,
+          "average": null
+        }
+      },
+      "daily_topup": [
+        {
+          "date": "2026-11-02",
+          "amount": 0.0,
+          "qty": 0,
+          "average": null
+        }
+      ],
+      "daily_all_deposit": [
+        {
+          "date": "2026-11-02",
+          "amount": 6.0,
+          "qty": 6
+        }
+      ],
+      "all_subscription": {
+        "metrics": {
+          "amount": 6.0,
+          "qty": 6,
+          "average": 1.0
+        },
+        "growth_percentage": {
+          "amount": 100.0,
+          "qty": 100.0,
+          "average": 0.0
+        }
+      },
+      "daily_all_subscription": [
+        {
+          "date": "2026-11-02",
+          "amount": 6.0,
+          "qty": 6
+        }
+      ],
+      "cost_to_revenue": {
+        "current_period": {
+          "metrics": {
+            "cost_to_revenue_cost": 20.0,
+            "revenue": 12.0,
+            "cost_to_revenue_pct": 166.66666666666666
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01"
+        },
+        "growth_percentage": {
+          "cost_to_revenue_cost": 100.0,
+          "revenue": 100.0,
+          "cost_to_revenue_pct": 0.0
+        },
+        "daily_rows": [
+          {
+            "date": "2026-11-02",
+            "cost": 20.0,
+            "revenue_idr": 12.0
+          }
+        ],
+        "missing_tools_months": [
+          "2026-11-01"
+        ]
+      }
+    },
+    "queries": [
+      {
+        "sql": "SELECT count(DISTINCT CASE WHEN (adjust_register.date BETWEEN ? AND ?) THEN nullif(trim(adjust_register.tf_id), ?) END) AS count_1, count(DISTINCT CASE WHEN (adjust_register.date BETWEEN ? AND ?) THEN nullif(trim(adjust_register.tf_id), ?) END) AS count_2 FROM adjust_register WHERE (adjust_register.date BETWEEN ? AND ? OR adjust_register.date BETWEEN ? AND ?) AND nullif(lower(trim(adjust_register.source_name)), ?) != ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "",
+          "2026-11-01",
+          "2026-11-01",
+          "",
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          "",
+          "organic"
+        ]
+      },
+      {
+        "sql": "SELECT sum(CASE WHEN (first_depo.date BETWEEN ? AND ?) THEN first_depo.register_qty END) AS sum_1, sum(CASE WHEN (first_depo.date BETWEEN ? AND ?) THEN first_depo.register_qty END) AS sum_2 FROM first_depo WHERE first_depo.date BETWEEN ? AND ? OR first_depo.date BETWEEN ? AND ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT sum(CASE WHEN (daily_register.date BETWEEN ? AND ?) THEN daily_register.total_regis END) AS sum_1, sum(CASE WHEN (daily_register.date BETWEEN ? AND ?) THEN daily_register.total_regis END) AS sum_2 FROM daily_register WHERE daily_register.date BETWEEN ? AND ? OR daily_register.date BETWEEN ? AND ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT count(DISTINCT CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ?) THEN data_socmed.id END) AS count_1, count(DISTINCT CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ?) THEN data_socmed.id END) AS count_2, count(DISTINCT CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ? AND data_socmed.first_depo > ?) THEN data_socmed.id END) AS count_3, count(DISTINCT CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ? AND data_socmed.first_depo > ?) THEN data_socmed.id END) AS count_4, sum(CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ?) THEN coalesce(data_socmed.first_depo, ?) END) AS sum_1, sum(CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ?) THEN coalesce(data_socmed.first_depo, ?) END) AS sum_2 FROM data_socmed WHERE data_socmed.tgl_regis BETWEEN ? AND ? OR data_socmed.tgl_regis BETWEEN ? AND ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          "2026-11-02",
+          "2026-11-02",
+          0,
+          "2026-11-01",
+          "2026-11-01",
+          0,
+          "2026-11-02",
+          "2026-11-02",
+          0,
+          "2026-11-01",
+          "2026-11-01",
+          0,
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT data_socmed.tgl_regis, count(DISTINCT CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END) AS count_1, sum(coalesce(data_socmed.first_depo, ?)) AS sum_1 FROM data_socmed WHERE data_socmed.tgl_regis BETWEEN ? AND ? GROUP BY data_socmed.tgl_regis",
+        "parameters": [
+          0,
+          0,
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT first_depo.date, first_depo.register_qty, first_depo.first_deposit_qty, first_depo.first_deposit_amount FROM first_depo WHERE first_depo.date BETWEEN ? AND ? OR first_depo.date BETWEEN ? AND ? ORDER BY first_depo.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT data_depo.user_id, data_depo.tanggal_regis, data_depo.first_depo_date, data_depo.first_depo FROM data_depo WHERE (data_depo.tanggal_regis BETWEEN ? AND ? OR data_depo.tanggal_regis BETWEEN ? AND ?) AND data_depo.first_depo > ? UNION SELECT data_depo_ba.user_id, data_depo_ba.tanggal_regis, data_depo_ba.first_depo_date, data_depo_ba.first_depo FROM data_depo_ba WHERE (data_depo_ba.tanggal_regis BETWEEN ? AND ? OR data_depo_ba.tanggal_regis BETWEEN ? AND ?) AND data_depo_ba.first_depo > ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          0,
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          0
+        ]
+      },
+      {
+        "sql": "SELECT first_subs.date AS date, first_subs.first_subscription_qty AS qty, first_subs.first_subscription_amount AS amount FROM first_subs WHERE first_subs.date BETWEEN ? AND ? OR first_subs.date BETWEEN ? AND ? ORDER BY first_subs.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT all_depo.date AS date, all_depo.total_deposit_qty AS qty, all_depo.total_deposit_amount AS amount FROM all_depo WHERE all_depo.date BETWEEN ? AND ? OR all_depo.date BETWEEN ? AND ? ORDER BY all_depo.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT all_subscription.date AS date, all_subscription.total_subscription_qty AS qty, all_subscription.total_subscription_amount AS amount FROM all_subscription WHERE all_subscription.date BETWEEN ? AND ? OR all_subscription.date BETWEEN ? AND ? ORDER BY all_subscription.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT google_ads.date, sum(google_ads.cost) AS sum_1 FROM google_ads WHERE google_ads.date BETWEEN ? AND ? GROUP BY google_ads.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT facebook_ads.date, sum(facebook_ads.cost) AS sum_1 FROM facebook_ads WHERE facebook_ads.date BETWEEN ? AND ? GROUP BY facebook_ads.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT tiktok_ads.date, sum(tiktok_ads.cost) AS sum_1 FROM tiktok_ads WHERE tiktok_ads.date BETWEEN ? AND ? GROUP BY tiktok_ads.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT gpt_ads_daily.date, sum(gpt_ads_daily.spend) AS sum_1 FROM gpt_ads_daily WHERE gpt_ads_daily.date BETWEEN ? AND ? AND gpt_ads_daily.report_level = ? AND gpt_ads_daily.currency = ? GROUP BY gpt_ads_daily.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-02",
+          "campaign",
+          "IDR"
+        ]
+      },
+      {
+        "sql": "SELECT tools_fixed_cost.date, tools_fixed_cost.amount_idr FROM tools_fixed_cost WHERE tools_fixed_cost.date BETWEEN ? AND ?",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      }
+    ]
+  },
+  "empty": {
+    "payload": {
+      "previous_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-01"
+      },
+      "total_register": null,
+      "growth_percentage": null,
+      "ads_register": null,
+      "ads_growth_percentage": null,
+      "socmed_register": null,
+      "socmed_growth_percentage": null,
+      "socmed_first_deposit": {
+        "metrics": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        }
+      },
+      "organic_register": null,
+      "organic_growth_percentage": null,
+      "daily_register": [],
+      "first_deposit": {
+        "metrics": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        }
+      },
+      "register_to_first_deposit": {
+        "metrics": {
+          "rate": null
+        },
+        "growth_percentage": {
+          "rate": null
+        }
+      },
+      "ads_first_deposit": {
+        "metrics": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        }
+      },
+      "organic_first_deposit": {
+        "metrics": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        }
+      },
+      "daily_first_deposit": {
+        "Total": [],
+        "Ads": [],
+        "Socmed": [],
+        "Organic": []
+      },
+      "first_subscription": {
+        "metrics": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        }
+      },
+      "daily_first_subscription": [],
+      "all_deposit": {
+        "metrics": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        }
+      },
+      "topup": {
+        "metrics": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        }
+      },
+      "daily_topup": [],
+      "daily_all_deposit": [],
+      "all_subscription": {
+        "metrics": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        }
+      },
+      "daily_all_subscription": [],
+      "cost_to_revenue": {
+        "current_period": {
+          "metrics": {
+            "cost_to_revenue_cost": 0.0,
+            "revenue": 0.0,
+            "cost_to_revenue_pct": null
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01"
+        },
+        "growth_percentage": {
+          "cost_to_revenue_cost": 0.0,
+          "revenue": 0.0,
+          "cost_to_revenue_pct": null
+        },
+        "daily_rows": [
+          {
+            "date": "2026-11-02",
+            "cost": 0.0,
+            "revenue_idr": 0.0
+          }
+        ],
+        "missing_tools_months": [
+          "2026-11-01"
+        ]
+      }
+    },
+    "queries": [
+      {
+        "sql": "SELECT count(DISTINCT CASE WHEN (adjust_register.date BETWEEN ? AND ?) THEN nullif(trim(adjust_register.tf_id), ?) END) AS count_1, count(DISTINCT CASE WHEN (adjust_register.date BETWEEN ? AND ?) THEN nullif(trim(adjust_register.tf_id), ?) END) AS count_2 FROM adjust_register WHERE (adjust_register.date BETWEEN ? AND ? OR adjust_register.date BETWEEN ? AND ?) AND nullif(lower(trim(adjust_register.source_name)), ?) != ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "",
+          "2026-11-01",
+          "2026-11-01",
+          "",
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          "",
+          "organic"
+        ]
+      },
+      {
+        "sql": "SELECT sum(CASE WHEN (first_depo.date BETWEEN ? AND ?) THEN first_depo.register_qty END) AS sum_1, sum(CASE WHEN (first_depo.date BETWEEN ? AND ?) THEN first_depo.register_qty END) AS sum_2 FROM first_depo WHERE first_depo.date BETWEEN ? AND ? OR first_depo.date BETWEEN ? AND ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT sum(CASE WHEN (daily_register.date BETWEEN ? AND ?) THEN daily_register.total_regis END) AS sum_1, sum(CASE WHEN (daily_register.date BETWEEN ? AND ?) THEN daily_register.total_regis END) AS sum_2 FROM daily_register WHERE daily_register.date BETWEEN ? AND ? OR daily_register.date BETWEEN ? AND ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT count(DISTINCT CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ?) THEN data_socmed.id END) AS count_1, count(DISTINCT CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ?) THEN data_socmed.id END) AS count_2, count(DISTINCT CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ? AND data_socmed.first_depo > ?) THEN data_socmed.id END) AS count_3, count(DISTINCT CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ? AND data_socmed.first_depo > ?) THEN data_socmed.id END) AS count_4, sum(CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ?) THEN coalesce(data_socmed.first_depo, ?) END) AS sum_1, sum(CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ?) THEN coalesce(data_socmed.first_depo, ?) END) AS sum_2 FROM data_socmed WHERE data_socmed.tgl_regis BETWEEN ? AND ? OR data_socmed.tgl_regis BETWEEN ? AND ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          "2026-11-02",
+          "2026-11-02",
+          0,
+          "2026-11-01",
+          "2026-11-01",
+          0,
+          "2026-11-02",
+          "2026-11-02",
+          0,
+          "2026-11-01",
+          "2026-11-01",
+          0,
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT data_socmed.tgl_regis, count(DISTINCT CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END) AS count_1, sum(coalesce(data_socmed.first_depo, ?)) AS sum_1 FROM data_socmed WHERE data_socmed.tgl_regis BETWEEN ? AND ? GROUP BY data_socmed.tgl_regis",
+        "parameters": [
+          0,
+          0,
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT first_depo.date, first_depo.register_qty, first_depo.first_deposit_qty, first_depo.first_deposit_amount FROM first_depo WHERE first_depo.date BETWEEN ? AND ? OR first_depo.date BETWEEN ? AND ? ORDER BY first_depo.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT data_depo.user_id, data_depo.tanggal_regis, data_depo.first_depo_date, data_depo.first_depo FROM data_depo WHERE (data_depo.tanggal_regis BETWEEN ? AND ? OR data_depo.tanggal_regis BETWEEN ? AND ?) AND data_depo.first_depo > ? UNION SELECT data_depo_ba.user_id, data_depo_ba.tanggal_regis, data_depo_ba.first_depo_date, data_depo_ba.first_depo FROM data_depo_ba WHERE (data_depo_ba.tanggal_regis BETWEEN ? AND ? OR data_depo_ba.tanggal_regis BETWEEN ? AND ?) AND data_depo_ba.first_depo > ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          0,
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          0
+        ]
+      },
+      {
+        "sql": "SELECT first_subs.date AS date, first_subs.first_subscription_qty AS qty, first_subs.first_subscription_amount AS amount FROM first_subs WHERE first_subs.date BETWEEN ? AND ? OR first_subs.date BETWEEN ? AND ? ORDER BY first_subs.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT all_depo.date AS date, all_depo.total_deposit_qty AS qty, all_depo.total_deposit_amount AS amount FROM all_depo WHERE all_depo.date BETWEEN ? AND ? OR all_depo.date BETWEEN ? AND ? ORDER BY all_depo.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT all_subscription.date AS date, all_subscription.total_subscription_qty AS qty, all_subscription.total_subscription_amount AS amount FROM all_subscription WHERE all_subscription.date BETWEEN ? AND ? OR all_subscription.date BETWEEN ? AND ? ORDER BY all_subscription.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT google_ads.date, sum(google_ads.cost) AS sum_1 FROM google_ads WHERE google_ads.date BETWEEN ? AND ? GROUP BY google_ads.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT facebook_ads.date, sum(facebook_ads.cost) AS sum_1 FROM facebook_ads WHERE facebook_ads.date BETWEEN ? AND ? GROUP BY facebook_ads.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT tiktok_ads.date, sum(tiktok_ads.cost) AS sum_1 FROM tiktok_ads WHERE tiktok_ads.date BETWEEN ? AND ? GROUP BY tiktok_ads.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT gpt_ads_daily.date, sum(gpt_ads_daily.spend) AS sum_1 FROM gpt_ads_daily WHERE gpt_ads_daily.date BETWEEN ? AND ? AND gpt_ads_daily.report_level = ? AND gpt_ads_daily.currency = ? GROUP BY gpt_ads_daily.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-02",
+          "campaign",
+          "IDR"
+        ]
+      },
+      {
+        "sql": "SELECT tools_fixed_cost.date, tools_fixed_cost.amount_idr FROM tools_fixed_cost WHERE tools_fixed_cost.date BETWEEN ? AND ?",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      }
+    ]
+  },
+  "zero": {
+    "payload": {
+      "previous_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-01"
+      },
+      "total_register": 0,
+      "growth_percentage": 0.0,
+      "ads_register": 0,
+      "ads_growth_percentage": 0.0,
+      "socmed_register": 1,
+      "socmed_growth_percentage": 0.0,
+      "socmed_first_deposit": {
+        "metrics": {
+          "amount": 0.0,
+          "qty": 0,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": 0.0,
+          "qty": 0.0,
+          "average": null
+        }
+      },
+      "organic_register": -1,
+      "organic_growth_percentage": 0.0,
+      "daily_register": [
+        {
+          "date": "2026-11-02",
+          "total_register": 0
+        }
+      ],
+      "first_deposit": {
+        "metrics": {
+          "amount": 0.0,
+          "qty": 0,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": 0.0,
+          "qty": 0.0,
+          "average": null
+        }
+      },
+      "register_to_first_deposit": {
+        "metrics": {
+          "rate": null
+        },
+        "growth_percentage": {
+          "rate": null
+        }
+      },
+      "ads_first_deposit": {
+        "metrics": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": null,
+          "qty": null,
+          "average": null
+        }
+      },
+      "organic_first_deposit": {
+        "metrics": {
+          "amount": 0.0,
+          "qty": 0,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": 0.0,
+          "qty": 0.0,
+          "average": null
+        }
+      },
+      "daily_first_deposit": {
+        "Total": [
+          {
+            "date": "2026-11-02",
+            "amount": 0.0,
+            "qty": 0
+          }
+        ],
+        "Ads": [],
+        "Socmed": [
+          {
+            "date": "2026-11-02",
+            "amount": 0.0,
+            "qty": 0
+          }
+        ],
+        "Organic": [
+          {
+            "date": "2026-11-02",
+            "amount": 0.0,
+            "qty": 0
+          }
+        ]
+      },
+      "first_subscription": {
+        "metrics": {
+          "amount": 0.0,
+          "qty": 0,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": 0.0,
+          "qty": 0.0,
+          "average": null
+        }
+      },
+      "daily_first_subscription": [
+        {
+          "date": "2026-11-02",
+          "amount": 0.0,
+          "qty": 0
+        }
+      ],
+      "all_deposit": {
+        "metrics": {
+          "amount": 0.0,
+          "qty": 0,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": 0.0,
+          "qty": 0.0,
+          "average": null
+        }
+      },
+      "topup": {
+        "metrics": {
+          "amount": 0.0,
+          "qty": 0,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": 0.0,
+          "qty": 0.0,
+          "average": null
+        }
+      },
+      "daily_topup": [
+        {
+          "date": "2026-11-02",
+          "amount": 0.0,
+          "qty": 0,
+          "average": null
+        }
+      ],
+      "daily_all_deposit": [
+        {
+          "date": "2026-11-02",
+          "amount": 0.0,
+          "qty": 0
+        }
+      ],
+      "all_subscription": {
+        "metrics": {
+          "amount": 0.0,
+          "qty": 0,
+          "average": null
+        },
+        "growth_percentage": {
+          "amount": 0.0,
+          "qty": 0.0,
+          "average": null
+        }
+      },
+      "daily_all_subscription": [
+        {
+          "date": "2026-11-02",
+          "amount": 0.0,
+          "qty": 0
+        }
+      ],
+      "cost_to_revenue": {
+        "current_period": {
+          "metrics": {
+            "cost_to_revenue_cost": 20.0,
+            "revenue": 0.0,
+            "cost_to_revenue_pct": null
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01"
+        },
+        "growth_percentage": {
+          "cost_to_revenue_cost": 100.0,
+          "revenue": 0.0,
+          "cost_to_revenue_pct": null
+        },
+        "daily_rows": [
+          {
+            "date": "2026-11-02",
+            "cost": 20.0,
+            "revenue_idr": 0.0
+          }
+        ],
+        "missing_tools_months": [
+          "2026-11-01"
+        ]
+      }
+    },
+    "queries": [
+      {
+        "sql": "SELECT count(DISTINCT CASE WHEN (adjust_register.date BETWEEN ? AND ?) THEN nullif(trim(adjust_register.tf_id), ?) END) AS count_1, count(DISTINCT CASE WHEN (adjust_register.date BETWEEN ? AND ?) THEN nullif(trim(adjust_register.tf_id), ?) END) AS count_2 FROM adjust_register WHERE (adjust_register.date BETWEEN ? AND ? OR adjust_register.date BETWEEN ? AND ?) AND nullif(lower(trim(adjust_register.source_name)), ?) != ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "",
+          "2026-11-01",
+          "2026-11-01",
+          "",
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          "",
+          "organic"
+        ]
+      },
+      {
+        "sql": "SELECT sum(CASE WHEN (first_depo.date BETWEEN ? AND ?) THEN first_depo.register_qty END) AS sum_1, sum(CASE WHEN (first_depo.date BETWEEN ? AND ?) THEN first_depo.register_qty END) AS sum_2 FROM first_depo WHERE first_depo.date BETWEEN ? AND ? OR first_depo.date BETWEEN ? AND ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT sum(CASE WHEN (daily_register.date BETWEEN ? AND ?) THEN daily_register.total_regis END) AS sum_1, sum(CASE WHEN (daily_register.date BETWEEN ? AND ?) THEN daily_register.total_regis END) AS sum_2 FROM daily_register WHERE daily_register.date BETWEEN ? AND ? OR daily_register.date BETWEEN ? AND ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT count(DISTINCT CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ?) THEN data_socmed.id END) AS count_1, count(DISTINCT CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ?) THEN data_socmed.id END) AS count_2, count(DISTINCT CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ? AND data_socmed.first_depo > ?) THEN data_socmed.id END) AS count_3, count(DISTINCT CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ? AND data_socmed.first_depo > ?) THEN data_socmed.id END) AS count_4, sum(CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ?) THEN coalesce(data_socmed.first_depo, ?) END) AS sum_1, sum(CASE WHEN (data_socmed.tgl_regis BETWEEN ? AND ?) THEN coalesce(data_socmed.first_depo, ?) END) AS sum_2 FROM data_socmed WHERE data_socmed.tgl_regis BETWEEN ? AND ? OR data_socmed.tgl_regis BETWEEN ? AND ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          "2026-11-02",
+          "2026-11-02",
+          0,
+          "2026-11-01",
+          "2026-11-01",
+          0,
+          "2026-11-02",
+          "2026-11-02",
+          0,
+          "2026-11-01",
+          "2026-11-01",
+          0,
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT data_socmed.tgl_regis, count(DISTINCT CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END) AS count_1, sum(coalesce(data_socmed.first_depo, ?)) AS sum_1 FROM data_socmed WHERE data_socmed.tgl_regis BETWEEN ? AND ? GROUP BY data_socmed.tgl_regis",
+        "parameters": [
+          0,
+          0,
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT first_depo.date, first_depo.register_qty, first_depo.first_deposit_qty, first_depo.first_deposit_amount FROM first_depo WHERE first_depo.date BETWEEN ? AND ? OR first_depo.date BETWEEN ? AND ? ORDER BY first_depo.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT data_depo.user_id, data_depo.tanggal_regis, data_depo.first_depo_date, data_depo.first_depo FROM data_depo WHERE (data_depo.tanggal_regis BETWEEN ? AND ? OR data_depo.tanggal_regis BETWEEN ? AND ?) AND data_depo.first_depo > ? UNION SELECT data_depo_ba.user_id, data_depo_ba.tanggal_regis, data_depo_ba.first_depo_date, data_depo_ba.first_depo FROM data_depo_ba WHERE (data_depo_ba.tanggal_regis BETWEEN ? AND ? OR data_depo_ba.tanggal_regis BETWEEN ? AND ?) AND data_depo_ba.first_depo > ?",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          0,
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01",
+          0
+        ]
+      },
+      {
+        "sql": "SELECT first_subs.date AS date, first_subs.first_subscription_qty AS qty, first_subs.first_subscription_amount AS amount FROM first_subs WHERE first_subs.date BETWEEN ? AND ? OR first_subs.date BETWEEN ? AND ? ORDER BY first_subs.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT all_depo.date AS date, all_depo.total_deposit_qty AS qty, all_depo.total_deposit_amount AS amount FROM all_depo WHERE all_depo.date BETWEEN ? AND ? OR all_depo.date BETWEEN ? AND ? ORDER BY all_depo.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT all_subscription.date AS date, all_subscription.total_subscription_qty AS qty, all_subscription.total_subscription_amount AS amount FROM all_subscription WHERE all_subscription.date BETWEEN ? AND ? OR all_subscription.date BETWEEN ? AND ? ORDER BY all_subscription.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT google_ads.date, sum(google_ads.cost) AS sum_1 FROM google_ads WHERE google_ads.date BETWEEN ? AND ? GROUP BY google_ads.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT facebook_ads.date, sum(facebook_ads.cost) AS sum_1 FROM facebook_ads WHERE facebook_ads.date BETWEEN ? AND ? GROUP BY facebook_ads.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT tiktok_ads.date, sum(tiktok_ads.cost) AS sum_1 FROM tiktok_ads WHERE tiktok_ads.date BETWEEN ? AND ? GROUP BY tiktok_ads.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT gpt_ads_daily.date, sum(gpt_ads_daily.spend) AS sum_1 FROM gpt_ads_daily WHERE gpt_ads_daily.date BETWEEN ? AND ? AND gpt_ads_daily.report_level = ? AND gpt_ads_daily.currency = ? GROUP BY gpt_ads_daily.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-02",
+          "campaign",
+          "IDR"
+        ]
+      },
+      {
+        "sql": "SELECT tools_fixed_cost.date, tools_fixed_cost.amount_idr FROM tools_fixed_cost WHERE tools_fixed_cost.date BETWEEN ? AND ?",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      }
+    ]
+  }
+}

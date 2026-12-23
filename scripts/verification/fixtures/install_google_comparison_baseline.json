@@ -1,0 +1,842 @@
+{
+  "element_order": [
+    [
+      "main",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "toggle",
+      "chart_install_74c1b401e8582e47_compare"
+    ],
+    [
+      "selectbox",
+      "chart_install_74c1b401e8582e47_compare_mode"
+    ],
+    [
+      "caption",
+      null
+    ],
+    [
+      "plotly_chart",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "arrow_data_frame",
+      null
+    ]
+  ],
+  "markdown": [
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#ef6262;background:rgba(239,98,98,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#ef6262;background:rgba(239,98,98,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "### Install Details - Google Play"
+  ],
+  "metrics": [
+    [
+      "All-time Installers",
+      "9",
+      ""
+    ],
+    [
+      "Active Devices",
+      "40",
+      ""
+    ],
+    [
+      "Installers",
+      "9",
+      ""
+    ],
+    [
+      "Uninstallers",
+      "2",
+      ""
+    ],
+    [
+      "Net Installs",
+      "7",
+      ""
+    ],
+    [
+      "Churn Rate",
+      "22.22%",
+      ""
+    ]
+  ],
+  "selectboxes": [
+    [
+      "Compare with",
+      [
+        "Previous period",
+        "Previous year",
+        "Custom"
+      ],
+      "Previous period",
+      "chart_install_74c1b401e8582e47_compare_mode"
+    ]
+  ],
+  "segmented_controls": [],
+  "info": [],
+  "warning": [],
+  "error": [],
+  "charts": [
+    {
+      "data": [
+        {
+          "hovertemplate": "<b>%{x}</b><br>Installers: %{y:,}<extra></extra>",
+          "name": "Installers",
+          "x": [
+            "2026-11-01"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "CQ=="
+          },
+          "type": "bar",
+          "offsetgroup": "current_0",
+          "marker": {
+            "color": "#6176ff"
+          }
+        },
+        {
+          "hovertemplate": "<b>%{x}</b><br>Uninstallers: %{y:,}<extra></extra>",
+          "name": "Uninstallers",
+          "x": [
+            "2026-11-01"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "Ag=="
+          },
+          "type": "bar",
+          "offsetgroup": "current_1",
+          "marker": {
+            "color": "#13c39c"
+          }
+        },
+        {
+          "hovertemplate": "<b>%{x}</b><br>Active Devices: %{y:,}<extra></extra>",
+          "mode": "lines+markers",
+          "name": "Active Devices",
+          "x": [
+            "2026-11-01"
+          ],
+          "y": {
+            "dtype": "f8",
+            "bdata": "AAAAAAAAREA="
+          },
+          "yaxis": "y2",
+          "type": "scatter",
+          "line": {
+            "color": "#ff7f7f"
+          }
+        },
+        {
+          "customdata": [
+            "2026-11-01"
+          ],
+          "hovertemplate": "Comparison: %{customdata}<br>%{y:,.2f}<extra>%{fullData.name}</extra>",
+          "legendgroup": "comparison_0",
+          "marker": {
+            "color": "#6176ff"
+          },
+          "name": "Installers (comparison)",
+          "offsetgroup": "comparison_0",
+          "opacity": 0.4,
+          "showlegend": true,
+          "x": [
+            "2026-11-02"
+          ],
+          "y": [
+            9
+          ],
+          "type": "bar"
+        },
+        {
+          "customdata": [
+            "2026-11-01"
+          ],
+          "hovertemplate": "Comparison: %{customdata}<br>%{y:,.2f}<extra>%{fullData.name}</extra>",
+          "legendgroup": "comparison_1",
+          "marker": {
+            "color": "#13c39c"
+          },
+          "name": "Uninstallers (comparison)",
+          "offsetgroup": "comparison_1",
+          "opacity": 0.4,
+          "showlegend": true,
+          "x": [
+            "2026-11-02"
+          ],
+          "y": [
+            2
+          ],
+          "type": "bar"
+        },
+        {
+          "customdata": [
+            "2026-11-01"
+          ],
+          "hovertemplate": "Comparison: %{customdata}<br>%{y:,.2f}<extra>%{fullData.name}</extra>",
+          "legendgroup": "comparison_2",
+          "line": {
+            "color": "#ff7f7f",
+            "dash": "dot"
+          },
+          "mode": "lines+markers",
+          "name": "Active Devices (comparison)",
+          "showlegend": true,
+          "x": [
+            "2026-11-02"
+          ],
+          "y": [
+            40.0
+          ],
+          "yaxis": "y2",
+          "type": "scatter"
+        }
+      ],
+      "layout": {
+        "barmode": "group",
+        "height": 440,
+        "legend": {
+          "orientation": "h",
+          "x": 0,
+          "y": 1.14
+        },
+        "paper_bgcolor": "rgba(0,0,0,0)",
+        "plot_bgcolor": "rgba(0,0,0,0)",
+        "template": {
+          "data": {
+            "candlestick": [
+              {
+                "decreasing": {
+                  "line": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "line": {
+                    "color": "#000032"
+                  }
+                },
+                "type": "candlestick"
+              }
+            ],
+            "contourcarpet": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contourcarpet"
+              }
+            ],
+            "contour": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contour"
+              }
+            ],
+            "heatmap": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "heatmap"
+              }
+            ],
+            "histogram2d": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "histogram2d"
+              }
+            ],
+            "icicle": [
+              {
+                "textfont": {
+                  "color": "white"
+                },
+                "type": "icicle"
+              }
+            ],
+            "sankey": [
+              {
+                "textfont": {
+                  "color": "#000036"
+                },
+                "type": "sankey"
+              }
+            ],
+            "scatter": [
+              {
+                "marker": {
+                  "line": {
+                    "width": 0
+                  }
+                },
+                "type": "scatter"
+              }
+            ],
+            "table": [
+              {
+                "cells": {
+                  "fill": {
+                    "color": "#000038"
+                  },
+                  "font": {
+                    "color": "#000037"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "header": {
+                  "fill": {
+                    "color": "#000040"
+                  },
+                  "font": {
+                    "color": "#000036"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "type": "table"
+              }
+            ],
+            "waterfall": [
+              {
+                "connector": {
+                  "line": {
+                    "color": "#000036",
+                    "width": 2
+                  }
+                },
+                "decreasing": {
+                  "marker": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "marker": {
+                    "color": "#000032"
+                  }
+                },
+                "totals": {
+                  "marker": {
+                    "color": "#000034"
+                  }
+                },
+                "type": "waterfall"
+              }
+            ]
+          },
+          "layout": {
+            "coloraxis": {
+              "colorscale": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorscale": {
+              "diverging": [
+                [
+                  0.0,
+                  "#000021"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000022"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000023"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000024"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000025"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000026"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000027"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000028"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000029"
+                ],
+                [
+                  1.0,
+                  "#000030"
+                ]
+              ],
+              "sequential": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ],
+              "sequentialminus": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorway": [
+              "#000001",
+              "#000002",
+              "#000003",
+              "#000004",
+              "#000005",
+              "#000006",
+              "#000007",
+              "#000008",
+              "#000009",
+              "#000010"
+            ]
+          }
+        },
+        "title": {
+          "text": "Daily Installs - Google Play"
+        },
+        "xaxis": {
+          "title": {
+            "text": "Date"
+          },
+          "type": "date"
+        },
+        "yaxis": {
+          "title": {
+            "text": "Installs"
+          }
+        },
+        "yaxis2": {
+          "overlaying": "y",
+          "showgrid": false,
+          "side": "right",
+          "title": {
+            "text": "Active Devices"
+          }
+        },
+        "showlegend": true
+      }
+    }
+  ],
+  "tables": [
+    {
+      "columns": [
+        "Date",
+        "Installers",
+        "Uninstallers",
+        "Net Installs",
+        "Active Devices",
+        "Churn Rate"
+      ],
+      "index": [
+        0
+      ],
+      "data": [
+        [
+          "2026-11-01",
+          9,
+          2,
+          7,
+          40,
+          22.22
+        ]
+      ]
+    }
+  ]
+}

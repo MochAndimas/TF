@@ -258,3 +258,6 @@ async def create_account(host):
     filtered_users = _filter_users(users)
     _render_table_header()
     _render_account_rows(host=host, token=access_token, users=filtered_users)
+
+
+show_account_management_page = create_account

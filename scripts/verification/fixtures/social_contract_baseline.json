@@ -1,0 +1,1622 @@
+{
+  "facebook_current": {
+    "revenue": {
+      "current_period": {
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-01",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "growth_percentage": {
+        "register": 0.0,
+        "first_deposit_qty": 0.0,
+        "first_deposit": 0.0,
+        "register_to_deposit": 0.0
+      },
+      "daily_rows": []
+    },
+    "start_date": "2026-11-02",
+    "end_date": "2026-11-02",
+    "metrics": {
+      "current_period": {
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "page_fans": 100,
+          "page_fan_adds": 0,
+          "page_fan_removes": 0,
+          "net_followers": 0,
+          "organic_impressions": 0,
+          "post_engagements": 9,
+          "total_reactions": 5,
+          "video_views": 0,
+          "video_view_time": 0,
+          "page_views": 0,
+          "engagement_rate": 9.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-01",
+        "metrics": {
+          "page_fans": 0,
+          "page_fan_adds": 0,
+          "page_fan_removes": 0,
+          "net_followers": 0,
+          "organic_impressions": 0,
+          "post_engagements": 0,
+          "total_reactions": 0,
+          "engagement_rate": 0,
+          "video_views": 0,
+          "video_view_time": 0,
+          "page_views": 0
+        }
+      },
+      "growth_percentage": {
+        "page_fans": 100.0,
+        "page_fan_adds": 0.0,
+        "page_fan_removes": 0.0,
+        "net_followers": 0.0,
+        "organic_impressions": 0.0,
+        "post_engagements": 100.0,
+        "total_reactions": 100.0,
+        "video_views": 0.0,
+        "video_view_time": 0.0,
+        "page_views": 0.0,
+        "engagement_rate": 100.0
+      }
+    },
+    "daily_rows": [
+      {
+        "date": "2026-11-02",
+        "page_fans": 100,
+        "page_fan_adds": 0,
+        "page_fan_removes": 0,
+        "organic_impressions": 0,
+        "post_engagements": 9,
+        "reaction_like": 5,
+        "reaction_love": 0,
+        "reaction_wow": 0,
+        "reaction_haha": 0,
+        "reaction_sorry": 0,
+        "reaction_anger": 0,
+        "video_views": 0,
+        "video_view_time": 0,
+        "page_views": 0,
+        "net_followers": 0,
+        "total_reactions": 5,
+        "engagement_rate": 9.0
+      }
+    ],
+    "media_summary": {
+      "post_count": 1,
+      "total_engagement": 6,
+      "total_reactions": 4,
+      "post_clicks": 0,
+      "post_media_view": 0,
+      "post_video_views": 0,
+      "post_video_view_time": 0,
+      "post_video_avg_time_watched": 0.0,
+      "post_video_length": 0.0,
+      "engagement_rate": 0.0,
+      "avg_engagement_per_post": 6.0,
+      "by_type": [
+        {
+          "post_type": "VIDEO",
+          "post_count": 1,
+          "total_engagement": 6,
+          "total_reactions": 4,
+          "comments": 0,
+          "shares": 0,
+          "post_clicks": 0,
+          "post_media_view": 0,
+          "post_video_views": 0,
+          "post_video_view_time": 0,
+          "engagement_rate": 0.0,
+          "post_video_avg_time_watched": 0.0
+        }
+      ],
+      "current_period": {
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "post_count": 1,
+          "total_engagement": 6,
+          "total_reactions": 4,
+          "post_clicks": 0,
+          "post_media_view": 0,
+          "post_video_views": 0,
+          "post_video_view_time": 0,
+          "post_video_avg_time_watched": 0.0,
+          "post_video_length": 0.0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_post": 6.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-01",
+        "metrics": {
+          "post_count": 0,
+          "total_engagement": 0,
+          "total_reactions": 0,
+          "post_clicks": 0,
+          "post_media_view": 0,
+          "post_video_views": 0,
+          "post_video_view_time": 0,
+          "post_video_avg_time_watched": 0,
+          "post_video_length": 0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_post": 0.0
+        }
+      },
+      "growth_percentage": {
+        "post_count": 100.0,
+        "total_engagement": 100.0,
+        "total_reactions": 100.0,
+        "post_clicks": 0.0,
+        "post_media_view": 0.0,
+        "post_video_views": 0.0,
+        "post_video_view_time": 0.0,
+        "post_video_avg_time_watched": 0.0,
+        "post_video_length": 0.0,
+        "engagement_rate": 0.0,
+        "avg_engagement_per_post": 100.0
+      }
+    },
+    "media_daily_rows": [
+      {
+        "date": "2026-11-02",
+        "post_type": "VIDEO",
+        "post_count": 1,
+        "total_engagement": 6,
+        "total_reactions": 4,
+        "comments": 0,
+        "shares": 0,
+        "post_clicks": 0,
+        "post_media_view": 0,
+        "post_video_views": 0,
+        "post_video_view_time": 0,
+        "engagement_rate": 0.0,
+        "post_video_avg_time_watched": 0.0
+      }
+    ],
+    "media_rows": [
+      {
+        "date": "2026-11-02",
+        "post_id": "post",
+        "post_type": "VIDEO",
+        "created_time": "",
+        "message": "",
+        "permalink_url": "",
+        "comments": 0,
+        "shares": 0,
+        "reaction_like": 4,
+        "reaction_love": 0,
+        "reaction_wow": 0,
+        "reaction_haha": 0,
+        "reaction_sorry": 0,
+        "reaction_anger": 0,
+        "post_clicks": 0,
+        "post_media_view": 0,
+        "post_video_views": 0,
+        "post_video_view_time": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_length": 0,
+        "total_engagement": 6,
+        "total_reactions": 4,
+        "engagement_rate": 0.0
+      }
+    ]
+  },
+  "facebook_with_previous": {
+    "revenue": {
+      "current_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-10-30",
+        "end_date": "2026-10-31",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "growth_percentage": {
+        "register": 0.0,
+        "first_deposit_qty": 0.0,
+        "first_deposit": 0.0,
+        "register_to_deposit": 0.0
+      },
+      "daily_rows": []
+    },
+    "start_date": "2026-11-01",
+    "end_date": "2026-11-02",
+    "metrics": {
+      "current_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "page_fans": 100,
+          "page_fan_adds": 0,
+          "page_fan_removes": 0,
+          "net_followers": 0,
+          "organic_impressions": 0,
+          "post_engagements": 9,
+          "total_reactions": 5,
+          "video_views": 0,
+          "video_view_time": 0,
+          "page_views": 0,
+          "engagement_rate": 9.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-10-30",
+        "end_date": "2026-10-31",
+        "metrics": {
+          "page_fans": 0,
+          "page_fan_adds": 0,
+          "page_fan_removes": 0,
+          "net_followers": 0,
+          "organic_impressions": 0,
+          "post_engagements": 0,
+          "total_reactions": 0,
+          "engagement_rate": 0,
+          "video_views": 0,
+          "video_view_time": 0,
+          "page_views": 0
+        }
+      },
+      "growth_percentage": {
+        "page_fans": 100.0,
+        "page_fan_adds": 0.0,
+        "page_fan_removes": 0.0,
+        "net_followers": 0.0,
+        "organic_impressions": 0.0,
+        "post_engagements": 100.0,
+        "total_reactions": 100.0,
+        "video_views": 0.0,
+        "video_view_time": 0.0,
+        "page_views": 0.0,
+        "engagement_rate": 100.0
+      }
+    },
+    "daily_rows": [
+      {
+        "date": "2026-11-02",
+        "page_fans": 100,
+        "page_fan_adds": 0,
+        "page_fan_removes": 0,
+        "organic_impressions": 0,
+        "post_engagements": 9,
+        "reaction_like": 5,
+        "reaction_love": 0,
+        "reaction_wow": 0,
+        "reaction_haha": 0,
+        "reaction_sorry": 0,
+        "reaction_anger": 0,
+        "video_views": 0,
+        "video_view_time": 0,
+        "page_views": 0,
+        "net_followers": 0,
+        "total_reactions": 5,
+        "engagement_rate": 9.0
+      }
+    ],
+    "media_summary": {
+      "post_count": 1,
+      "total_engagement": 6,
+      "total_reactions": 4,
+      "post_clicks": 0,
+      "post_media_view": 0,
+      "post_video_views": 0,
+      "post_video_view_time": 0,
+      "post_video_avg_time_watched": 0.0,
+      "post_video_length": 0.0,
+      "engagement_rate": 0.0,
+      "avg_engagement_per_post": 6.0,
+      "by_type": [
+        {
+          "post_type": "VIDEO",
+          "post_count": 1,
+          "total_engagement": 6,
+          "total_reactions": 4,
+          "comments": 0,
+          "shares": 0,
+          "post_clicks": 0,
+          "post_media_view": 0,
+          "post_video_views": 0,
+          "post_video_view_time": 0,
+          "engagement_rate": 0.0,
+          "post_video_avg_time_watched": 0.0
+        }
+      ],
+      "current_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "post_count": 1,
+          "total_engagement": 6,
+          "total_reactions": 4,
+          "post_clicks": 0,
+          "post_media_view": 0,
+          "post_video_views": 0,
+          "post_video_view_time": 0,
+          "post_video_avg_time_watched": 0.0,
+          "post_video_length": 0.0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_post": 6.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-10-30",
+        "end_date": "2026-10-31",
+        "metrics": {
+          "post_count": 0,
+          "total_engagement": 0,
+          "total_reactions": 0,
+          "post_clicks": 0,
+          "post_media_view": 0,
+          "post_video_views": 0,
+          "post_video_view_time": 0,
+          "post_video_avg_time_watched": 0,
+          "post_video_length": 0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_post": 0.0
+        }
+      },
+      "growth_percentage": {
+        "post_count": 100.0,
+        "total_engagement": 100.0,
+        "total_reactions": 100.0,
+        "post_clicks": 0.0,
+        "post_media_view": 0.0,
+        "post_video_views": 0.0,
+        "post_video_view_time": 0.0,
+        "post_video_avg_time_watched": 0.0,
+        "post_video_length": 0.0,
+        "engagement_rate": 0.0,
+        "avg_engagement_per_post": 100.0
+      }
+    },
+    "media_daily_rows": [
+      {
+        "date": "2026-11-02",
+        "post_type": "VIDEO",
+        "post_count": 1,
+        "total_engagement": 6,
+        "total_reactions": 4,
+        "comments": 0,
+        "shares": 0,
+        "post_clicks": 0,
+        "post_media_view": 0,
+        "post_video_views": 0,
+        "post_video_view_time": 0,
+        "engagement_rate": 0.0,
+        "post_video_avg_time_watched": 0.0
+      }
+    ],
+    "media_rows": [
+      {
+        "date": "2026-11-02",
+        "post_id": "post",
+        "post_type": "VIDEO",
+        "created_time": "",
+        "message": "",
+        "permalink_url": "",
+        "comments": 0,
+        "shares": 0,
+        "reaction_like": 4,
+        "reaction_love": 0,
+        "reaction_wow": 0,
+        "reaction_haha": 0,
+        "reaction_sorry": 0,
+        "reaction_anger": 0,
+        "post_clicks": 0,
+        "post_media_view": 0,
+        "post_video_views": 0,
+        "post_video_view_time": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_length": 0,
+        "total_engagement": 6,
+        "total_reactions": 4,
+        "engagement_rate": 0.0
+      }
+    ]
+  },
+  "facebook_empty": {
+    "revenue": {
+      "current_period": {
+        "start_date": "2026-10-01",
+        "end_date": "2026-10-01",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-09-30",
+        "end_date": "2026-09-30",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "growth_percentage": {
+        "register": 0.0,
+        "first_deposit_qty": 0.0,
+        "first_deposit": 0.0,
+        "register_to_deposit": 0.0
+      },
+      "daily_rows": []
+    },
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-01",
+    "metrics": {
+      "current_period": {
+        "start_date": "2026-10-01",
+        "end_date": "2026-10-01",
+        "metrics": {
+          "page_fans": 0,
+          "page_fan_adds": 0,
+          "page_fan_removes": 0,
+          "net_followers": 0,
+          "organic_impressions": 0,
+          "post_engagements": 0,
+          "total_reactions": 0,
+          "engagement_rate": 0,
+          "video_views": 0,
+          "video_view_time": 0,
+          "page_views": 0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-09-30",
+        "end_date": "2026-09-30",
+        "metrics": {
+          "page_fans": 0,
+          "page_fan_adds": 0,
+          "page_fan_removes": 0,
+          "net_followers": 0,
+          "organic_impressions": 0,
+          "post_engagements": 0,
+          "total_reactions": 0,
+          "engagement_rate": 0,
+          "video_views": 0,
+          "video_view_time": 0,
+          "page_views": 0
+        }
+      },
+      "growth_percentage": {
+        "page_fans": 0.0,
+        "page_fan_adds": 0.0,
+        "page_fan_removes": 0.0,
+        "net_followers": 0.0,
+        "organic_impressions": 0.0,
+        "post_engagements": 0.0,
+        "total_reactions": 0.0,
+        "engagement_rate": 0.0,
+        "video_views": 0.0,
+        "video_view_time": 0.0,
+        "page_views": 0.0
+      }
+    },
+    "daily_rows": [],
+    "media_summary": {
+      "post_count": 0,
+      "total_engagement": 0,
+      "total_reactions": 0,
+      "post_clicks": 0,
+      "post_media_view": 0,
+      "post_video_views": 0,
+      "post_video_view_time": 0,
+      "post_video_avg_time_watched": 0,
+      "post_video_length": 0,
+      "engagement_rate": 0.0,
+      "avg_engagement_per_post": 0.0,
+      "by_type": [],
+      "current_period": {
+        "start_date": "2026-10-01",
+        "end_date": "2026-10-01",
+        "metrics": {
+          "post_count": 0,
+          "total_engagement": 0,
+          "total_reactions": 0,
+          "post_clicks": 0,
+          "post_media_view": 0,
+          "post_video_views": 0,
+          "post_video_view_time": 0,
+          "post_video_avg_time_watched": 0,
+          "post_video_length": 0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_post": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-09-30",
+        "end_date": "2026-09-30",
+        "metrics": {
+          "post_count": 0,
+          "total_engagement": 0,
+          "total_reactions": 0,
+          "post_clicks": 0,
+          "post_media_view": 0,
+          "post_video_views": 0,
+          "post_video_view_time": 0,
+          "post_video_avg_time_watched": 0,
+          "post_video_length": 0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_post": 0.0
+        }
+      },
+      "growth_percentage": {
+        "post_count": 0.0,
+        "total_engagement": 0.0,
+        "total_reactions": 0.0,
+        "post_clicks": 0.0,
+        "post_media_view": 0.0,
+        "post_video_views": 0.0,
+        "post_video_view_time": 0.0,
+        "post_video_avg_time_watched": 0.0,
+        "post_video_length": 0.0,
+        "engagement_rate": 0.0,
+        "avg_engagement_per_post": 0.0
+      }
+    },
+    "media_daily_rows": [],
+    "media_rows": []
+  },
+  "tiktok_current": {
+    "revenue": {
+      "current_period": {
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-01",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "growth_percentage": {
+        "register": 0.0,
+        "first_deposit_qty": 0.0,
+        "first_deposit": 0.0,
+        "register_to_deposit": 0.0
+      },
+      "daily_rows": []
+    },
+    "start_date": "2026-11-02",
+    "end_date": "2026-11-02",
+    "metrics": {
+      "current_period": {
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "followers_snapshot": 60,
+          "total_likes": 0,
+          "video_count": 0,
+          "views": 30,
+          "likes": 4,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "engagement_rate": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-01",
+        "metrics": {
+          "followers_snapshot": 40,
+          "total_likes": 0,
+          "video_count": 0,
+          "views": 20,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "engagement_rate": 0.0
+        }
+      },
+      "growth_percentage": {
+        "followers_snapshot": 50.0,
+        "total_likes": 0.0,
+        "video_count": 0.0,
+        "views": 50.0,
+        "likes": 100.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "engagement": 0.0,
+        "engagement_rate": 0.0
+      }
+    },
+    "daily_rows": [
+      {
+        "date": "2026-11-02",
+        "followers_snapshot": 60,
+        "total_likes": 0,
+        "video_count": 0,
+        "views": 30,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "engagement_rate": 0.0
+      }
+    ],
+    "media_summary": {
+      "video_count": 1,
+      "views": 30,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0,
+      "engagement_rate": 0.0,
+      "avg_engagement_per_video": 0.0,
+      "avg_views_per_video": 30.0,
+      "current_period": {
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "video_count": 1,
+          "views": 30,
+          "likes": 4,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_video": 0.0,
+          "avg_views_per_video": 30.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-01",
+        "metrics": {
+          "video_count": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_video": 0.0,
+          "avg_views_per_video": 0.0
+        }
+      },
+      "growth_percentage": {
+        "video_count": 100.0,
+        "views": 100.0,
+        "likes": 100.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "engagement": 0.0,
+        "engagement_rate": 0.0,
+        "avg_engagement_per_video": 0.0,
+        "avg_views_per_video": 100.0
+      }
+    },
+    "media_daily_rows": [
+      {
+        "date": "2026-11-02",
+        "video_count": 1,
+        "views": 30,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "engagement_rate": 0.0
+      }
+    ],
+    "media_rows": [
+      {
+        "date": "2026-11-02",
+        "video_id": "video",
+        "created_at": "",
+        "description": "",
+        "permalink": "",
+        "cover_image_url": "",
+        "duration": 0,
+        "views": 30,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "engagement_rate": 0.0
+      }
+    ]
+  },
+  "tiktok_with_previous": {
+    "revenue": {
+      "current_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-10-30",
+        "end_date": "2026-10-31",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "growth_percentage": {
+        "register": 0.0,
+        "first_deposit_qty": 0.0,
+        "first_deposit": 0.0,
+        "register_to_deposit": 0.0
+      },
+      "daily_rows": []
+    },
+    "start_date": "2026-11-01",
+    "end_date": "2026-11-02",
+    "metrics": {
+      "current_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "followers_snapshot": 60,
+          "total_likes": 0,
+          "video_count": 0,
+          "views": 30,
+          "likes": 4,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "engagement_rate": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-10-30",
+        "end_date": "2026-10-31",
+        "metrics": {
+          "followers_snapshot": 0,
+          "total_likes": 0,
+          "video_count": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "engagement_rate": 0.0
+        }
+      },
+      "growth_percentage": {
+        "followers_snapshot": 100.0,
+        "total_likes": 0.0,
+        "video_count": 0.0,
+        "views": 100.0,
+        "likes": 100.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "engagement": 0.0,
+        "engagement_rate": 0.0
+      }
+    },
+    "daily_rows": [
+      {
+        "date": "2026-11-01",
+        "followers_snapshot": 40,
+        "total_likes": 0,
+        "video_count": 0,
+        "views": 20,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "engagement_rate": 0.0
+      },
+      {
+        "date": "2026-11-02",
+        "followers_snapshot": 60,
+        "total_likes": 0,
+        "video_count": 0,
+        "views": 30,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "engagement_rate": 0.0
+      }
+    ],
+    "media_summary": {
+      "video_count": 1,
+      "views": 30,
+      "likes": 4,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0,
+      "engagement_rate": 0.0,
+      "avg_engagement_per_video": 0.0,
+      "avg_views_per_video": 30.0,
+      "current_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "video_count": 1,
+          "views": 30,
+          "likes": 4,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_video": 0.0,
+          "avg_views_per_video": 30.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-10-30",
+        "end_date": "2026-10-31",
+        "metrics": {
+          "video_count": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_video": 0.0,
+          "avg_views_per_video": 0.0
+        }
+      },
+      "growth_percentage": {
+        "video_count": 100.0,
+        "views": 100.0,
+        "likes": 100.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "engagement": 0.0,
+        "engagement_rate": 0.0,
+        "avg_engagement_per_video": 0.0,
+        "avg_views_per_video": 100.0
+      }
+    },
+    "media_daily_rows": [
+      {
+        "date": "2026-11-02",
+        "video_count": 1,
+        "views": 30,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "engagement_rate": 0.0
+      }
+    ],
+    "media_rows": [
+      {
+        "date": "2026-11-02",
+        "video_id": "video",
+        "created_at": "",
+        "description": "",
+        "permalink": "",
+        "cover_image_url": "",
+        "duration": 0,
+        "views": 30,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "engagement_rate": 0.0
+      }
+    ]
+  },
+  "tiktok_empty": {
+    "revenue": {
+      "current_period": {
+        "start_date": "2026-10-01",
+        "end_date": "2026-10-01",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-09-30",
+        "end_date": "2026-09-30",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "growth_percentage": {
+        "register": 0.0,
+        "first_deposit_qty": 0.0,
+        "first_deposit": 0.0,
+        "register_to_deposit": 0.0
+      },
+      "daily_rows": []
+    },
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-01",
+    "metrics": {
+      "current_period": {
+        "start_date": "2026-10-01",
+        "end_date": "2026-10-01",
+        "metrics": {
+          "followers_snapshot": 0,
+          "total_likes": 0,
+          "video_count": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "engagement_rate": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-09-30",
+        "end_date": "2026-09-30",
+        "metrics": {
+          "followers_snapshot": 0,
+          "total_likes": 0,
+          "video_count": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "engagement_rate": 0.0
+        }
+      },
+      "growth_percentage": {
+        "followers_snapshot": 0.0,
+        "total_likes": 0.0,
+        "video_count": 0.0,
+        "views": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "engagement": 0.0,
+        "engagement_rate": 0.0
+      }
+    },
+    "daily_rows": [],
+    "media_summary": {
+      "video_count": 0,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "engagement": 0,
+      "engagement_rate": 0.0,
+      "avg_engagement_per_video": 0.0,
+      "avg_views_per_video": 0.0,
+      "current_period": {
+        "start_date": "2026-10-01",
+        "end_date": "2026-10-01",
+        "metrics": {
+          "video_count": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_video": 0.0,
+          "avg_views_per_video": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-09-30",
+        "end_date": "2026-09-30",
+        "metrics": {
+          "video_count": 0,
+          "views": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "engagement": 0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_video": 0.0,
+          "avg_views_per_video": 0.0
+        }
+      },
+      "growth_percentage": {
+        "video_count": 0.0,
+        "views": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "engagement": 0.0,
+        "engagement_rate": 0.0,
+        "avg_engagement_per_video": 0.0,
+        "avg_views_per_video": 0.0
+      }
+    },
+    "media_daily_rows": [],
+    "media_rows": []
+  },
+  "youtube_current": {
+    "revenue": {
+      "current_period": {
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-01",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "growth_percentage": {
+        "register": 0.0,
+        "first_deposit_qty": 0.0,
+        "first_deposit": 0.0,
+        "register_to_deposit": 0.0
+      },
+      "daily_rows": []
+    },
+    "start_date": "2026-11-02",
+    "end_date": "2026-11-02",
+    "metrics": {
+      "current_period": {
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "views": 30,
+          "watch_hours": 1.5,
+          "subscribers_gained": 0,
+          "subscribers_lost": 0,
+          "net_subscribers": 0,
+          "likes": -2,
+          "comments": 0,
+          "shares": 0,
+          "total_engagement": -2,
+          "average_view_duration": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-01",
+        "metrics": {
+          "views": 0,
+          "watch_hours": 0.0,
+          "subscribers_gained": 0,
+          "subscribers_lost": 0,
+          "net_subscribers": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "total_engagement": 0,
+          "average_view_duration": 0.0
+        }
+      },
+      "growth_percentage": {
+        "views": 100.0,
+        "watch_hours": 100.0,
+        "subscribers_gained": 0.0,
+        "subscribers_lost": 0.0,
+        "net_subscribers": 0.0,
+        "likes": -100.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "total_engagement": -100.0,
+        "average_view_duration": 0.0
+      }
+    },
+    "daily_rows": [
+      {
+        "date": "2026-11-02",
+        "views": 30,
+        "watch_hours": 1.5,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "net_subscribers": 0,
+        "likes": -2,
+        "comments": 0,
+        "shares": 0,
+        "average_view_duration": 0.0,
+        "total_engagement": -2
+      }
+    ],
+    "media_summary": {
+      "totals": {
+        "video_count": 1,
+        "views": 30,
+        "watch_hours": 0.0,
+        "average_view_percentage": 0.0,
+        "likes": -2,
+        "comments": 0,
+        "shares": 0,
+        "subscribers_gained": 0,
+        "total_engagement": -2,
+        "avg_engagement_per_video": -2.0
+      },
+      "by_type": [
+        {
+          "content_type": "UNKNOWN",
+          "video_count": 1,
+          "views": 30,
+          "watch_hours": 0.0,
+          "average_view_percentage": 0.0,
+          "likes": -2,
+          "comments": 0,
+          "shares": 0,
+          "subscribers_gained": 0,
+          "total_engagement": -2,
+          "avg_engagement_per_video": -2.0
+        }
+      ],
+      "current_period": {
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "video_count": 1,
+          "views": 30,
+          "watch_hours": 0.0,
+          "average_view_percentage": 0.0,
+          "likes": -2,
+          "comments": 0,
+          "shares": 0,
+          "subscribers_gained": 0,
+          "total_engagement": -2,
+          "avg_engagement_per_video": -2.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-01",
+        "metrics": {
+          "video_count": 0,
+          "views": 0,
+          "watch_hours": 0.0,
+          "average_view_percentage": 0.0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "subscribers_gained": 0,
+          "total_engagement": 0,
+          "avg_engagement_per_video": 0.0
+        }
+      },
+      "growth_percentage": {
+        "video_count": 100.0,
+        "views": 100.0,
+        "watch_hours": 0.0,
+        "average_view_percentage": 0.0,
+        "likes": -100.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribers_gained": 0.0,
+        "total_engagement": -100.0,
+        "avg_engagement_per_video": -100.0
+      }
+    },
+    "media_daily_rows": [
+      {
+        "date": "2026-11-02",
+        "content_type": "UNKNOWN",
+        "video_count": 1,
+        "views": 30,
+        "watch_hours": 0.0,
+        "likes": -2,
+        "comments": 0,
+        "shares": 0,
+        "subscribers_gained": 0,
+        "total_engagement": -2
+      }
+    ],
+    "media_rows": [
+      {
+        "date": "2026-11-02",
+        "video_id": "video",
+        "title": "Synthetic",
+        "published_at": "2026-11-02 00:00:00",
+        "content_type": "UNKNOWN",
+        "thumbnail_url": "",
+        "permalink": "https://example.invalid",
+        "views": 30,
+        "watch_hours": 0.0,
+        "average_view_percentage": 0.0,
+        "likes": -2,
+        "comments": 0,
+        "shares": 0,
+        "subscribers_gained": 0,
+        "total_engagement": -2
+      }
+    ]
+  },
+  "youtube_with_previous": {
+    "revenue": {
+      "current_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-10-30",
+        "end_date": "2026-10-31",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "growth_percentage": {
+        "register": 0.0,
+        "first_deposit_qty": 0.0,
+        "first_deposit": 0.0,
+        "register_to_deposit": 0.0
+      },
+      "daily_rows": []
+    },
+    "start_date": "2026-11-01",
+    "end_date": "2026-11-02",
+    "metrics": {
+      "current_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "views": 30,
+          "watch_hours": 1.5,
+          "subscribers_gained": 0,
+          "subscribers_lost": 0,
+          "net_subscribers": 0,
+          "likes": -2,
+          "comments": 0,
+          "shares": 0,
+          "total_engagement": -2,
+          "average_view_duration": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-10-30",
+        "end_date": "2026-10-31",
+        "metrics": {
+          "views": 0,
+          "watch_hours": 0.0,
+          "subscribers_gained": 0,
+          "subscribers_lost": 0,
+          "net_subscribers": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "total_engagement": 0,
+          "average_view_duration": 0.0
+        }
+      },
+      "growth_percentage": {
+        "views": 100.0,
+        "watch_hours": 100.0,
+        "subscribers_gained": 0.0,
+        "subscribers_lost": 0.0,
+        "net_subscribers": 0.0,
+        "likes": -100.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "total_engagement": -100.0,
+        "average_view_duration": 0.0
+      }
+    },
+    "daily_rows": [
+      {
+        "date": "2026-11-02",
+        "views": 30,
+        "watch_hours": 1.5,
+        "subscribers_gained": 0,
+        "subscribers_lost": 0,
+        "net_subscribers": 0,
+        "likes": -2,
+        "comments": 0,
+        "shares": 0,
+        "average_view_duration": 0.0,
+        "total_engagement": -2
+      }
+    ],
+    "media_summary": {
+      "totals": {
+        "video_count": 1,
+        "views": 30,
+        "watch_hours": 0.0,
+        "average_view_percentage": 0.0,
+        "likes": -2,
+        "comments": 0,
+        "shares": 0,
+        "subscribers_gained": 0,
+        "total_engagement": -2,
+        "avg_engagement_per_video": -2.0
+      },
+      "by_type": [
+        {
+          "content_type": "UNKNOWN",
+          "video_count": 1,
+          "views": 30,
+          "watch_hours": 0.0,
+          "average_view_percentage": 0.0,
+          "likes": -2,
+          "comments": 0,
+          "shares": 0,
+          "subscribers_gained": 0,
+          "total_engagement": -2,
+          "avg_engagement_per_video": -2.0
+        }
+      ],
+      "current_period": {
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-02",
+        "metrics": {
+          "video_count": 1,
+          "views": 30,
+          "watch_hours": 0.0,
+          "average_view_percentage": 0.0,
+          "likes": -2,
+          "comments": 0,
+          "shares": 0,
+          "subscribers_gained": 0,
+          "total_engagement": -2,
+          "avg_engagement_per_video": -2.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-10-30",
+        "end_date": "2026-10-31",
+        "metrics": {
+          "video_count": 0,
+          "views": 0,
+          "watch_hours": 0.0,
+          "average_view_percentage": 0.0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "subscribers_gained": 0,
+          "total_engagement": 0,
+          "avg_engagement_per_video": 0.0
+        }
+      },
+      "growth_percentage": {
+        "video_count": 100.0,
+        "views": 100.0,
+        "watch_hours": 0.0,
+        "average_view_percentage": 0.0,
+        "likes": -100.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribers_gained": 0.0,
+        "total_engagement": -100.0,
+        "avg_engagement_per_video": -100.0
+      }
+    },
+    "media_daily_rows": [
+      {
+        "date": "2026-11-02",
+        "content_type": "UNKNOWN",
+        "video_count": 1,
+        "views": 30,
+        "watch_hours": 0.0,
+        "likes": -2,
+        "comments": 0,
+        "shares": 0,
+        "subscribers_gained": 0,
+        "total_engagement": -2
+      }
+    ],
+    "media_rows": [
+      {
+        "date": "2026-11-02",
+        "video_id": "video",
+        "title": "Synthetic",
+        "published_at": "2026-11-02 00:00:00",
+        "content_type": "UNKNOWN",
+        "thumbnail_url": "",
+        "permalink": "https://example.invalid",
+        "views": 30,
+        "watch_hours": 0.0,
+        "average_view_percentage": 0.0,
+        "likes": -2,
+        "comments": 0,
+        "shares": 0,
+        "subscribers_gained": 0,
+        "total_engagement": -2
+      }
+    ]
+  },
+  "youtube_empty": {
+    "revenue": {
+      "current_period": {
+        "start_date": "2026-10-01",
+        "end_date": "2026-10-01",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-09-30",
+        "end_date": "2026-09-30",
+        "metrics": {
+          "register": 0,
+          "first_deposit_qty": 0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        }
+      },
+      "growth_percentage": {
+        "register": 0.0,
+        "first_deposit_qty": 0.0,
+        "first_deposit": 0.0,
+        "register_to_deposit": 0.0
+      },
+      "daily_rows": []
+    },
+    "start_date": "2026-10-01",
+    "end_date": "2026-10-01",
+    "metrics": {
+      "current_period": {
+        "start_date": "2026-10-01",
+        "end_date": "2026-10-01",
+        "metrics": {
+          "views": 0,
+          "watch_hours": 0.0,
+          "subscribers_gained": 0,
+          "subscribers_lost": 0,
+          "net_subscribers": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "total_engagement": 0,
+          "average_view_duration": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-09-30",
+        "end_date": "2026-09-30",
+        "metrics": {
+          "views": 0,
+          "watch_hours": 0.0,
+          "subscribers_gained": 0,
+          "subscribers_lost": 0,
+          "net_subscribers": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "total_engagement": 0,
+          "average_view_duration": 0.0
+        }
+      },
+      "growth_percentage": {
+        "views": 0.0,
+        "watch_hours": 0.0,
+        "subscribers_gained": 0.0,
+        "subscribers_lost": 0.0,
+        "net_subscribers": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "total_engagement": 0.0,
+        "average_view_duration": 0.0
+      }
+    },
+    "daily_rows": [],
+    "media_summary": {
+      "totals": {
+        "video_count": 0,
+        "views": 0,
+        "watch_hours": 0.0,
+        "average_view_percentage": 0.0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "subscribers_gained": 0,
+        "total_engagement": 0,
+        "avg_engagement_per_video": 0.0
+      },
+      "by_type": [],
+      "current_period": {
+        "start_date": "2026-10-01",
+        "end_date": "2026-10-01",
+        "metrics": {
+          "video_count": 0,
+          "views": 0,
+          "watch_hours": 0.0,
+          "average_view_percentage": 0.0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "subscribers_gained": 0,
+          "total_engagement": 0,
+          "avg_engagement_per_video": 0.0
+        }
+      },
+      "previous_period": {
+        "start_date": "2026-09-30",
+        "end_date": "2026-09-30",
+        "metrics": {
+          "video_count": 0,
+          "views": 0,
+          "watch_hours": 0.0,
+          "average_view_percentage": 0.0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "subscribers_gained": 0,
+          "total_engagement": 0,
+          "avg_engagement_per_video": 0.0
+        }
+      },
+      "growth_percentage": {
+        "video_count": 0.0,
+        "views": 0.0,
+        "watch_hours": 0.0,
+        "average_view_percentage": 0.0,
+        "likes": 0.0,
+        "comments": 0.0,
+        "shares": 0.0,
+        "subscribers_gained": 0.0,
+        "total_engagement": 0.0,
+        "avg_engagement_per_video": 0.0
+      }
+    },
+    "media_daily_rows": [],
+    "media_rows": []
+  }
+}

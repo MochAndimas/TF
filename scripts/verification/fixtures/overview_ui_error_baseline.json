@@ -1,0 +1,34 @@
+{
+  "element_order": [
+    [
+      "main",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "error",
+      null
+    ]
+  ],
+  "markdown": [
+    "<style>\n.campaign-title {\n    text-align: center;\n    font-size: 3rem;\n    font-weight: 800;\n    margin-bottom: 1rem;\n}\n.metric-section-title {\n    text-align: center;\n    font-size: 2.6rem;\n    font-weight: 800;\n    margin: 1.6rem 0 1.1rem 0;\n}\n</style>",
+    "<div class=\"campaign-title\">Overview Ads</div>"
+  ],
+  "metrics": [],
+  "selectboxes": [],
+  "segmented_controls": [],
+  "info": [],
+  "warning": [],
+  "error": [
+    "synthetic error"
+  ],
+  "charts": [],
+  "tables": []
+}

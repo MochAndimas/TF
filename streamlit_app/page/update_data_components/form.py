@@ -130,6 +130,9 @@ def resolve_date_input(mode: str, preset_key: str, presets: dict[str, tuple[dt.d
     return from_date, to_date
 
 
+resolve_or_render_update_date_range = resolve_date_input
+
+
 def render_update_form(*, snapshot_completed: bool = False, historical_csv_available: bool = False) -> dict[str, object]:
     """Render the update-data form and return normalized selections."""
     presets = date_presets(dt.date.today())

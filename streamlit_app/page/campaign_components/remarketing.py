@@ -14,3 +14,6 @@ def build_performance_table(detail_rows: list[dict]):
         detail_rows=detail_rows,
         selectbox_key="remarketing_performance_level",
     )
+
+
+select_and_build_performance_table = build_performance_table

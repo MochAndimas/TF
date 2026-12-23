@@ -1,0 +1,5579 @@
+{
+  "campaign": {
+    "body": {
+      "api_version": "v1",
+      "data": {
+        "ads_campaign_details": {
+          "facebook": {
+            "from_date": "2026-11-01",
+            "rows": [],
+            "source": "facebook",
+            "to_date": "2026-11-01"
+          },
+          "google": {
+            "from_date": "2026-11-01",
+            "rows": [
+              {
+                "ad_group": "Synthetic group",
+                "ad_name": "Synthetic ad",
+                "campaign_id": "synthetic",
+                "campaign_name": "GG - UA - Synthetic",
+                "campaign_source": "google_ads",
+                "clicks": 3,
+                "impressions": 7,
+                "leads": 3.0,
+                "spend": 100.0
+              }
+            ],
+            "source": "google",
+            "to_date": "2026-11-01"
+          },
+          "gpt_ads": {
+            "from_date": "2026-11-01",
+            "rows": [],
+            "source": "gpt_ads",
+            "to_date": "2026-11-01"
+          },
+          "tiktok": {
+            "from_date": "2026-11-01",
+            "rows": [],
+            "source": "tiktok",
+            "to_date": "2026-11-01"
+          }
+        },
+        "ads_metrics_with_growth": {
+          "facebook": {
+            "current_period": {
+              "from_date": "2026-11-01",
+              "metrics": {
+                "clicks": 0,
+                "cost": 0.0,
+                "cost_leads": 0.0,
+                "impressions": 0,
+                "leads": 0
+              },
+              "to_date": "2026-11-01"
+            },
+            "growth_percentage": {
+              "clicks": 0.0,
+              "cost": 0.0,
+              "cost_leads": 0.0,
+              "impressions": 0.0,
+              "leads": 0.0
+            },
+            "previous_period": {
+              "from_date": "2026-10-31",
+              "metrics": {
+                "clicks": 0,
+                "cost": 0.0,
+                "cost_leads": 0.0,
+                "impressions": 0,
+                "leads": 0
+              },
+              "to_date": "2026-10-31"
+            }
+          },
+          "google": {
+            "current_period": {
+              "from_date": "2026-11-01",
+              "metrics": {
+                "clicks": 3,
+                "cost": 100.0,
+                "cost_leads": 33.33,
+                "impressions": 7,
+                "leads": 3
+              },
+              "to_date": "2026-11-01"
+            },
+            "growth_percentage": {
+              "clicks": 100.0,
+              "cost": 100.0,
+              "cost_leads": 100.0,
+              "impressions": 100.0,
+              "leads": 100.0
+            },
+            "previous_period": {
+              "from_date": "2026-10-31",
+              "metrics": {
+                "clicks": 0,
+                "cost": 0.0,
+                "cost_leads": 0.0,
+                "impressions": 0,
+                "leads": 0
+              },
+              "to_date": "2026-10-31"
+            }
+          },
+          "gpt_ads": {
+            "current_period": {
+              "from_date": "2026-11-01",
+              "metrics": {
+                "clicks": 0,
+                "cost": 0.0,
+                "cost_leads": 0.0,
+                "impressions": 0,
+                "leads": 0
+              },
+              "to_date": "2026-11-01"
+            },
+            "growth_percentage": {
+              "clicks": 0.0,
+              "cost": 0.0,
+              "cost_leads": 0.0,
+              "impressions": 0.0,
+              "leads": 0.0
+            },
+            "previous_period": {
+              "from_date": "2026-10-31",
+              "metrics": {
+                "clicks": 0,
+                "cost": 0.0,
+                "cost_leads": 0.0,
+                "impressions": 0,
+                "leads": 0
+              },
+              "to_date": "2026-10-31"
+            }
+          },
+          "tiktok": {
+            "current_period": {
+              "from_date": "2026-11-01",
+              "metrics": {
+                "clicks": 0,
+                "cost": 0.0,
+                "cost_leads": 0.0,
+                "impressions": 0,
+                "leads": 0
+              },
+              "to_date": "2026-11-01"
+            },
+            "growth_percentage": {
+              "clicks": 0.0,
+              "cost": 0.0,
+              "cost_leads": 0.0,
+              "impressions": 0.0,
+              "leads": 0.0
+            },
+            "previous_period": {
+              "from_date": "2026-10-31",
+              "metrics": {
+                "clicks": 0,
+                "cost": 0.0,
+                "cost_leads": 0.0,
+                "impressions": 0,
+                "leads": 0
+              },
+              "to_date": "2026-10-31"
+            }
+          }
+        },
+        "leads_performance_charts": {
+          "facebook": {
+            "clicks_to_leads": {
+              "figure": {
+                "data": [],
+                "layout": {
+                  "annotations": [
+                    {
+                      "showarrow": false,
+                      "text": "No register data for selected date range",
+                      "x": 0.5,
+                      "xref": "paper",
+                      "y": 0.5,
+                      "yref": "paper"
+                    }
+                  ],
+                  "title": {
+                    "text": "Clicks To Register - Facebook"
+                  }
+                }
+              },
+              "from_date": "2026-11-01",
+              "rows": [],
+              "source": "facebook",
+              "to_date": "2026-11-01"
+            },
+            "cost_to_leads": {
+              "figure": {
+                "data": [],
+                "layout": {
+                  "annotations": [
+                    {
+                      "showarrow": false,
+                      "text": "No register data for selected date range",
+                      "x": 0.5,
+                      "xref": "paper",
+                      "y": 0.5,
+                      "yref": "paper"
+                    }
+                  ],
+                  "title": {
+                    "text": "Cost To Register - Facebook"
+                  }
+                }
+              },
+              "from_date": "2026-11-01",
+              "rows": [],
+              "source": "facebook",
+              "to_date": "2026-11-01"
+            },
+            "leads_by_periods": {
+              "figure": {
+                "data": [],
+                "layout": {
+                  "annotations": [
+                    {
+                      "showarrow": false,
+                      "text": "No register data for selected date range",
+                      "x": 0.5,
+                      "xref": "paper",
+                      "y": 0.5,
+                      "yref": "paper"
+                    }
+                  ],
+                  "title": {
+                    "text": "Register By Periods - Facebook"
+                  }
+                }
+              },
+              "from_date": "2026-11-01",
+              "rows": [],
+              "source": "facebook",
+              "to_date": "2026-11-01"
+            }
+          },
+          "google": {
+            "clicks_to_leads": {
+              "figure": {
+                "data": [
+                  {
+                    "hovertemplate": "<b>%{x}</b><br>Clicks: %{y:,}<extra></extra>",
+                    "name": "Clicks",
+                    "text": [
+                      "3"
+                    ],
+                    "textposition": "auto",
+                    "type": "bar",
+                    "x": [
+                      "Nov 01\n2026"
+                    ],
+                    "y": [
+                      3
+                    ]
+                  },
+                  {
+                    "hovertemplate": "<b>%{x}</b><br>Clicks/Register: %{y:,.2f}<extra></extra>",
+                    "mode": "lines+markers",
+                    "name": "Clicks Per Register",
+                    "type": "scatter",
+                    "x": [
+                      "Nov 01\n2026"
+                    ],
+                    "y": [
+                      1.0
+                    ],
+                    "yaxis": "y2"
+                  }
+                ],
+                "layout": {
+                  "legend": {
+                    "orientation": "h",
+                    "x": 0,
+                    "y": 1.1
+                  },
+                  "title": {
+                    "text": "Clicks To Register - Google"
+                  },
+                  "xaxis": {
+                    "title": {
+                      "text": "Date"
+                    },
+                    "type": "category"
+                  },
+                  "yaxis": {
+                    "title": {
+                      "text": "Clicks"
+                    }
+                  },
+                  "yaxis2": {
+                    "overlaying": "y",
+                    "side": "right",
+                    "title": {
+                      "text": "Clicks To Register"
+                    }
+                  }
+                }
+              },
+              "from_date": "2026-11-01",
+              "rows": [
+                {
+                  "clicks": 3,
+                  "clicks_leads": 1.0,
+                  "cost": 100.0,
+                  "cost_leads": 33.33,
+                  "date": "2026-11-01",
+                  "leads": 3.0
+                }
+              ],
+              "source": "google",
+              "to_date": "2026-11-01"
+            },
+            "cost_to_leads": {
+              "figure": {
+                "data": [
+                  {
+                    "hovertemplate": "<b>%{x}</b><br>Cost: Rp. %{y:,.0f}<extra></extra>",
+                    "name": "Cost",
+                    "text": [
+                      "Rp. 100"
+                    ],
+                    "textposition": "auto",
+                    "type": "bar",
+                    "x": [
+                      "Nov 01\n2026"
+                    ],
+                    "y": [
+                      100.0
+                    ]
+                  },
+                  {
+                    "hovertemplate": "<b>%{x}</b><br>Cost/Register: %{y:,.2f}<extra></extra>",
+                    "mode": "lines+markers",
+                    "name": "Cost Per Register",
+                    "type": "scatter",
+                    "x": [
+                      "Nov 01\n2026"
+                    ],
+                    "y": [
+                      33.33
+                    ],
+                    "yaxis": "y2"
+                  }
+                ],
+                "layout": {
+                  "legend": {
+                    "orientation": "h",
+                    "x": 0,
+                    "y": 1.1
+                  },
+                  "title": {
+                    "text": "Cost To Register - Google"
+                  },
+                  "xaxis": {
+                    "title": {
+                      "text": "Date"
+                    },
+                    "type": "category"
+                  },
+                  "yaxis": {
+                    "title": {
+                      "text": "Cost"
+                    }
+                  },
+                  "yaxis2": {
+                    "overlaying": "y",
+                    "side": "right",
+                    "title": {
+                      "text": "Cost To Register"
+                    }
+                  }
+                }
+              },
+              "from_date": "2026-11-01",
+              "rows": [
+                {
+                  "clicks": 3,
+                  "clicks_leads": 1.0,
+                  "cost": 100.0,
+                  "cost_leads": 33.33,
+                  "date": "2026-11-01",
+                  "leads": 3.0
+                }
+              ],
+              "source": "google",
+              "to_date": "2026-11-01"
+            },
+            "leads_by_periods": {
+              "figure": {
+                "data": [
+                  {
+                    "hovertemplate": "<b>%{x}</b><br>Register: %{y:,}<extra></extra>",
+                    "name": "Register",
+                    "text": [
+                      "3"
+                    ],
+                    "textposition": "auto",
+                    "type": "bar",
+                    "x": [
+                      "Nov 01\n2026"
+                    ],
+                    "y": [
+                      3
+                    ]
+                  }
+                ],
+                "layout": {
+                  "legend": {
+                    "orientation": "h",
+                    "x": 0,
+                    "y": 1.1
+                  },
+                  "title": {
+                    "text": "Register By Periods - Google"
+                  },
+                  "xaxis": {
+                    "title": {
+                      "text": "Date"
+                    },
+                    "type": "category"
+                  },
+                  "yaxis": {
+                    "title": {
+                      "text": "Total Register"
+                    }
+                  }
+                }
+              },
+              "from_date": "2026-11-01",
+              "rows": [
+                {
+                  "clicks": 3,
+                  "clicks_leads": 1.0,
+                  "cost": 100.0,
+                  "cost_leads": 33.33,
+                  "date": "2026-11-01",
+                  "leads": 3.0
+                }
+              ],
+              "source": "google",
+              "to_date": "2026-11-01"
+            }
+          },
+          "gpt_ads": {
+            "clicks_to_leads": {
+              "figure": {
+                "data": [],
+                "layout": {
+                  "annotations": [
+                    {
+                      "showarrow": false,
+                      "text": "No register data for selected date range",
+                      "x": 0.5,
+                      "xref": "paper",
+                      "y": 0.5,
+                      "yref": "paper"
+                    }
+                  ],
+                  "title": {
+                    "text": "Clicks To Register - Gpt_Ads"
+                  }
+                }
+              },
+              "from_date": "2026-11-01",
+              "rows": [],
+              "source": "gpt_ads",
+              "to_date": "2026-11-01"
+            },
+            "cost_to_leads": {
+              "figure": {
+                "data": [],
+                "layout": {
+                  "annotations": [
+                    {
+                      "showarrow": false,
+                      "text": "No register data for selected date range",
+                      "x": 0.5,
+                      "xref": "paper",
+                      "y": 0.5,
+                      "yref": "paper"
+                    }
+                  ],
+                  "title": {
+                    "text": "Cost To Register - Gpt_Ads"
+                  }
+                }
+              },
+              "from_date": "2026-11-01",
+              "rows": [],
+              "source": "gpt_ads",
+              "to_date": "2026-11-01"
+            },
+            "leads_by_periods": {
+              "figure": {
+                "data": [],
+                "layout": {
+                  "annotations": [
+                    {
+                      "showarrow": false,
+                      "text": "No register data for selected date range",
+                      "x": 0.5,
+                      "xref": "paper",
+                      "y": 0.5,
+                      "yref": "paper"
+                    }
+                  ],
+                  "title": {
+                    "text": "Register By Periods - Gpt_Ads"
+                  }
+                }
+              },
+              "from_date": "2026-11-01",
+              "rows": [],
+              "source": "gpt_ads",
+              "to_date": "2026-11-01"
+            }
+          },
+          "tiktok": {
+            "clicks_to_leads": {
+              "figure": {
+                "data": [],
+                "layout": {
+                  "annotations": [
+                    {
+                      "showarrow": false,
+                      "text": "No register data for selected date range",
+                      "x": 0.5,
+                      "xref": "paper",
+                      "y": 0.5,
+                      "yref": "paper"
+                    }
+                  ],
+                  "title": {
+                    "text": "Clicks To Register - Tiktok"
+                  }
+                }
+              },
+              "from_date": "2026-11-01",
+              "rows": [],
+              "source": "tiktok",
+              "to_date": "2026-11-01"
+            },
+            "cost_to_leads": {
+              "figure": {
+                "data": [],
+                "layout": {
+                  "annotations": [
+                    {
+                      "showarrow": false,
+                      "text": "No register data for selected date range",
+                      "x": 0.5,
+                      "xref": "paper",
+                      "y": 0.5,
+                      "yref": "paper"
+                    }
+                  ],
+                  "title": {
+                    "text": "Cost To Register - Tiktok"
+                  }
+                }
+              },
+              "from_date": "2026-11-01",
+              "rows": [],
+              "source": "tiktok",
+              "to_date": "2026-11-01"
+            },
+            "leads_by_periods": {
+              "figure": {
+                "data": [],
+                "layout": {
+                  "annotations": [
+                    {
+                      "showarrow": false,
+                      "text": "No register data for selected date range",
+                      "x": 0.5,
+                      "xref": "paper",
+                      "y": 0.5,
+                      "yref": "paper"
+                    }
+                  ],
+                  "title": {
+                    "text": "Register By Periods - Tiktok"
+                  }
+                }
+              },
+              "from_date": "2026-11-01",
+              "rows": [],
+              "source": "tiktok",
+              "to_date": "2026-11-01"
+            }
+          }
+        },
+        "ua_insight_charts": {
+          "cumulative": {
+            "facebook": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Facebook Cumulative Register vs Spend (Ad Group)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "facebook",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Facebook Cumulative Register vs Spend (Ad Name)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "facebook",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Facebook Cumulative Register vs Spend (Campaign Id)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "facebook",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              }
+            },
+            "google": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [
+                    {
+                      "hovertemplate": "<b>%{fullData.name}</b><br>Cum Spend: Rp %{x:,.0f}<br>Cum Register: %{y:,.0f}<extra></extra>",
+                      "mode": "lines+markers",
+                      "name": "Synthetic group",
+                      "type": "scatter",
+                      "x": {
+                        "bdata": "AAAAAAAAWUA=",
+                        "dtype": "f8"
+                      },
+                      "y": {
+                        "bdata": "AAAAAAAACEA=",
+                        "dtype": "f8"
+                      }
+                    }
+                  ],
+                  "layout": {
+                    "legend": {
+                      "orientation": "h",
+                      "x": 0,
+                      "y": 1.12
+                    },
+                    "title": {
+                      "text": "Google Cumulative Register vs Spend (Ad Group)"
+                    },
+                    "xaxis": {
+                      "title": {
+                        "text": "Cumulative Spend"
+                      }
+                    },
+                    "yaxis": {
+                      "title": {
+                        "text": "Cumulative Register"
+                      }
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [
+                  {
+                    "clicks": 3,
+                    "cost": 100.0,
+                    "date": "2026-11-01",
+                    "dimension_name": "Synthetic group",
+                    "impressions": 7,
+                    "leads": 3.0
+                  }
+                ],
+                "source": "google",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [
+                    {
+                      "hovertemplate": "<b>%{fullData.name}</b><br>Cum Spend: Rp %{x:,.0f}<br>Cum Register: %{y:,.0f}<extra></extra>",
+                      "mode": "lines+markers",
+                      "name": "Synthetic ad",
+                      "type": "scatter",
+                      "x": {
+                        "bdata": "AAAAAAAAWUA=",
+                        "dtype": "f8"
+                      },
+                      "y": {
+                        "bdata": "AAAAAAAACEA=",
+                        "dtype": "f8"
+                      }
+                    }
+                  ],
+                  "layout": {
+                    "legend": {
+                      "orientation": "h",
+                      "x": 0,
+                      "y": 1.12
+                    },
+                    "title": {
+                      "text": "Google Cumulative Register vs Spend (Ad Name)"
+                    },
+                    "xaxis": {
+                      "title": {
+                        "text": "Cumulative Spend"
+                      }
+                    },
+                    "yaxis": {
+                      "title": {
+                        "text": "Cumulative Register"
+                      }
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [
+                  {
+                    "clicks": 3,
+                    "cost": 100.0,
+                    "date": "2026-11-01",
+                    "dimension_name": "Synthetic ad",
+                    "impressions": 7,
+                    "leads": 3.0
+                  }
+                ],
+                "source": "google",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [
+                    {
+                      "hovertemplate": "<b>%{fullData.name}</b><br>Cum Spend: Rp %{x:,.0f}<br>Cum Register: %{y:,.0f}<extra></extra>",
+                      "mode": "lines+markers",
+                      "name": "synthetic",
+                      "type": "scatter",
+                      "x": {
+                        "bdata": "AAAAAAAAWUA=",
+                        "dtype": "f8"
+                      },
+                      "y": {
+                        "bdata": "AAAAAAAACEA=",
+                        "dtype": "f8"
+                      }
+                    }
+                  ],
+                  "layout": {
+                    "legend": {
+                      "orientation": "h",
+                      "x": 0,
+                      "y": 1.12
+                    },
+                    "title": {
+                      "text": "Google Cumulative Register vs Spend (Campaign Id)"
+                    },
+                    "xaxis": {
+                      "title": {
+                        "text": "Cumulative Spend"
+                      }
+                    },
+                    "yaxis": {
+                      "title": {
+                        "text": "Cumulative Register"
+                      }
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [
+                  {
+                    "clicks": 3,
+                    "cost": 100.0,
+                    "date": "2026-11-01",
+                    "dimension_name": "synthetic",
+                    "impressions": 7,
+                    "leads": 3.0
+                  }
+                ],
+                "source": "google",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              }
+            },
+            "gpt_ads": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Gpt Ads Cumulative Register vs Spend (Ad Group)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "gpt_ads",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Gpt Ads Cumulative Register vs Spend (Ad Name)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "gpt_ads",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Gpt Ads Cumulative Register vs Spend (Campaign Id)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "gpt_ads",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              }
+            },
+            "tiktok": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Tiktok Cumulative Register vs Spend (Ad Group)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "tiktok",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Tiktok Cumulative Register vs Spend (Ad Name)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "tiktok",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Tiktok Cumulative Register vs Spend (Campaign Id)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "tiktok",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              }
+            }
+          },
+          "daily_mix": {
+            "facebook": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Facebook Daily Mix (Ad Group)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "facebook",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Facebook Daily Mix (Ad Name)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "facebook",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Facebook Daily Mix (Campaign Id)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "facebook",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              }
+            },
+            "google": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [
+                    {
+                      "hovertemplate": "<b>%{x}</b><br>Register: %{y:,}<extra></extra>",
+                      "name": "Synthetic group",
+                      "type": "bar",
+                      "x": [
+                        "Nov 01\n2026"
+                      ],
+                      "y": {
+                        "bdata": "AAAAAAAACEA=",
+                        "dtype": "f8"
+                      }
+                    }
+                  ],
+                  "layout": {
+                    "barmode": "stack",
+                    "legend": {
+                      "orientation": "h",
+                      "x": 0,
+                      "y": 1.12
+                    },
+                    "title": {
+                      "text": "Google Daily Mix (Ad Group)"
+                    },
+                    "xaxis": {
+                      "title": {
+                        "text": "Date"
+                      },
+                      "type": "category"
+                    },
+                    "yaxis": {
+                      "title": {
+                        "text": "Register"
+                      }
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [
+                  {
+                    "Synthetic group": 3.0,
+                    "date": "2026-11-01"
+                  }
+                ],
+                "source": "google",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [
+                    {
+                      "hovertemplate": "<b>%{x}</b><br>Register: %{y:,}<extra></extra>",
+                      "name": "Synthetic ad",
+                      "type": "bar",
+                      "x": [
+                        "Nov 01\n2026"
+                      ],
+                      "y": {
+                        "bdata": "AAAAAAAACEA=",
+                        "dtype": "f8"
+                      }
+                    }
+                  ],
+                  "layout": {
+                    "barmode": "stack",
+                    "legend": {
+                      "orientation": "h",
+                      "x": 0,
+                      "y": 1.12
+                    },
+                    "title": {
+                      "text": "Google Daily Mix (Ad Name)"
+                    },
+                    "xaxis": {
+                      "title": {
+                        "text": "Date"
+                      },
+                      "type": "category"
+                    },
+                    "yaxis": {
+                      "title": {
+                        "text": "Register"
+                      }
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [
+                  {
+                    "Synthetic ad": 3.0,
+                    "date": "2026-11-01"
+                  }
+                ],
+                "source": "google",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [
+                    {
+                      "hovertemplate": "<b>%{x}</b><br>Register: %{y:,}<extra></extra>",
+                      "name": "synthetic",
+                      "type": "bar",
+                      "x": [
+                        "Nov 01\n2026"
+                      ],
+                      "y": {
+                        "bdata": "AAAAAAAACEA=",
+                        "dtype": "f8"
+                      }
+                    }
+                  ],
+                  "layout": {
+                    "barmode": "stack",
+                    "legend": {
+                      "orientation": "h",
+                      "x": 0,
+                      "y": 1.12
+                    },
+                    "title": {
+                      "text": "Google Daily Mix (Campaign Id)"
+                    },
+                    "xaxis": {
+                      "title": {
+                        "text": "Date"
+                      },
+                      "type": "category"
+                    },
+                    "yaxis": {
+                      "title": {
+                        "text": "Register"
+                      }
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [
+                  {
+                    "date": "2026-11-01",
+                    "synthetic": 3.0
+                  }
+                ],
+                "source": "google",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              }
+            },
+            "gpt_ads": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Gpt Ads Daily Mix (Ad Group)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "gpt_ads",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Gpt Ads Daily Mix (Ad Name)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "gpt_ads",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Gpt Ads Daily Mix (Campaign Id)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "gpt_ads",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              }
+            },
+            "tiktok": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Tiktok Daily Mix (Ad Group)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "tiktok",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Tiktok Daily Mix (Ad Name)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "tiktok",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Tiktok Daily Mix (Campaign Id)"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "tiktok",
+                "to_date": "2026-11-01",
+                "top_n": 8
+              }
+            }
+          },
+          "pacing_top_n": 8,
+          "ratio_top_n": 8,
+          "ratio_trends": {
+            "facebook": {
+              "ad_group": {
+                "click_per_lead": {
+                  "dimension": "ad_group",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Facebook Click per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_per_lead",
+                  "rows": [],
+                  "source": "facebook",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "click_through_lead": {
+                  "dimension": "ad_group",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Facebook Click Through Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_through_lead",
+                  "rows": [],
+                  "source": "facebook",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "cost_per_lead": {
+                  "dimension": "ad_group",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Facebook Cost per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "cost_per_lead",
+                  "rows": [],
+                  "source": "facebook",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                }
+              },
+              "ad_name": {
+                "click_per_lead": {
+                  "dimension": "ad_name",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Facebook Click per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_per_lead",
+                  "rows": [],
+                  "source": "facebook",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "click_through_lead": {
+                  "dimension": "ad_name",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Facebook Click Through Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_through_lead",
+                  "rows": [],
+                  "source": "facebook",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "cost_per_lead": {
+                  "dimension": "ad_name",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Facebook Cost per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "cost_per_lead",
+                  "rows": [],
+                  "source": "facebook",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                }
+              },
+              "campaign_id": {
+                "click_per_lead": {
+                  "dimension": "campaign_id",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Facebook Click per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_per_lead",
+                  "rows": [],
+                  "source": "facebook",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "click_through_lead": {
+                  "dimension": "campaign_id",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Facebook Click Through Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_through_lead",
+                  "rows": [],
+                  "source": "facebook",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "cost_per_lead": {
+                  "dimension": "campaign_id",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Facebook Cost per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "cost_per_lead",
+                  "rows": [],
+                  "source": "facebook",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                }
+              }
+            },
+            "google": {
+              "ad_group": {
+                "click_per_lead": {
+                  "dimension": "ad_group",
+                  "figure": {
+                    "data": [
+                      {
+                        "hovertemplate": "<b>%{fullData.name}</b><br><b>%{x}</b><br>Click per Register: %{y:,.2f}<extra></extra>",
+                        "mode": "lines+markers",
+                        "name": "Synthetic group",
+                        "type": "scatter",
+                        "x": [
+                          "Nov 01\n2026"
+                        ],
+                        "y": {
+                          "bdata": "AAAAAAAA8D8=",
+                          "dtype": "f8"
+                        }
+                      }
+                    ],
+                    "layout": {
+                      "legend": {
+                        "orientation": "h",
+                        "x": 0,
+                        "y": 1.12
+                      },
+                      "showlegend": true,
+                      "title": {
+                        "text": "Google Click per Register Trend (Ad Group)"
+                      },
+                      "xaxis": {
+                        "title": {
+                          "text": "Date"
+                        },
+                        "type": "category"
+                      },
+                      "yaxis": {
+                        "title": {
+                          "text": "Click per Register"
+                        }
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_per_lead",
+                  "rows": [
+                    {
+                      "clicks": 3,
+                      "cost": 100.0,
+                      "date": "2026-11-01",
+                      "dimension_name": "Synthetic group",
+                      "impressions": 7,
+                      "leads": 3.0
+                    }
+                  ],
+                  "source": "google",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "click_through_lead": {
+                  "dimension": "ad_group",
+                  "figure": {
+                    "data": [
+                      {
+                        "hovertemplate": "<b>%{fullData.name}</b><br><b>%{x}</b><br>Click Through Register: %{y:,.2f}%<extra></extra>",
+                        "mode": "lines+markers",
+                        "name": "Synthetic group",
+                        "type": "scatter",
+                        "x": [
+                          "Nov 01\n2026"
+                        ],
+                        "y": {
+                          "bdata": "AAAAAAAAWUA=",
+                          "dtype": "f8"
+                        }
+                      }
+                    ],
+                    "layout": {
+                      "legend": {
+                        "orientation": "h",
+                        "x": 0,
+                        "y": 1.12
+                      },
+                      "showlegend": true,
+                      "title": {
+                        "text": "Google Click Through Register Trend (Ad Group)"
+                      },
+                      "xaxis": {
+                        "title": {
+                          "text": "Date"
+                        },
+                        "type": "category"
+                      },
+                      "yaxis": {
+                        "title": {
+                          "text": "Click Through Register"
+                        }
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_through_lead",
+                  "rows": [
+                    {
+                      "clicks": 3,
+                      "cost": 100.0,
+                      "date": "2026-11-01",
+                      "dimension_name": "Synthetic group",
+                      "impressions": 7,
+                      "leads": 3.0
+                    }
+                  ],
+                  "source": "google",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "cost_per_lead": {
+                  "dimension": "ad_group",
+                  "figure": {
+                    "data": [
+                      {
+                        "hovertemplate": "<b>%{fullData.name}</b><br><b>%{x}</b><br>Cost per Register: %{y:,.2f}<extra></extra>",
+                        "mode": "lines+markers",
+                        "name": "Synthetic group",
+                        "type": "scatter",
+                        "x": [
+                          "Nov 01\n2026"
+                        ],
+                        "y": {
+                          "bdata": "CtejcD2qQEA=",
+                          "dtype": "f8"
+                        }
+                      }
+                    ],
+                    "layout": {
+                      "legend": {
+                        "orientation": "h",
+                        "x": 0,
+                        "y": 1.12
+                      },
+                      "showlegend": true,
+                      "title": {
+                        "text": "Google Cost per Register Trend (Ad Group)"
+                      },
+                      "xaxis": {
+                        "title": {
+                          "text": "Date"
+                        },
+                        "type": "category"
+                      },
+                      "yaxis": {
+                        "title": {
+                          "text": "Cost per Register"
+                        }
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "cost_per_lead",
+                  "rows": [
+                    {
+                      "clicks": 3,
+                      "cost": 100.0,
+                      "date": "2026-11-01",
+                      "dimension_name": "Synthetic group",
+                      "impressions": 7,
+                      "leads": 3.0
+                    }
+                  ],
+                  "source": "google",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                }
+              },
+              "ad_name": {
+                "click_per_lead": {
+                  "dimension": "ad_name",
+                  "figure": {
+                    "data": [
+                      {
+                        "hovertemplate": "<b>%{fullData.name}</b><br><b>%{x}</b><br>Click per Register: %{y:,.2f}<extra></extra>",
+                        "mode": "lines+markers",
+                        "name": "Synthetic ad",
+                        "type": "scatter",
+                        "x": [
+                          "Nov 01\n2026"
+                        ],
+                        "y": {
+                          "bdata": "AAAAAAAA8D8=",
+                          "dtype": "f8"
+                        }
+                      }
+                    ],
+                    "layout": {
+                      "legend": {
+                        "orientation": "h",
+                        "x": 0,
+                        "y": 1.12
+                      },
+                      "showlegend": true,
+                      "title": {
+                        "text": "Google Click per Register Trend (Ad Name)"
+                      },
+                      "xaxis": {
+                        "title": {
+                          "text": "Date"
+                        },
+                        "type": "category"
+                      },
+                      "yaxis": {
+                        "title": {
+                          "text": "Click per Register"
+                        }
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_per_lead",
+                  "rows": [
+                    {
+                      "clicks": 3,
+                      "cost": 100.0,
+                      "date": "2026-11-01",
+                      "dimension_name": "Synthetic ad",
+                      "impressions": 7,
+                      "leads": 3.0
+                    }
+                  ],
+                  "source": "google",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "click_through_lead": {
+                  "dimension": "ad_name",
+                  "figure": {
+                    "data": [
+                      {
+                        "hovertemplate": "<b>%{fullData.name}</b><br><b>%{x}</b><br>Click Through Register: %{y:,.2f}%<extra></extra>",
+                        "mode": "lines+markers",
+                        "name": "Synthetic ad",
+                        "type": "scatter",
+                        "x": [
+                          "Nov 01\n2026"
+                        ],
+                        "y": {
+                          "bdata": "AAAAAAAAWUA=",
+                          "dtype": "f8"
+                        }
+                      }
+                    ],
+                    "layout": {
+                      "legend": {
+                        "orientation": "h",
+                        "x": 0,
+                        "y": 1.12
+                      },
+                      "showlegend": true,
+                      "title": {
+                        "text": "Google Click Through Register Trend (Ad Name)"
+                      },
+                      "xaxis": {
+                        "title": {
+                          "text": "Date"
+                        },
+                        "type": "category"
+                      },
+                      "yaxis": {
+                        "title": {
+                          "text": "Click Through Register"
+                        }
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_through_lead",
+                  "rows": [
+                    {
+                      "clicks": 3,
+                      "cost": 100.0,
+                      "date": "2026-11-01",
+                      "dimension_name": "Synthetic ad",
+                      "impressions": 7,
+                      "leads": 3.0
+                    }
+                  ],
+                  "source": "google",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "cost_per_lead": {
+                  "dimension": "ad_name",
+                  "figure": {
+                    "data": [
+                      {
+                        "hovertemplate": "<b>%{fullData.name}</b><br><b>%{x}</b><br>Cost per Register: %{y:,.2f}<extra></extra>",
+                        "mode": "lines+markers",
+                        "name": "Synthetic ad",
+                        "type": "scatter",
+                        "x": [
+                          "Nov 01\n2026"
+                        ],
+                        "y": {
+                          "bdata": "CtejcD2qQEA=",
+                          "dtype": "f8"
+                        }
+                      }
+                    ],
+                    "layout": {
+                      "legend": {
+                        "orientation": "h",
+                        "x": 0,
+                        "y": 1.12
+                      },
+                      "showlegend": true,
+                      "title": {
+                        "text": "Google Cost per Register Trend (Ad Name)"
+                      },
+                      "xaxis": {
+                        "title": {
+                          "text": "Date"
+                        },
+                        "type": "category"
+                      },
+                      "yaxis": {
+                        "title": {
+                          "text": "Cost per Register"
+                        }
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "cost_per_lead",
+                  "rows": [
+                    {
+                      "clicks": 3,
+                      "cost": 100.0,
+                      "date": "2026-11-01",
+                      "dimension_name": "Synthetic ad",
+                      "impressions": 7,
+                      "leads": 3.0
+                    }
+                  ],
+                  "source": "google",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                }
+              },
+              "campaign_id": {
+                "click_per_lead": {
+                  "dimension": "campaign_id",
+                  "figure": {
+                    "data": [
+                      {
+                        "hovertemplate": "<b>%{fullData.name}</b><br><b>%{x}</b><br>Click per Register: %{y:,.2f}<extra></extra>",
+                        "mode": "lines+markers",
+                        "name": "synthetic",
+                        "type": "scatter",
+                        "x": [
+                          "Nov 01\n2026"
+                        ],
+                        "y": {
+                          "bdata": "AAAAAAAA8D8=",
+                          "dtype": "f8"
+                        }
+                      }
+                    ],
+                    "layout": {
+                      "legend": {
+                        "orientation": "h",
+                        "x": 0,
+                        "y": 1.12
+                      },
+                      "showlegend": false,
+                      "title": {
+                        "text": "Google Click per Register Trend (Campaign Id)"
+                      },
+                      "xaxis": {
+                        "title": {
+                          "text": "Date"
+                        },
+                        "type": "category"
+                      },
+                      "yaxis": {
+                        "title": {
+                          "text": "Click per Register"
+                        }
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_per_lead",
+                  "rows": [
+                    {
+                      "clicks": 3,
+                      "cost": 100.0,
+                      "date": "2026-11-01",
+                      "dimension_name": "synthetic",
+                      "impressions": 7,
+                      "leads": 3.0
+                    }
+                  ],
+                  "source": "google",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "click_through_lead": {
+                  "dimension": "campaign_id",
+                  "figure": {
+                    "data": [
+                      {
+                        "hovertemplate": "<b>%{fullData.name}</b><br><b>%{x}</b><br>Click Through Register: %{y:,.2f}%<extra></extra>",
+                        "mode": "lines+markers",
+                        "name": "synthetic",
+                        "type": "scatter",
+                        "x": [
+                          "Nov 01\n2026"
+                        ],
+                        "y": {
+                          "bdata": "AAAAAAAAWUA=",
+                          "dtype": "f8"
+                        }
+                      }
+                    ],
+                    "layout": {
+                      "legend": {
+                        "orientation": "h",
+                        "x": 0,
+                        "y": 1.12
+                      },
+                      "showlegend": false,
+                      "title": {
+                        "text": "Google Click Through Register Trend (Campaign Id)"
+                      },
+                      "xaxis": {
+                        "title": {
+                          "text": "Date"
+                        },
+                        "type": "category"
+                      },
+                      "yaxis": {
+                        "title": {
+                          "text": "Click Through Register"
+                        }
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_through_lead",
+                  "rows": [
+                    {
+                      "clicks": 3,
+                      "cost": 100.0,
+                      "date": "2026-11-01",
+                      "dimension_name": "synthetic",
+                      "impressions": 7,
+                      "leads": 3.0
+                    }
+                  ],
+                  "source": "google",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "cost_per_lead": {
+                  "dimension": "campaign_id",
+                  "figure": {
+                    "data": [
+                      {
+                        "hovertemplate": "<b>%{fullData.name}</b><br><b>%{x}</b><br>Cost per Register: %{y:,.2f}<extra></extra>",
+                        "mode": "lines+markers",
+                        "name": "synthetic",
+                        "type": "scatter",
+                        "x": [
+                          "Nov 01\n2026"
+                        ],
+                        "y": {
+                          "bdata": "CtejcD2qQEA=",
+                          "dtype": "f8"
+                        }
+                      }
+                    ],
+                    "layout": {
+                      "legend": {
+                        "orientation": "h",
+                        "x": 0,
+                        "y": 1.12
+                      },
+                      "showlegend": false,
+                      "title": {
+                        "text": "Google Cost per Register Trend (Campaign Id)"
+                      },
+                      "xaxis": {
+                        "title": {
+                          "text": "Date"
+                        },
+                        "type": "category"
+                      },
+                      "yaxis": {
+                        "title": {
+                          "text": "Cost per Register"
+                        }
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "cost_per_lead",
+                  "rows": [
+                    {
+                      "clicks": 3,
+                      "cost": 100.0,
+                      "date": "2026-11-01",
+                      "dimension_name": "synthetic",
+                      "impressions": 7,
+                      "leads": 3.0
+                    }
+                  ],
+                  "source": "google",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                }
+              }
+            },
+            "gpt_ads": {
+              "ad_group": {
+                "click_per_lead": {
+                  "dimension": "ad_group",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Gpt Ads Click per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_per_lead",
+                  "rows": [],
+                  "source": "gpt_ads",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "click_through_lead": {
+                  "dimension": "ad_group",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Gpt Ads Click Through Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_through_lead",
+                  "rows": [],
+                  "source": "gpt_ads",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "cost_per_lead": {
+                  "dimension": "ad_group",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Gpt Ads Cost per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "cost_per_lead",
+                  "rows": [],
+                  "source": "gpt_ads",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                }
+              },
+              "ad_name": {
+                "click_per_lead": {
+                  "dimension": "ad_name",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Gpt Ads Click per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_per_lead",
+                  "rows": [],
+                  "source": "gpt_ads",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "click_through_lead": {
+                  "dimension": "ad_name",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Gpt Ads Click Through Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_through_lead",
+                  "rows": [],
+                  "source": "gpt_ads",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "cost_per_lead": {
+                  "dimension": "ad_name",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Gpt Ads Cost per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "cost_per_lead",
+                  "rows": [],
+                  "source": "gpt_ads",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                }
+              },
+              "campaign_id": {
+                "click_per_lead": {
+                  "dimension": "campaign_id",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Gpt Ads Click per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_per_lead",
+                  "rows": [],
+                  "source": "gpt_ads",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "click_through_lead": {
+                  "dimension": "campaign_id",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Gpt Ads Click Through Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_through_lead",
+                  "rows": [],
+                  "source": "gpt_ads",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "cost_per_lead": {
+                  "dimension": "campaign_id",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Gpt Ads Cost per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "cost_per_lead",
+                  "rows": [],
+                  "source": "gpt_ads",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                }
+              }
+            },
+            "tiktok": {
+              "ad_group": {
+                "click_per_lead": {
+                  "dimension": "ad_group",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Tiktok Click per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_per_lead",
+                  "rows": [],
+                  "source": "tiktok",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "click_through_lead": {
+                  "dimension": "ad_group",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Tiktok Click Through Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_through_lead",
+                  "rows": [],
+                  "source": "tiktok",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "cost_per_lead": {
+                  "dimension": "ad_group",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Tiktok Cost per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "cost_per_lead",
+                  "rows": [],
+                  "source": "tiktok",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                }
+              },
+              "ad_name": {
+                "click_per_lead": {
+                  "dimension": "ad_name",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Tiktok Click per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_per_lead",
+                  "rows": [],
+                  "source": "tiktok",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "click_through_lead": {
+                  "dimension": "ad_name",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Tiktok Click Through Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_through_lead",
+                  "rows": [],
+                  "source": "tiktok",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "cost_per_lead": {
+                  "dimension": "ad_name",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Tiktok Cost per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "cost_per_lead",
+                  "rows": [],
+                  "source": "tiktok",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                }
+              },
+              "campaign_id": {
+                "click_per_lead": {
+                  "dimension": "campaign_id",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Tiktok Click per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_per_lead",
+                  "rows": [],
+                  "source": "tiktok",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "click_through_lead": {
+                  "dimension": "campaign_id",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Tiktok Click Through Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "click_through_lead",
+                  "rows": [],
+                  "source": "tiktok",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                },
+                "cost_per_lead": {
+                  "dimension": "campaign_id",
+                  "figure": {
+                    "data": [],
+                    "layout": {
+                      "annotations": [
+                        {
+                          "showarrow": false,
+                          "text": "No campaign data for selected date range",
+                          "x": 0.5,
+                          "xref": "paper",
+                          "y": 0.5,
+                          "yref": "paper"
+                        }
+                      ],
+                      "title": {
+                        "text": "Tiktok Cost per Register Trend"
+                      }
+                    }
+                  },
+                  "from_date": "2026-11-01",
+                  "metric": "cost_per_lead",
+                  "rows": [],
+                  "source": "tiktok",
+                  "to_date": "2026-11-01",
+                  "top_n": 8
+                }
+              }
+            }
+          },
+          "spend_vs_leads": {
+            "facebook": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Facebook Spend vs Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "facebook",
+                "to_date": "2026-11-01"
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Facebook Spend vs Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "facebook",
+                "to_date": "2026-11-01"
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Facebook Spend vs Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "facebook",
+                "to_date": "2026-11-01"
+              }
+            },
+            "google": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [
+                    {
+                      "customdata": {
+                        "bdata": "AAAAAAAACECuR+F6FG5FQA==",
+                        "dtype": "f8",
+                        "shape": "1, 2"
+                      },
+                      "hovertemplate": "<b>%{text}</b><br>Spend: Rp %{x:,.0f}<br>Register: %{y:,}<br>Clicks: %{customdata[0]:,.0f}<br>CTR: %{customdata[1]:,.2f}%<extra></extra>",
+                      "marker": {
+                        "color": {
+                          "bdata": "rkfhehRuRUA=",
+                          "dtype": "f8"
+                        },
+                        "colorbar": {
+                          "title": {
+                            "text": "CTR %"
+                          }
+                        },
+                        "colorscale": [
+                          [
+                            0.0,
+                            "#440154"
+                          ],
+                          [
+                            0.1111111111111111,
+                            "#482878"
+                          ],
+                          [
+                            0.2222222222222222,
+                            "#3e4989"
+                          ],
+                          [
+                            0.3333333333333333,
+                            "#31688e"
+                          ],
+                          [
+                            0.4444444444444444,
+                            "#26828e"
+                          ],
+                          [
+                            0.5555555555555556,
+                            "#1f9e89"
+                          ],
+                          [
+                            0.6666666666666666,
+                            "#35b779"
+                          ],
+                          [
+                            0.7777777777777778,
+                            "#6ece58"
+                          ],
+                          [
+                            0.8888888888888888,
+                            "#b5de2b"
+                          ],
+                          [
+                            1.0,
+                            "#fde725"
+                          ]
+                        ],
+                        "line": {
+                          "width": 1
+                        },
+                        "showscale": true,
+                        "size": {
+                          "bdata": "AAAAAAAAIEA=",
+                          "dtype": "f8"
+                        }
+                      },
+                      "mode": "markers",
+                      "text": [
+                        "Synthetic group"
+                      ],
+                      "type": "scatter",
+                      "x": {
+                        "bdata": "AAAAAAAAWUA=",
+                        "dtype": "f8"
+                      },
+                      "y": {
+                        "bdata": "AAAAAAAACEA=",
+                        "dtype": "f8"
+                      }
+                    }
+                  ],
+                  "layout": {
+                    "title": {
+                      "text": "Google Spend vs Register"
+                    },
+                    "xaxis": {
+                      "title": {
+                        "text": "Spend (Rp)"
+                      }
+                    },
+                    "yaxis": {
+                      "title": {
+                        "text": "Register"
+                      }
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [
+                  {
+                    "campaign_source": "google_ads",
+                    "click_to_leads_pct": 100.0,
+                    "clicks": 3,
+                    "cost_leads": 33.33,
+                    "cpc": 33.33,
+                    "cpm": 14285.71,
+                    "ctr_pct": 42.86,
+                    "dimension_name": "Synthetic group",
+                    "impressions": 7,
+                    "leads": 3.0,
+                    "spend": 100.0
+                  }
+                ],
+                "source": "google",
+                "to_date": "2026-11-01"
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [
+                    {
+                      "customdata": {
+                        "bdata": "AAAAAAAACECuR+F6FG5FQA==",
+                        "dtype": "f8",
+                        "shape": "1, 2"
+                      },
+                      "hovertemplate": "<b>%{text}</b><br>Spend: Rp %{x:,.0f}<br>Register: %{y:,}<br>Clicks: %{customdata[0]:,.0f}<br>CTR: %{customdata[1]:,.2f}%<extra></extra>",
+                      "marker": {
+                        "color": {
+                          "bdata": "rkfhehRuRUA=",
+                          "dtype": "f8"
+                        },
+                        "colorbar": {
+                          "title": {
+                            "text": "CTR %"
+                          }
+                        },
+                        "colorscale": [
+                          [
+                            0.0,
+                            "#440154"
+                          ],
+                          [
+                            0.1111111111111111,
+                            "#482878"
+                          ],
+                          [
+                            0.2222222222222222,
+                            "#3e4989"
+                          ],
+                          [
+                            0.3333333333333333,
+                            "#31688e"
+                          ],
+                          [
+                            0.4444444444444444,
+                            "#26828e"
+                          ],
+                          [
+                            0.5555555555555556,
+                            "#1f9e89"
+                          ],
+                          [
+                            0.6666666666666666,
+                            "#35b779"
+                          ],
+                          [
+                            0.7777777777777778,
+                            "#6ece58"
+                          ],
+                          [
+                            0.8888888888888888,
+                            "#b5de2b"
+                          ],
+                          [
+                            1.0,
+                            "#fde725"
+                          ]
+                        ],
+                        "line": {
+                          "width": 1
+                        },
+                        "showscale": true,
+                        "size": {
+                          "bdata": "AAAAAAAAIEA=",
+                          "dtype": "f8"
+                        }
+                      },
+                      "mode": "markers",
+                      "text": [
+                        "Synthetic ad"
+                      ],
+                      "type": "scatter",
+                      "x": {
+                        "bdata": "AAAAAAAAWUA=",
+                        "dtype": "f8"
+                      },
+                      "y": {
+                        "bdata": "AAAAAAAACEA=",
+                        "dtype": "f8"
+                      }
+                    }
+                  ],
+                  "layout": {
+                    "title": {
+                      "text": "Google Spend vs Register"
+                    },
+                    "xaxis": {
+                      "title": {
+                        "text": "Spend (Rp)"
+                      }
+                    },
+                    "yaxis": {
+                      "title": {
+                        "text": "Register"
+                      }
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [
+                  {
+                    "campaign_source": "google_ads",
+                    "click_to_leads_pct": 100.0,
+                    "clicks": 3,
+                    "cost_leads": 33.33,
+                    "cpc": 33.33,
+                    "cpm": 14285.71,
+                    "ctr_pct": 42.86,
+                    "dimension_name": "Synthetic ad",
+                    "impressions": 7,
+                    "leads": 3.0,
+                    "spend": 100.0
+                  }
+                ],
+                "source": "google",
+                "to_date": "2026-11-01"
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [
+                    {
+                      "customdata": {
+                        "bdata": "AAAAAAAACECuR+F6FG5FQA==",
+                        "dtype": "f8",
+                        "shape": "1, 2"
+                      },
+                      "hovertemplate": "<b>%{text}</b><br>Spend: Rp %{x:,.0f}<br>Register: %{y:,}<br>Clicks: %{customdata[0]:,.0f}<br>CTR: %{customdata[1]:,.2f}%<extra></extra>",
+                      "marker": {
+                        "color": {
+                          "bdata": "rkfhehRuRUA=",
+                          "dtype": "f8"
+                        },
+                        "colorbar": {
+                          "title": {
+                            "text": "CTR %"
+                          }
+                        },
+                        "colorscale": [
+                          [
+                            0.0,
+                            "#440154"
+                          ],
+                          [
+                            0.1111111111111111,
+                            "#482878"
+                          ],
+                          [
+                            0.2222222222222222,
+                            "#3e4989"
+                          ],
+                          [
+                            0.3333333333333333,
+                            "#31688e"
+                          ],
+                          [
+                            0.4444444444444444,
+                            "#26828e"
+                          ],
+                          [
+                            0.5555555555555556,
+                            "#1f9e89"
+                          ],
+                          [
+                            0.6666666666666666,
+                            "#35b779"
+                          ],
+                          [
+                            0.7777777777777778,
+                            "#6ece58"
+                          ],
+                          [
+                            0.8888888888888888,
+                            "#b5de2b"
+                          ],
+                          [
+                            1.0,
+                            "#fde725"
+                          ]
+                        ],
+                        "line": {
+                          "width": 1
+                        },
+                        "showscale": true,
+                        "size": {
+                          "bdata": "AAAAAAAAIEA=",
+                          "dtype": "f8"
+                        }
+                      },
+                      "mode": "markers",
+                      "text": [
+                        "synthetic"
+                      ],
+                      "type": "scatter",
+                      "x": {
+                        "bdata": "AAAAAAAAWUA=",
+                        "dtype": "f8"
+                      },
+                      "y": {
+                        "bdata": "AAAAAAAACEA=",
+                        "dtype": "f8"
+                      }
+                    }
+                  ],
+                  "layout": {
+                    "title": {
+                      "text": "Google Spend vs Register"
+                    },
+                    "xaxis": {
+                      "title": {
+                        "text": "Spend (Rp)"
+                      }
+                    },
+                    "yaxis": {
+                      "title": {
+                        "text": "Register"
+                      }
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [
+                  {
+                    "campaign_source": "google_ads",
+                    "click_to_leads_pct": 100.0,
+                    "clicks": 3,
+                    "cost_leads": 33.33,
+                    "cpc": 33.33,
+                    "cpm": 14285.71,
+                    "ctr_pct": 42.86,
+                    "dimension_name": "synthetic",
+                    "impressions": 7,
+                    "leads": 3.0,
+                    "spend": 100.0
+                  }
+                ],
+                "source": "google",
+                "to_date": "2026-11-01"
+              }
+            },
+            "gpt_ads": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Gpt Ads Spend vs Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "gpt_ads",
+                "to_date": "2026-11-01"
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Gpt Ads Spend vs Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "gpt_ads",
+                "to_date": "2026-11-01"
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Gpt Ads Spend vs Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "gpt_ads",
+                "to_date": "2026-11-01"
+              }
+            },
+            "tiktok": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Tiktok Spend vs Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "tiktok",
+                "to_date": "2026-11-01"
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Tiktok Spend vs Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "tiktok",
+                "to_date": "2026-11-01"
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Tiktok Spend vs Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "tiktok",
+                "to_date": "2026-11-01"
+              }
+            }
+          },
+          "top_leads": {
+            "facebook": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Top 10 Facebook by Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "facebook",
+                "to_date": "2026-11-01",
+                "top_n": 10
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Top 10 Facebook by Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "facebook",
+                "to_date": "2026-11-01",
+                "top_n": 10
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Top 10 Facebook by Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "facebook",
+                "to_date": "2026-11-01",
+                "top_n": 10
+              }
+            },
+            "google": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [
+                    {
+                      "customdata": {
+                        "bdata": "AAAAAAAAWUA=",
+                        "dtype": "f8"
+                      },
+                      "hovertemplate": "<b>%{y}</b><br>Register: %{x:,}<br>Spend: Rp %{customdata:,.0f}<extra></extra>",
+                      "orientation": "h",
+                      "text": [
+                        "3"
+                      ],
+                      "textposition": "auto",
+                      "type": "bar",
+                      "x": {
+                        "bdata": "AAAAAAAACEA=",
+                        "dtype": "f8"
+                      },
+                      "y": [
+                        "Synthetic group"
+                      ]
+                    }
+                  ],
+                  "layout": {
+                    "title": {
+                      "text": "Top 10 Google by Register"
+                    },
+                    "xaxis": {
+                      "title": {
+                        "text": "Register"
+                      }
+                    },
+                    "yaxis": {
+                      "title": {
+                        "text": ""
+                      }
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [
+                  {
+                    "campaign_source": "google_ads",
+                    "click_to_leads_pct": 100.0,
+                    "clicks": 3,
+                    "cost_leads": 33.33,
+                    "cpc": 33.33,
+                    "cpm": 14285.71,
+                    "ctr_pct": 42.86,
+                    "dimension_name": "Synthetic group",
+                    "impressions": 7,
+                    "leads": 3.0,
+                    "short_label": "Synthetic group",
+                    "spend": 100.0
+                  }
+                ],
+                "source": "google",
+                "to_date": "2026-11-01",
+                "top_n": 10
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [
+                    {
+                      "customdata": {
+                        "bdata": "AAAAAAAAWUA=",
+                        "dtype": "f8"
+                      },
+                      "hovertemplate": "<b>%{y}</b><br>Register: %{x:,}<br>Spend: Rp %{customdata:,.0f}<extra></extra>",
+                      "orientation": "h",
+                      "text": [
+                        "3"
+                      ],
+                      "textposition": "auto",
+                      "type": "bar",
+                      "x": {
+                        "bdata": "AAAAAAAACEA=",
+                        "dtype": "f8"
+                      },
+                      "y": [
+                        "Synthetic ad"
+                      ]
+                    }
+                  ],
+                  "layout": {
+                    "title": {
+                      "text": "Top 10 Google by Register"
+                    },
+                    "xaxis": {
+                      "title": {
+                        "text": "Register"
+                      }
+                    },
+                    "yaxis": {
+                      "title": {
+                        "text": ""
+                      }
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [
+                  {
+                    "campaign_source": "google_ads",
+                    "click_to_leads_pct": 100.0,
+                    "clicks": 3,
+                    "cost_leads": 33.33,
+                    "cpc": 33.33,
+                    "cpm": 14285.71,
+                    "ctr_pct": 42.86,
+                    "dimension_name": "Synthetic ad",
+                    "impressions": 7,
+                    "leads": 3.0,
+                    "short_label": "Synthetic ad",
+                    "spend": 100.0
+                  }
+                ],
+                "source": "google",
+                "to_date": "2026-11-01",
+                "top_n": 10
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [
+                    {
+                      "customdata": {
+                        "bdata": "AAAAAAAAWUA=",
+                        "dtype": "f8"
+                      },
+                      "hovertemplate": "<b>%{y}</b><br>Register: %{x:,}<br>Spend: Rp %{customdata:,.0f}<extra></extra>",
+                      "orientation": "h",
+                      "text": [
+                        "3"
+                      ],
+                      "textposition": "auto",
+                      "type": "bar",
+                      "x": {
+                        "bdata": "AAAAAAAACEA=",
+                        "dtype": "f8"
+                      },
+                      "y": [
+                        "synthetic"
+                      ]
+                    }
+                  ],
+                  "layout": {
+                    "title": {
+                      "text": "Top 10 Google by Register"
+                    },
+                    "xaxis": {
+                      "title": {
+                        "text": "Register"
+                      }
+                    },
+                    "yaxis": {
+                      "title": {
+                        "text": ""
+                      }
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [
+                  {
+                    "campaign_source": "google_ads",
+                    "click_to_leads_pct": 100.0,
+                    "clicks": 3,
+                    "cost_leads": 33.33,
+                    "cpc": 33.33,
+                    "cpm": 14285.71,
+                    "ctr_pct": 42.86,
+                    "dimension_name": "synthetic",
+                    "impressions": 7,
+                    "leads": 3.0,
+                    "short_label": "synthetic",
+                    "spend": 100.0
+                  }
+                ],
+                "source": "google",
+                "to_date": "2026-11-01",
+                "top_n": 10
+              }
+            },
+            "gpt_ads": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Top 10 Gpt Ads by Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "gpt_ads",
+                "to_date": "2026-11-01",
+                "top_n": 10
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Top 10 Gpt Ads by Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "gpt_ads",
+                "to_date": "2026-11-01",
+                "top_n": 10
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Top 10 Gpt Ads by Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "gpt_ads",
+                "to_date": "2026-11-01",
+                "top_n": 10
+              }
+            },
+            "tiktok": {
+              "ad_group": {
+                "dimension": "ad_group",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Top 10 Tiktok by Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "tiktok",
+                "to_date": "2026-11-01",
+                "top_n": 10
+              },
+              "ad_name": {
+                "dimension": "ad_name",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Top 10 Tiktok by Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "tiktok",
+                "to_date": "2026-11-01",
+                "top_n": 10
+              },
+              "campaign_id": {
+                "dimension": "campaign_id",
+                "figure": {
+                  "data": [],
+                  "layout": {
+                    "annotations": [
+                      {
+                        "showarrow": false,
+                        "text": "No campaign data for selected date range",
+                        "x": 0.5,
+                        "xref": "paper",
+                        "y": 0.5,
+                        "yref": "paper"
+                      }
+                    ],
+                    "title": {
+                      "text": "Top 10 Tiktok by Register"
+                    }
+                  }
+                },
+                "from_date": "2026-11-01",
+                "rows": [],
+                "source": "tiktok",
+                "to_date": "2026-11-01",
+                "top_n": 10
+              }
+            }
+          },
+          "top_n": 10
+        }
+      },
+      "message": "User acquisition overview generated.",
+      "success": true
+    },
+    "status": 200
+  },
+  "deposit": {
+    "body": {
+      "api_version": "v1",
+      "data": {
+        "current_period": {
+          "end_date": "2026-11-01",
+          "metrics": {
+            "average_deposit": 1.0,
+            "average_first_deposit": 1.0,
+            "average_top_up": null,
+            "first_deposit_amount": 3.0,
+            "first_deposit_auto_closing_amount": 3.0,
+            "first_deposit_auto_closing_qty": 3,
+            "first_deposit_consultant_amount": 3.0,
+            "first_deposit_consultant_qty": 3,
+            "first_deposit_qty": 3,
+            "register_qty": 3,
+            "top_up_amount": 0.0,
+            "top_up_qty": 0,
+            "total_deposit_amount": 3.0,
+            "total_deposit_auto_closing_amount": 3.0,
+            "total_deposit_auto_closing_qty": 3,
+            "total_deposit_auto_closing_user_qty": 3,
+            "total_deposit_consultant_amount": 3.0,
+            "total_deposit_consultant_qty": 3,
+            "total_deposit_consultant_user_qty": 3,
+            "total_deposit_qty": 3,
+            "total_deposit_user_qty": 3
+          },
+          "start_date": "2026-11-01"
+        },
+        "daily_rows": [
+          {
+            "date": "2026-11-01",
+            "first_deposit_amount": 3.0,
+            "first_deposit_auto_closing_amount": 3.0,
+            "first_deposit_auto_closing_qty": 3,
+            "first_deposit_consultant_amount": 3.0,
+            "first_deposit_consultant_qty": 3,
+            "first_deposit_qty": 3,
+            "pull_date": "2026-11-01",
+            "register_qty": 3,
+            "total_deposit_amount": 3.0,
+            "total_deposit_auto_closing_amount": 3.0,
+            "total_deposit_auto_closing_qty": 3,
+            "total_deposit_auto_closing_user_qty": 3,
+            "total_deposit_consultant_amount": 3.0,
+            "total_deposit_consultant_qty": 3,
+            "total_deposit_consultant_user_qty": 3,
+            "total_deposit_qty": 3,
+            "total_deposit_user_qty": 3
+          }
+        ],
+        "days_with_data": 1,
+        "expected_days": 1,
+        "growth_percentage": {
+          "average_deposit": null,
+          "average_first_deposit": null,
+          "average_top_up": null,
+          "first_deposit_amount": null,
+          "first_deposit_auto_closing_amount": null,
+          "first_deposit_auto_closing_qty": null,
+          "first_deposit_consultant_amount": null,
+          "first_deposit_consultant_qty": null,
+          "first_deposit_qty": null,
+          "register_qty": null,
+          "top_up_amount": null,
+          "top_up_qty": null,
+          "total_deposit_amount": null,
+          "total_deposit_auto_closing_amount": null,
+          "total_deposit_auto_closing_qty": null,
+          "total_deposit_auto_closing_user_qty": null,
+          "total_deposit_consultant_amount": null,
+          "total_deposit_consultant_qty": null,
+          "total_deposit_consultant_user_qty": null,
+          "total_deposit_qty": null,
+          "total_deposit_user_qty": null
+        },
+        "last_updated": "2026-11-01",
+        "previous_days_with_data": 0,
+        "previous_period": {
+          "end_date": "2026-10-31",
+          "metrics": {
+            "average_deposit": null,
+            "average_first_deposit": null,
+            "average_top_up": null,
+            "first_deposit_amount": 0.0,
+            "first_deposit_auto_closing_amount": 0.0,
+            "first_deposit_auto_closing_qty": 0,
+            "first_deposit_consultant_amount": 0.0,
+            "first_deposit_consultant_qty": 0,
+            "first_deposit_qty": 0,
+            "register_qty": 0,
+            "top_up_amount": 0.0,
+            "top_up_qty": 0,
+            "total_deposit_amount": 0.0,
+            "total_deposit_auto_closing_amount": 0.0,
+            "total_deposit_auto_closing_qty": 0,
+            "total_deposit_auto_closing_user_qty": 0,
+            "total_deposit_consultant_amount": 0.0,
+            "total_deposit_consultant_qty": 0,
+            "total_deposit_consultant_user_qty": 0,
+            "total_deposit_qty": 0,
+            "total_deposit_user_qty": 0
+          },
+          "start_date": "2026-10-31"
+        }
+      },
+      "message": "Deposit analytics generated.",
+      "success": true
+    },
+    "status": 200
+  },
+  "forbidden": {
+    "body": {
+      "detail": "Not authorized to access this resource."
+    },
+    "status": 403
+  },
+  "instagram": {
+    "body": {
+      "api_version": "v1",
+      "data": {
+        "best_time": {
+          "rows": [
+            {
+              "avg_engagement": 17.0,
+              "avg_reach": 80.0,
+              "avg_views": 90.0,
+              "comments": 2,
+              "day_of_week": "Sunday",
+              "day_order": 6,
+              "engagement_rate": 21.25,
+              "hour": 10,
+              "hour_label": "10:00",
+              "likes": 11,
+              "post_count": 1,
+              "reach": 80,
+              "saves": 2,
+              "shares": 2,
+              "slot_label": "Sunday 10:00",
+              "total_engagement": 17,
+              "views": 90
+            }
+          ],
+          "summary": {
+            "best_day": "Sunday",
+            "best_hour": "10:00",
+            "best_slot": "Sunday 10:00",
+            "best_slot_avg_engagement": 17.0,
+            "best_slot_engagement_rate": 21.25,
+            "best_slot_post_count": 1,
+            "min_posts": 2
+          }
+        },
+        "daily_rows": [
+          {
+            "comments": 2,
+            "date": "2026-11-01",
+            "engagement_rate": 17.0,
+            "likes": 11,
+            "new_followers": 3,
+            "saves": 2,
+            "shares": 2,
+            "total_engagement": 17,
+            "total_followers": 100,
+            "unfollowers": 0
+          }
+        ],
+        "end_date": "2026-11-01",
+        "hashtag_rows": [
+          {
+            "avg_engagement_per_post": 17.0,
+            "comments": 2,
+            "engagement_rate": 21.25,
+            "follows": 0,
+            "hashtag": "#synthetic",
+            "likes": 11,
+            "post_count": 1,
+            "profile_visits": 0,
+            "reach": 80,
+            "saves": 2,
+            "shares": 2,
+            "total_engagement": 17,
+            "views": 90
+          }
+        ],
+        "media_daily_rows": [
+          {
+            "comments": 2,
+            "date": "2026-11-01",
+            "engagement_rate": 21.25,
+            "follows": 0,
+            "likes": 11,
+            "media_bucket": "IMAGE",
+            "media_count": 1,
+            "profile_visits": 0,
+            "reach": 80,
+            "reels_avg_watch_time": 0.0,
+            "reels_watch_time": 0,
+            "saves": 2,
+            "shares": 2,
+            "total_engagement": 17,
+            "views": 90
+          }
+        ],
+        "media_rows": [
+          {
+            "caption": "#synthetic",
+            "comments": 2,
+            "date": "2026-11-01",
+            "engagement_rate": 21.25,
+            "follows": 0,
+            "likes": 11,
+            "media_id": "synthetic-media",
+            "media_product_type": "FEED",
+            "media_type": "IMAGE",
+            "permalink": "",
+            "profile_visits": 0,
+            "reach": 80,
+            "reels_avg_watch_time": 0,
+            "reels_watch_time": 0,
+            "saves": 2,
+            "shares": 2,
+            "timestamp": "2026-11-01 10:00:00",
+            "total_engagement": 17,
+            "views": 90
+          }
+        ],
+        "media_summary": {
+          "by_type": [
+            {
+              "avg_engagement_per_media": 17.0,
+              "comments": 2,
+              "engagement_rate": 21.25,
+              "follows": 0,
+              "likes": 11,
+              "media_bucket": "IMAGE",
+              "media_count": 1,
+              "profile_visits": 0,
+              "reach": 80,
+              "reels_avg_watch_time": 0.0,
+              "reels_watch_time": 0,
+              "saves": 2,
+              "shares": 2,
+              "total_engagement": 17,
+              "views": 90
+            }
+          ],
+          "current_period": {
+            "end_date": "2026-11-01",
+            "metrics": {
+              "avg_engagement_per_media": 17.0,
+              "engagement_rate": 21.25,
+              "feed_count": 1,
+              "follows": 0,
+              "media_count": 1,
+              "profile_visits": 0,
+              "reach": 80,
+              "reels_avg_watch_time": 0.0,
+              "reels_count": 0,
+              "reels_watch_time": 0,
+              "total_engagement": 17,
+              "views": 90
+            },
+            "start_date": "2026-11-01"
+          },
+          "growth_percentage": {
+            "avg_engagement_per_media": 100.0,
+            "engagement_rate": 100.0,
+            "feed_count": 100.0,
+            "follows": 0.0,
+            "media_count": 100.0,
+            "profile_visits": 0.0,
+            "reach": 100.0,
+            "reels_avg_watch_time": 0.0,
+            "reels_count": 0.0,
+            "reels_watch_time": 0.0,
+            "total_engagement": 100.0,
+            "views": 100.0
+          },
+          "previous_period": {
+            "end_date": "2026-10-31",
+            "metrics": {
+              "avg_engagement_per_media": 0.0,
+              "engagement_rate": 0.0,
+              "feed_count": 0,
+              "follows": 0,
+              "media_count": 0,
+              "profile_visits": 0,
+              "reach": 0,
+              "reels_avg_watch_time": 0,
+              "reels_count": 0,
+              "reels_watch_time": 0,
+              "total_engagement": 0,
+              "views": 0
+            },
+            "start_date": "2026-10-31"
+          },
+          "totals": {
+            "avg_engagement_per_media": 17.0,
+            "engagement_rate": 21.25,
+            "feed_count": 1,
+            "follows": 0,
+            "media_count": 1,
+            "profile_visits": 0,
+            "reach": 80,
+            "reels_avg_watch_time": 0.0,
+            "reels_count": 0,
+            "reels_watch_time": 0,
+            "total_engagement": 17,
+            "views": 90
+          }
+        },
+        "metrics": {
+          "current_period": {
+            "end_date": "2026-11-01",
+            "metrics": {
+              "comments": 2,
+              "engagement_per_new_follower": 5.67,
+              "engagement_rate": 17.0,
+              "likes": 11,
+              "new_followers": 3,
+              "saves": 2,
+              "shares": 2,
+              "total_engagement": 17,
+              "total_followers": 100,
+              "unfollowers": 0
+            },
+            "start_date": "2026-11-01"
+          },
+          "growth_percentage": {
+            "comments": 100.0,
+            "engagement_per_new_follower": 100.0,
+            "engagement_rate": 100.0,
+            "likes": 100.0,
+            "new_followers": 100.0,
+            "saves": 100.0,
+            "shares": 100.0,
+            "total_engagement": 100.0,
+            "total_followers": 100.0,
+            "unfollowers": 0.0
+          },
+          "previous_period": {
+            "end_date": "2026-10-31",
+            "metrics": {
+              "comments": 0,
+              "engagement_per_new_follower": 0.0,
+              "engagement_rate": 0.0,
+              "likes": 0,
+              "new_followers": 0,
+              "saves": 0,
+              "shares": 0,
+              "total_engagement": 0,
+              "total_followers": 0,
+              "unfollowers": 0
+            },
+            "start_date": "2026-10-31"
+          }
+        },
+        "revenue": {
+          "current_period": {
+            "end_date": "2026-11-01",
+            "metrics": {
+              "first_deposit": 0.0,
+              "first_deposit_qty": 0,
+              "register": 0,
+              "register_to_deposit": 0.0
+            },
+            "start_date": "2026-11-01"
+          },
+          "daily_rows": [],
+          "growth_percentage": {
+            "first_deposit": 0.0,
+            "first_deposit_qty": 0.0,
+            "register": 0.0,
+            "register_to_deposit": 0.0
+          },
+          "previous_period": {
+            "end_date": "2026-10-31",
+            "metrics": {
+              "first_deposit": 0.0,
+              "first_deposit_qty": 0,
+              "register": 0,
+              "register_to_deposit": 0.0
+            },
+            "start_date": "2026-10-31"
+          }
+        },
+        "start_date": "2026-11-01"
+      },
+      "message": "Instagram analytics generated.",
+      "success": true
+    },
+    "status": 200
+  },
+  "install": {
+    "body": {
+      "api_version": "v1",
+      "data": {
+        "all_time": {
+          "installers": 9
+        },
+        "apple": {
+          "all_time": {
+            "total_downloads": 5
+          },
+          "daily_rows": [
+            {
+              "active_devices": 20,
+              "date": "2026-11-01",
+              "deletions": 0,
+              "total_downloads": 5
+            }
+          ],
+          "details": [
+            {
+              "active_devices": 20,
+              "date": "2026-11-01",
+              "deletions": 0,
+              "total_downloads": 5
+            }
+          ],
+          "metrics": {
+            "current_period": {
+              "from_date": "2026-11-01",
+              "metrics": {
+                "active_devices": 20,
+                "deletions": 0,
+                "total_downloads": 5
+              },
+              "to_date": "2026-11-01"
+            },
+            "growth_percentage": {
+              "active_devices": 100.0,
+              "deletions": 0.0,
+              "total_downloads": 100.0
+            },
+            "previous_period": {
+              "from_date": "2026-10-31",
+              "metrics": {
+                "active_devices": 0,
+                "deletions": 0,
+                "total_downloads": 0
+              },
+              "to_date": "2026-10-31"
+            }
+          }
+        },
+        "country_rows": [
+          {
+            "active_devices": 40,
+            "country": "ID",
+            "installers": 9,
+            "net_installs": 7,
+            "share_pct": 100.0,
+            "uninstallers": 2
+          }
+        ],
+        "daily_rows": [
+          {
+            "active_devices": 40,
+            "date": "2026-11-01",
+            "installers": 9,
+            "net_installs": 7,
+            "uninstallers": 2
+          }
+        ],
+        "details": [
+          {
+            "active_devices": 40,
+            "churn_rate": 22.22,
+            "date": "2026-11-01",
+            "installers": 9,
+            "net_installs": 7,
+            "uninstallers": 2
+          }
+        ],
+        "end_date": "2026-11-01",
+        "filters": {
+          "countries": [
+            "ID"
+          ],
+          "country": "all",
+          "package_name": "all",
+          "packages": [
+            "synthetic.app"
+          ]
+        },
+        "metrics": {
+          "current_period": {
+            "from_date": "2026-11-01",
+            "metrics": {
+              "active_devices": 40,
+              "churn_rate": 22.22,
+              "installers": 9,
+              "net_installs": 7,
+              "uninstallers": 2
+            },
+            "to_date": "2026-11-01"
+          },
+          "growth_percentage": {
+            "active_devices": 100.0,
+            "churn_rate": 100.0,
+            "installers": 100.0,
+            "net_installs": 100.0,
+            "uninstallers": 100.0
+          },
+          "previous_period": {
+            "from_date": "2026-10-31",
+            "metrics": {
+              "active_devices": 0,
+              "churn_rate": 0.0,
+              "installers": 0,
+              "net_installs": 0,
+              "uninstallers": 0
+            },
+            "to_date": "2026-10-31"
+          }
+        },
+        "package_rows": [
+          {
+            "active_devices": 40,
+            "installers": 9,
+            "net_installs": 7,
+            "package_name": "synthetic.app",
+            "share_pct": 100.0,
+            "uninstallers": 2
+          }
+        ],
+        "start_date": "2026-11-01"
+      },
+      "message": "Install analytics generated.",
+      "success": true
+    },
+    "status": 200
+  },
+  "install_empty": {
+    "body": {
+      "api_version": "v1",
+      "data": {
+        "all_time": {
+          "installers": 0
+        },
+        "apple": {
+          "all_time": {
+            "total_downloads": 5
+          },
+          "daily_rows": [
+            {
+              "active_devices": 20,
+              "date": "2026-11-01",
+              "deletions": 0,
+              "total_downloads": 5
+            }
+          ],
+          "details": [
+            {
+              "active_devices": 20,
+              "date": "2026-11-01",
+              "deletions": 0,
+              "total_downloads": 5
+            }
+          ],
+          "metrics": {
+            "current_period": {
+              "from_date": "2026-11-01",
+              "metrics": {
+                "active_devices": 20,
+                "deletions": 0,
+                "total_downloads": 5
+              },
+              "to_date": "2026-11-01"
+            },
+            "growth_percentage": {
+              "active_devices": 100.0,
+              "deletions": 0.0,
+              "total_downloads": 100.0
+            },
+            "previous_period": {
+              "from_date": "2026-10-31",
+              "metrics": {
+                "active_devices": 0,
+                "deletions": 0,
+                "total_downloads": 0
+              },
+              "to_date": "2026-10-31"
+            }
+          }
+        },
+        "country_rows": [],
+        "daily_rows": [],
+        "details": [],
+        "end_date": "2026-11-01",
+        "filters": {
+          "countries": [
+            "ID"
+          ],
+          "country": "all",
+          "package_name": "absent",
+          "packages": [
+            "synthetic.app"
+          ]
+        },
+        "metrics": {
+          "current_period": {
+            "from_date": "2026-11-01",
+            "metrics": {
+              "active_devices": 0,
+              "churn_rate": 0.0,
+              "installers": 0,
+              "net_installs": 0,
+              "uninstallers": 0
+            },
+            "to_date": "2026-11-01"
+          },
+          "growth_percentage": {
+            "active_devices": 0.0,
+            "churn_rate": 0.0,
+            "installers": 0.0,
+            "net_installs": 0.0,
+            "uninstallers": 0.0
+          },
+          "previous_period": {
+            "from_date": "2026-10-31",
+            "metrics": {
+              "active_devices": 0,
+              "churn_rate": 0.0,
+              "installers": 0,
+              "net_installs": 0,
+              "uninstallers": 0
+            },
+            "to_date": "2026-10-31"
+          }
+        },
+        "package_rows": [],
+        "start_date": "2026-11-01"
+      },
+      "message": "Install analytics generated.",
+      "success": true
+    },
+    "status": 200
+  },
+  "install_filtered": {
+    "body": {
+      "api_version": "v1",
+      "data": {
+        "all_time": {
+          "installers": 9
+        },
+        "apple": {
+          "all_time": {
+            "total_downloads": 5
+          },
+          "daily_rows": [
+            {
+              "active_devices": 20,
+              "date": "2026-11-01",
+              "deletions": 0,
+              "total_downloads": 5
+            }
+          ],
+          "details": [
+            {
+              "active_devices": 20,
+              "date": "2026-11-01",
+              "deletions": 0,
+              "total_downloads": 5
+            }
+          ],
+          "metrics": {
+            "current_period": {
+              "from_date": "2026-11-01",
+              "metrics": {
+                "active_devices": 20,
+                "deletions": 0,
+                "total_downloads": 5
+              },
+              "to_date": "2026-11-01"
+            },
+            "growth_percentage": {
+              "active_devices": 100.0,
+              "deletions": 0.0,
+              "total_downloads": 100.0
+            },
+            "previous_period": {
+              "from_date": "2026-10-31",
+              "metrics": {
+                "active_devices": 0,
+                "deletions": 0,
+                "total_downloads": 0
+              },
+              "to_date": "2026-10-31"
+            }
+          }
+        },
+        "country_rows": [
+          {
+            "active_devices": 40,
+            "country": "ID",
+            "installers": 9,
+            "net_installs": 7,
+            "share_pct": 100.0,
+            "uninstallers": 2
+          }
+        ],
+        "daily_rows": [
+          {
+            "active_devices": 40,
+            "date": "2026-11-01",
+            "installers": 9,
+            "net_installs": 7,
+            "uninstallers": 2
+          }
+        ],
+        "details": [
+          {
+            "active_devices": 40,
+            "churn_rate": 22.22,
+            "date": "2026-11-01",
+            "installers": 9,
+            "net_installs": 7,
+            "uninstallers": 2
+          }
+        ],
+        "end_date": "2026-11-01",
+        "filters": {
+          "countries": [
+            "ID"
+          ],
+          "country": "ID",
+          "package_name": "synthetic.app",
+          "packages": [
+            "synthetic.app"
+          ]
+        },
+        "metrics": {
+          "current_period": {
+            "from_date": "2026-11-01",
+            "metrics": {
+              "active_devices": 40,
+              "churn_rate": 22.22,
+              "installers": 9,
+              "net_installs": 7,
+              "uninstallers": 2
+            },
+            "to_date": "2026-11-01"
+          },
+          "growth_percentage": {
+            "active_devices": 100.0,
+            "churn_rate": 100.0,
+            "installers": 100.0,
+            "net_installs": 100.0,
+            "uninstallers": 100.0
+          },
+          "previous_period": {
+            "from_date": "2026-10-31",
+            "metrics": {
+              "active_devices": 0,
+              "churn_rate": 0.0,
+              "installers": 0,
+              "net_installs": 0,
+              "uninstallers": 0
+            },
+            "to_date": "2026-10-31"
+          }
+        },
+        "package_rows": [
+          {
+            "active_devices": 40,
+            "installers": 9,
+            "net_installs": 7,
+            "package_name": "synthetic.app",
+            "share_pct": 100.0,
+            "uninstallers": 2
+          }
+        ],
+        "start_date": "2026-11-01"
+      },
+      "message": "Install analytics generated.",
+      "success": true
+    },
+    "status": 200
+  },
+  "invalid_date": {
+    "body": {
+      "detail": [
+        {
+          "ctx": {
+            "error": "invalid character in year"
+          },
+          "input": "not-a-date",
+          "loc": [
+            "query",
+            "end_date"
+          ],
+          "msg": "Input should be a valid date or datetime, invalid character in year",
+          "type": "date_from_datetime_parsing"
+        }
+      ]
+    },
+    "status": 422
+  },
+  "invalid_date_range": {
+    "body": {
+      "detail": "start_date cannot be after end_date."
+    },
+    "status": 400
+  },
+  "invalid_source": {
+    "body": {
+      "detail": "Unsupported register source 'invalid'. Supported sources: all, facebook, google, tiktok."
+    },
+    "status": 400
+  },
+  "login": {
+    "body": {
+      "api_version": "v1",
+      "data": {
+        "charts": {
+          "campaign_heatmap": {
+            "figure": {
+              "data": [
+                {
+                  "colorbar": {
+                    "title": {
+                      "text": "Login"
+                    }
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "rgb(247,251,255)"
+                    ],
+                    [
+                      0.125,
+                      "rgb(222,235,247)"
+                    ],
+                    [
+                      0.25,
+                      "rgb(198,219,239)"
+                    ],
+                    [
+                      0.375,
+                      "rgb(158,202,225)"
+                    ],
+                    [
+                      0.5,
+                      "rgb(107,174,214)"
+                    ],
+                    [
+                      0.625,
+                      "rgb(66,146,198)"
+                    ],
+                    [
+                      0.75,
+                      "rgb(33,113,181)"
+                    ],
+                    [
+                      0.875,
+                      "rgb(8,81,156)"
+                    ],
+                    [
+                      1.0,
+                      "rgb(8,48,107)"
+                    ]
+                  ],
+                  "hovertemplate": "<b>%{y}</b><br><b>%{x}</b><br>Login: %{z:,}<extra></extra>",
+                  "type": "heatmap",
+                  "x": [
+                    "Nov 01\n2026"
+                  ],
+                  "y": [
+                    "GG - UA - Synthetic"
+                  ],
+                  "z": {
+                    "bdata": "AQ==",
+                    "dtype": "i1",
+                    "shape": "1, 1"
+                  }
+                }
+              ],
+              "layout": {
+                "title": {
+                  "text": "Daily Login Heatmap (Top 12 Campaigns)"
+                },
+                "xaxis": {
+                  "title": {
+                    "text": "Date"
+                  },
+                  "type": "category"
+                },
+                "yaxis": {
+                  "title": {
+                    "text": ""
+                  }
+                }
+              }
+            },
+            "rows": [
+              {
+                "campaign_id": "synthetic",
+                "campaign_name": "GG - UA - Synthetic",
+                "date": "2026-11-01",
+                "total_login": 1
+              }
+            ]
+          },
+          "cumulative_trend": {
+            "figure": {
+              "data": [
+                {
+                  "customdata": [
+                    [
+                      "synthetic",
+                      1
+                    ]
+                  ],
+                  "hovertemplate": "<b>%{fullData.name}</b><br>ID: %{customdata[0]}<br><b>%{x}</b><br>Daily: %{customdata[1]:,}<br>Cumulative: %{y:,}<extra></extra>",
+                  "mode": "lines+markers",
+                  "name": "GG - UA - Synthetic",
+                  "type": "scatter",
+                  "x": [
+                    "Nov 01\n2026"
+                  ],
+                  "y": {
+                    "bdata": "AQ==",
+                    "dtype": "i1"
+                  }
+                }
+              ],
+              "layout": {
+                "legend": {
+                  "orientation": "h",
+                  "x": 0,
+                  "y": 1.18
+                },
+                "title": {
+                  "text": "Cumulative Login by Campaign (Top 8)"
+                },
+                "xaxis": {
+                  "title": {
+                    "text": "Date"
+                  },
+                  "type": "category"
+                },
+                "yaxis": {
+                  "title": {
+                    "text": "Login"
+                  }
+                }
+              }
+            },
+            "rows": [
+              {
+                "campaign_id": "synthetic",
+                "campaign_name": "GG - UA - Synthetic",
+                "cumulative_login": 1,
+                "date": "2026-11-01",
+                "total_login": 1
+              }
+            ]
+          },
+          "daily_trend": {
+            "figure": {
+              "data": [
+                {
+                  "hovertemplate": "<b>%{x}</b><br>Login: %{y:,}<extra></extra>",
+                  "name": "Login",
+                  "text": [
+                    "1"
+                  ],
+                  "textposition": "auto",
+                  "type": "bar",
+                  "x": [
+                    "Nov 01\n2026"
+                  ],
+                  "y": {
+                    "bdata": "AQ==",
+                    "dtype": "i1"
+                  }
+                },
+                {
+                  "hovertemplate": "<b>%{x}</b><br>7D Avg: %{y:,.1f}<extra></extra>",
+                  "mode": "lines+markers",
+                  "name": "7D Avg",
+                  "type": "scatter",
+                  "x": [
+                    "Nov 01\n2026"
+                  ],
+                  "y": {
+                    "bdata": "AAAAAAAA8D8=",
+                    "dtype": "f8"
+                  }
+                }
+              ],
+              "layout": {
+                "legend": {
+                  "orientation": "h",
+                  "x": 0,
+                  "y": 1.12
+                },
+                "title": {
+                  "text": "Daily Login"
+                },
+                "xaxis": {
+                  "title": {
+                    "text": "Date"
+                  },
+                  "type": "category"
+                },
+                "yaxis": {
+                  "title": {
+                    "text": "Login"
+                  }
+                }
+              }
+            },
+            "rows": [
+              {
+                "date": "2026-11-01",
+                "total_login": 1
+              }
+            ]
+          },
+          "source_mix": {
+            "figure": {
+              "data": [
+                {
+                  "hovertemplate": "<b>%{x}</b><br>Login: %{y:,}<extra></extra>",
+                  "name": "Google Ads",
+                  "type": "bar",
+                  "x": [
+                    "Nov 01\n2026"
+                  ],
+                  "y": {
+                    "bdata": "AQ==",
+                    "dtype": "i1"
+                  }
+                }
+              ],
+              "layout": {
+                "barmode": "stack",
+                "legend": {
+                  "orientation": "h",
+                  "x": 0,
+                  "y": 1.12
+                },
+                "title": {
+                  "text": "Login by Source"
+                },
+                "xaxis": {
+                  "title": {
+                    "text": "Date"
+                  },
+                  "type": "category"
+                },
+                "yaxis": {
+                  "title": {
+                    "text": "Login"
+                  }
+                }
+              }
+            },
+            "rows": [
+              {
+                "date": "2026-11-01",
+                "google_ads": 1
+              }
+            ]
+          },
+          "top_campaigns": {
+            "figure": {
+              "data": [
+                {
+                  "customdata": [
+                    [
+                      "synthetic",
+                      "google_ads",
+                      "user_acquisition"
+                    ]
+                  ],
+                  "hovertemplate": "<b>%{y}</b><br>ID: %{customdata[0]}<br>Source: %{customdata[1]}<br>Type: %{customdata[2]}<br>Login: %{x:,}<extra></extra>",
+                  "orientation": "h",
+                  "text": [
+                    "1"
+                  ],
+                  "textposition": "auto",
+                  "type": "bar",
+                  "x": {
+                    "bdata": "AQ==",
+                    "dtype": "i1"
+                  },
+                  "y": [
+                    "GG - UA - Synthetic"
+                  ]
+                }
+              ],
+              "layout": {
+                "title": {
+                  "text": "Top 15 Campaigns by Login"
+                },
+                "xaxis": {
+                  "title": {
+                    "text": "Login"
+                  }
+                },
+                "yaxis": {
+                  "title": {
+                    "text": ""
+                  }
+                }
+              }
+            },
+            "rows": [
+              {
+                "ad_source": "google_ads",
+                "ad_type": "user_acquisition",
+                "campaign_id": "synthetic",
+                "campaign_name": "GG - UA - Synthetic",
+                "total_login": 1
+              }
+            ]
+          },
+          "type_mix": {
+            "figure": {
+              "data": [
+                {
+                  "hole": 0.48,
+                  "hovertemplate": "<b>%{label}</b><br>Login: %{value:,}<br>Share: %{percent}<extra></extra>",
+                  "labels": [
+                    "User Acquisition"
+                  ],
+                  "type": "pie",
+                  "values": {
+                    "bdata": "AQ==",
+                    "dtype": "i1"
+                  }
+                }
+              ],
+              "layout": {
+                "legend": {
+                  "orientation": "h",
+                  "x": 0,
+                  "y": -0.05
+                },
+                "title": {
+                  "text": "Login by Campaign Type"
+                }
+              }
+            },
+            "rows": [
+              {
+                "ad_type": "user_acquisition",
+                "total_login": 1
+              }
+            ]
+          }
+        },
+        "details": [
+          {
+            "active_days": 1,
+            "ad_source": "google_ads",
+            "ad_type": "user_acquisition",
+            "avg_daily_login": 1.0,
+            "campaign_id": "synthetic",
+            "campaign_name": "GG - UA - Synthetic",
+            "first_date": "2026-11-01",
+            "last_date": "2026-11-01",
+            "share_pct": 100.0,
+            "total_login": 1
+          }
+        ],
+        "from_date": "2026-11-01",
+        "metrics": {
+          "current_period": {
+            "from_date": "2026-11-01",
+            "metrics": {
+              "active_campaigns": 1,
+              "active_sources": 1,
+              "avg_daily_login": 1.0,
+              "peak_day": "2026-11-01",
+              "peak_day_login": 1,
+              "total_login": 1
+            },
+            "to_date": "2026-11-01"
+          },
+          "growth_percentage": {
+            "active_campaigns": 100.0,
+            "active_sources": 100.0,
+            "avg_daily_login": 100.0,
+            "peak_day_login": 100.0,
+            "total_login": 100.0
+          },
+          "previous_period": {
+            "from_date": "2026-10-31",
+            "metrics": {
+              "active_campaigns": 0,
+              "active_sources": 0,
+              "avg_daily_login": 0.0,
+              "peak_day": null,
+              "peak_day_login": 0,
+              "total_login": 0
+            },
+            "to_date": "2026-10-31"
+          }
+        },
+        "source": "all",
+        "to_date": "2026-11-01"
+      },
+      "message": "Login activity overview generated.",
+      "success": true
+    },
+    "status": 200
+  },
+  "management": {
+    "body": {
+      "api_version": "v1",
+      "data": {
+        "ads_first_deposit": {
+          "growth_percentage": {
+            "amount": null,
+            "average": null,
+            "qty": null
+          },
+          "metrics": {
+            "amount": null,
+            "average": null,
+            "qty": null
+          }
+        },
+        "ads_growth_percentage": null,
+        "ads_register": 3,
+        "all_deposit": {
+          "growth_percentage": {
+            "amount": null,
+            "average": null,
+            "qty": null
+          },
+          "metrics": {
+            "amount": 3.0,
+            "average": 1.0,
+            "qty": 3
+          }
+        },
+        "all_subscription": {
+          "growth_percentage": {
+            "amount": null,
+            "average": null,
+            "qty": null
+          },
+          "metrics": {
+            "amount": null,
+            "average": null,
+            "qty": null
+          }
+        },
+        "cost_to_revenue": {
+          "current_period": {
+            "metrics": {
+              "cost_to_revenue_cost": 100.0,
+              "cost_to_revenue_pct": 3333.3333333333335,
+              "revenue": 3.0
+            }
+          },
+          "daily_rows": [
+            {
+              "cost": 100.0,
+              "date": "2026-11-01",
+              "revenue_idr": 3.0
+            }
+          ],
+          "growth_percentage": {
+            "cost_to_revenue_cost": 100.0,
+            "cost_to_revenue_pct": null,
+            "revenue": 100.0
+          },
+          "missing_tools_months": [
+            "2026-10-01",
+            "2026-11-01"
+          ],
+          "previous_period": {
+            "end_date": "2026-10-31",
+            "start_date": "2026-10-31"
+          }
+        },
+        "daily_all_deposit": [
+          {
+            "amount": 3.0,
+            "date": "2026-11-01",
+            "qty": 3
+          }
+        ],
+        "daily_all_subscription": [],
+        "daily_first_deposit": {
+          "Ads": [],
+          "Organic": [
+            {
+              "amount": 3.0,
+              "date": "2026-11-01",
+              "qty": 3
+            }
+          ],
+          "Socmed": [],
+          "Total": [
+            {
+              "amount": 3.0,
+              "date": "2026-11-01",
+              "qty": 3
+            }
+          ]
+        },
+        "daily_first_subscription": [],
+        "daily_register": [
+          {
+            "date": "2026-11-01",
+            "total_register": 3
+          }
+        ],
+        "daily_topup": [
+          {
+            "amount": 0.0,
+            "average": null,
+            "date": "2026-11-01",
+            "qty": 0
+          }
+        ],
+        "first_deposit": {
+          "growth_percentage": {
+            "amount": null,
+            "average": null,
+            "qty": null
+          },
+          "metrics": {
+            "amount": 3.0,
+            "average": 1.0,
+            "qty": 3
+          }
+        },
+        "first_subscription": {
+          "growth_percentage": {
+            "amount": null,
+            "average": null,
+            "qty": null
+          },
+          "metrics": {
+            "amount": null,
+            "average": null,
+            "qty": null
+          }
+        },
+        "growth_percentage": null,
+        "organic_first_deposit": {
+          "growth_percentage": {
+            "amount": null,
+            "average": null,
+            "qty": null
+          },
+          "metrics": {
+            "amount": 3.0,
+            "average": 1.0,
+            "qty": 3
+          }
+        },
+        "organic_growth_percentage": null,
+        "organic_register": 0,
+        "previous_period": {
+          "end_date": "2026-10-31",
+          "start_date": "2026-10-31"
+        },
+        "register_to_first_deposit": {
+          "growth_percentage": {
+            "rate": null
+          },
+          "metrics": {
+            "rate": 1.0
+          }
+        },
+        "socmed_first_deposit": {
+          "growth_percentage": {
+            "amount": null,
+            "average": null,
+            "qty": null
+          },
+          "metrics": {
+            "amount": null,
+            "average": null,
+            "qty": null
+          }
+        },
+        "socmed_growth_percentage": null,
+        "socmed_register": null,
+        "topup": {
+          "growth_percentage": {
+            "amount": null,
+            "average": null,
+            "qty": null
+          },
+          "metrics": {
+            "amount": 0.0,
+            "average": null,
+            "qty": 0
+          }
+        },
+        "total_register": 3
+      },
+      "message": "Register total generated.",
+      "success": true
+    },
+    "status": 200
+  },
+  "register": {
+    "body": {
+      "api_version": "v1",
+      "data": {
+        "charts": {
+          "campaign_heatmap": {
+            "figure": {
+              "data": [
+                {
+                  "colorbar": {
+                    "title": {
+                      "text": "Register"
+                    }
+                  },
+                  "colorscale": [
+                    [
+                      0.0,
+                      "rgb(247,251,255)"
+                    ],
+                    [
+                      0.125,
+                      "rgb(222,235,247)"
+                    ],
+                    [
+                      0.25,
+                      "rgb(198,219,239)"
+                    ],
+                    [
+                      0.375,
+                      "rgb(158,202,225)"
+                    ],
+                    [
+                      0.5,
+                      "rgb(107,174,214)"
+                    ],
+                    [
+                      0.625,
+                      "rgb(66,146,198)"
+                    ],
+                    [
+                      0.75,
+                      "rgb(33,113,181)"
+                    ],
+                    [
+                      0.875,
+                      "rgb(8,81,156)"
+                    ],
+                    [
+                      1.0,
+                      "rgb(8,48,107)"
+                    ]
+                  ],
+                  "hovertemplate": "<b>%{y}</b><br><b>%{x}</b><br>Register: %{z:,}<extra></extra>",
+                  "type": "heatmap",
+                  "x": [
+                    "Nov 01\n2026"
+                  ],
+                  "y": [
+                    "GG - UA - Synthetic"
+                  ],
+                  "z": {
+                    "bdata": "Aw==",
+                    "dtype": "i1",
+                    "shape": "1, 1"
+                  }
+                }
+              ],
+              "layout": {
+                "title": {
+                  "text": "Daily Register Heatmap (Top 12 Campaigns)"
+                },
+                "xaxis": {
+                  "title": {
+                    "text": "Date"
+                  },
+                  "type": "category"
+                },
+                "yaxis": {
+                  "title": {
+                    "text": ""
+                  }
+                }
+              }
+            },
+            "rows": [
+              {
+                "campaign_id": "synthetic",
+                "campaign_name": "GG - UA - Synthetic",
+                "date": "2026-11-01",
+                "total_regis": 3
+              }
+            ]
+          },
+          "cumulative_trend": {
+            "figure": {
+              "data": [
+                {
+                  "customdata": [
+                    [
+                      "synthetic",
+                      3
+                    ]
+                  ],
+                  "hovertemplate": "<b>%{fullData.name}</b><br>ID: %{customdata[0]}<br><b>%{x}</b><br>Daily: %{customdata[1]:,}<br>Cumulative: %{y:,}<extra></extra>",
+                  "mode": "lines+markers",
+                  "name": "GG - UA - Synthetic",
+                  "type": "scatter",
+                  "x": [
+                    "Nov 01\n2026"
+                  ],
+                  "y": {
+                    "bdata": "Aw==",
+                    "dtype": "i1"
+                  }
+                }
+              ],
+              "layout": {
+                "legend": {
+                  "orientation": "h",
+                  "x": 0,
+                  "y": 1.18
+                },
+                "title": {
+                  "text": "Cumulative Register by Campaign (Top 8)"
+                },
+                "xaxis": {
+                  "title": {
+                    "text": "Date"
+                  },
+                  "type": "category"
+                },
+                "yaxis": {
+                  "title": {
+                    "text": "Register"
+                  }
+                }
+              }
+            },
+            "rows": [
+              {
+                "campaign_id": "synthetic",
+                "campaign_name": "GG - UA - Synthetic",
+                "cumulative_register": 3,
+                "date": "2026-11-01",
+                "total_regis": 3
+              }
+            ]
+          },
+          "daily_trend": {
+            "figure": {
+              "data": [
+                {
+                  "hovertemplate": "<b>%{x}</b><br>Register: %{y:,}<extra></extra>",
+                  "name": "Register",
+                  "text": [
+                    "3"
+                  ],
+                  "textposition": "auto",
+                  "type": "bar",
+                  "x": [
+                    "Nov 01\n2026"
+                  ],
+                  "y": {
+                    "bdata": "Aw==",
+                    "dtype": "i1"
+                  }
+                },
+                {
+                  "hovertemplate": "<b>%{x}</b><br>7D Avg: %{y:,.1f}<extra></extra>",
+                  "mode": "lines+markers",
+                  "name": "7D Avg",
+                  "type": "scatter",
+                  "x": [
+                    "Nov 01\n2026"
+                  ],
+                  "y": {
+                    "bdata": "AAAAAAAACEA=",
+                    "dtype": "f8"
+                  }
+                }
+              ],
+              "layout": {
+                "legend": {
+                  "orientation": "h",
+                  "x": 0,
+                  "y": 1.12
+                },
+                "title": {
+                  "text": "Daily Internal Register"
+                },
+                "xaxis": {
+                  "title": {
+                    "text": "Date"
+                  },
+                  "type": "category"
+                },
+                "yaxis": {
+                  "title": {
+                    "text": "Register"
+                  }
+                }
+              }
+            },
+            "rows": [
+              {
+                "date": "2026-11-01",
+                "total_regis": 3
+              }
+            ]
+          },
+          "source_mix": {
+            "figure": {
+              "data": [
+                {
+                  "hovertemplate": "<b>%{x}</b><br>Register: %{y:,}<extra></extra>",
+                  "name": "Google Ads",
+                  "type": "bar",
+                  "x": [
+                    "Nov 01\n2026"
+                  ],
+                  "y": {
+                    "bdata": "Aw==",
+                    "dtype": "i1"
+                  }
+                }
+              ],
+              "layout": {
+                "barmode": "stack",
+                "legend": {
+                  "orientation": "h",
+                  "x": 0,
+                  "y": 1.12
+                },
+                "title": {
+                  "text": "Register by Source"
+                },
+                "xaxis": {
+                  "title": {
+                    "text": "Date"
+                  },
+                  "type": "category"
+                },
+                "yaxis": {
+                  "title": {
+                    "text": "Register"
+                  }
+                }
+              }
+            },
+            "rows": [
+              {
+                "date": "2026-11-01",
+                "google_ads": 3
+              }
+            ]
+          },
+          "tag_mix": {
+            "figure": {
+              "data": [
+                {
+                  "hole": 0.46,
+                  "hovertemplate": "<b>%{label}</b><br>Register: %{value:,}<br>Share: %{percent}<extra></extra>",
+                  "insidetextorientation": "radial",
+                  "labels": [
+                    "CP1"
+                  ],
+                  "textinfo": "label+percent",
+                  "type": "pie",
+                  "values": {
+                    "bdata": "Aw==",
+                    "dtype": "i1"
+                  }
+                }
+              ],
+              "layout": {
+                "legend": {
+                  "orientation": "h",
+                  "x": 0,
+                  "y": 1.08
+                },
+                "title": {
+                  "text": "Register by Tag"
+                }
+              }
+            },
+            "rows": [
+              {
+                "share_pct": 100.0,
+                "tag_name": "CP1",
+                "total_regis": 3
+              }
+            ]
+          },
+          "top_campaigns": {
+            "figure": {
+              "data": [
+                {
+                  "customdata": [
+                    [
+                      "synthetic",
+                      "google_ads",
+                      "user_acquisition"
+                    ]
+                  ],
+                  "hovertemplate": "<b>%{y}</b><br>ID: %{customdata[0]}<br>Source: %{customdata[1]}<br>Type: %{customdata[2]}<br>Register: %{x:,}<extra></extra>",
+                  "orientation": "h",
+                  "text": [
+                    "3"
+                  ],
+                  "textposition": "auto",
+                  "type": "bar",
+                  "x": {
+                    "bdata": "Aw==",
+                    "dtype": "i1"
+                  },
+                  "y": [
+                    "GG - UA - Synthetic"
+                  ]
+                }
+              ],
+              "layout": {
+                "title": {
+                  "text": "Top 15 Campaigns by Register"
+                },
+                "xaxis": {
+                  "title": {
+                    "text": "Register"
+                  }
+                },
+                "yaxis": {
+                  "title": {
+                    "text": ""
+                  }
+                }
+              }
+            },
+            "rows": [
+              {
+                "ad_source": "google_ads",
+                "ad_type": "user_acquisition",
+                "campaign_id": "synthetic",
+                "campaign_name": "GG - UA - Synthetic",
+                "total_regis": 3
+              }
+            ]
+          },
+          "type_mix": {
+            "figure": {
+              "data": [
+                {
+                  "hole": 0.48,
+                  "hovertemplate": "<b>%{label}</b><br>Register: %{value:,}<br>Share: %{percent}<extra></extra>",
+                  "labels": [
+                    "User Acquisition"
+                  ],
+                  "type": "pie",
+                  "values": {
+                    "bdata": "Aw==",
+                    "dtype": "i1"
+                  }
+                }
+              ],
+              "layout": {
+                "legend": {
+                  "orientation": "h",
+                  "x": 0,
+                  "y": -0.05
+                },
+                "title": {
+                  "text": "Register by Campaign Type"
+                }
+              }
+            },
+            "rows": [
+              {
+                "ad_type": "user_acquisition",
+                "total_regis": 3
+              }
+            ]
+          }
+        },
+        "details": [
+          {
+            "active_days": 1,
+            "ad_source": "google_ads",
+            "ad_type": "user_acquisition",
+            "avg_daily_register": 3.0,
+            "campaign_id": "synthetic",
+            "campaign_name": "GG - UA - Synthetic",
+            "first_date": "2026-11-01",
+            "last_date": "2026-11-01",
+            "share_pct": 100.0,
+            "total_register": 3
+          }
+        ],
+        "from_date": "2026-11-01",
+        "metrics": {
+          "current_period": {
+            "from_date": "2026-11-01",
+            "metrics": {
+              "active_campaigns": 1,
+              "active_sources": 1,
+              "avg_daily_register": 3.0,
+              "peak_day": "2026-11-01",
+              "peak_day_register": 3,
+              "total_register": 3
+            },
+            "to_date": "2026-11-01"
+          },
+          "growth_percentage": {
+            "active_campaigns": 100.0,
+            "active_sources": 100.0,
+            "avg_daily_register": 100.0,
+            "peak_day_register": 100.0,
+            "total_register": 100.0
+          },
+          "previous_period": {
+            "from_date": "2026-10-31",
+            "metrics": {
+              "active_campaigns": 0,
+              "active_sources": 0,
+              "avg_daily_register": 0.0,
+              "peak_day": null,
+              "peak_day_register": 0,
+              "total_register": 0
+            },
+            "to_date": "2026-10-31"
+          }
+        },
+        "source": "all",
+        "to_date": "2026-11-01"
+      },
+      "message": "Internal register overview generated.",
+      "success": true
+    },
+    "status": 200
+  },
+  "unauthenticated": {
+    "body": {
+      "detail": "Not authenticated"
+    },
+    "status": 401
+  }
+}

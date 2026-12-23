@@ -1,0 +1,518 @@
+{
+  "gpt_ads": {
+    "calls": [
+      {
+        "target": "run_gpt_ads",
+        "args": [
+          "synthetic session",
+          "manual",
+          "start",
+          "end",
+          "run-id"
+        ],
+        "kwargs": {}
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "adjust_callbacks": {
+    "calls": [
+      {
+        "target": "process_callbacks",
+        "args": [
+          "synthetic session",
+          "manual",
+          "start",
+          "end",
+          "run-id"
+        ],
+        "kwargs": {}
+      }
+    ],
+    "response": "synthetic result synthetic sync"
+  },
+  "unique_campaign": {
+    "calls": [
+      {
+        "target": "rebuild_unique_campaign",
+        "args": [],
+        "kwargs": {
+          "session": "synthetic session"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "google_ads": {
+    "calls": [
+      {
+        "target": "campaign_ads",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "range_name": "'Google Ads Campaign'!A:I",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "classes": "app.db.models.external_api.GoogleAds",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "facebook_ads": {
+    "calls": [
+      {
+        "target": "campaign_ads",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "range_name": "'Meta Ads Campaign'!A:I",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "classes": "app.db.models.external_api.FacebookAds",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "tiktok_ads": {
+    "calls": [
+      {
+        "target": "campaign_ads",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "range_name": "'TikTok Ads Campaign'!A:I",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "classes": "app.db.models.external_api.TikTokAds",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "ga4_daily_metrics": {
+    "calls": [
+      {
+        "target": "ga4_daily_metrics",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "ga4_user_acquisition": {
+    "calls": [
+      {
+        "target": "run_acquisition",
+        "args": [
+          "synthetic extractor",
+          "synthetic session",
+          "manual",
+          "start",
+          "end",
+          "run-id"
+        ],
+        "kwargs": {}
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "instagram_insights": {
+    "calls": [
+      {
+        "target": "instagram_insights",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "instagram_media_insights": {
+    "calls": [
+      {
+        "target": "instagram_media_insights",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "tiktok_insights": {
+    "calls": [
+      {
+        "target": "tiktok_insights",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "tiktok_media_insights": {
+    "calls": [
+      {
+        "target": "tiktok_media_insights",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "youtube_daily_insight": {
+    "calls": [
+      {
+        "target": "youtube_daily_insight",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "youtube_media_insight": {
+    "calls": [
+      {
+        "target": "youtube_media_insight",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "facebook_page_insights": {
+    "calls": [
+      {
+        "target": "facebook_page_insights",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "facebook_page_media_insights": {
+    "calls": [
+      {
+        "target": "facebook_page_media_insights",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "daily_register": {
+    "calls": [
+      {
+        "target": "daily_register",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "regis_utm_daily": {
+    "calls": [
+      {
+        "target": "regis_utm_daily",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "first_deposit": {
+    "calls": [
+      {
+        "target": "first_deposit",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "first_deposit_ba": {
+    "calls": [
+      {
+        "target": "first_deposit_ba",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "app_first_deposit": {
+    "calls": [
+      {
+        "target": "app_first_deposit",
+        "args": [],
+        "kwargs": {
+          "session": "synthetic session",
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "ms_deposit": {
+    "calls": [
+      {
+        "target": "ms_deposit",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "all_depo": {
+    "calls": [
+      {
+        "target": "all_depo",
+        "args": [],
+        "kwargs": {
+          "session": "synthetic session",
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "first_depo": {
+    "calls": [
+      {
+        "target": "first_depo",
+        "args": [],
+        "kwargs": {
+          "session": "synthetic session",
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "all_subscription": {
+    "calls": [
+      {
+        "target": "all_subscription",
+        "args": [],
+        "kwargs": {
+          "session": "synthetic session",
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "first_subs": {
+    "calls": [
+      {
+        "target": "first_subs",
+        "args": [],
+        "kwargs": {
+          "session": "synthetic session",
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "data_socmed": {
+    "calls": [
+      {
+        "target": "data_socmed",
+        "args": [],
+        "kwargs": {
+          "session": "synthetic session",
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "ois_registrations": {
+    "calls": [
+      {
+        "target": "run_ois",
+        "args": [
+          "synthetic extractor",
+          "synthetic session",
+          "manual",
+          "start",
+          "end",
+          "run-id"
+        ],
+        "kwargs": {}
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "play_console_install_metrics": {
+    "calls": [
+      {
+        "target": "play_console_install_metrics",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "apple_install": {
+    "calls": [
+      {
+        "target": "apple_install",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "apple_install_snapshot": {
+    "calls": [
+      {
+        "target": "apple_install_snapshot",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  },
+  "apple_report_request": {
+    "calls": [
+      {
+        "target": "apple_report_request",
+        "args": [],
+        "kwargs": {
+          "types": "manual",
+          "start_date": "start",
+          "end_date": "end",
+          "session": "synthetic session",
+          "run_id": "run-id"
+        }
+      }
+    ],
+    "response": "synthetic result"
+  }
+}

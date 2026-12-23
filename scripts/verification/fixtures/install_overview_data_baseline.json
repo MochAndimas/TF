@@ -1,0 +1,1540 @@
+{
+  "element_order": [
+    [
+      "main",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "selectbox",
+      "install_period"
+    ],
+    [
+      "warning",
+      null
+    ],
+    [
+      "button_group",
+      "install_platform_view"
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "toggle",
+      "chart_install_ae5c854859c40062_compare"
+    ],
+    [
+      "plotly_chart",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "toggle",
+      "chart_install_04b513e5a8086c88_compare"
+    ],
+    [
+      "plotly_chart",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "arrow_data_frame",
+      null
+    ]
+  ],
+  "markdown": [
+    "<style>\n.campaign-title {\n    text-align: center;\n    font-size: 3rem;\n    font-weight: 800;\n    margin-bottom: 1rem;\n}\n.metric-section-title {\n    text-align: center;\n    font-size: 2.6rem;\n    font-weight: 800;\n    margin: 1.6rem 0 1.1rem 0;\n}\n</style>",
+    "<div class=\"campaign-title\">Install</div>",
+    "### Google Play",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#ef6262;background:rgba(239,98,98,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#ef6262;background:rgba(239,98,98,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "### Apple App Store",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 31 Oct 2026 – 31 Oct 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 31 Oct 2026</span></div>",
+    "### Install Details - All Platforms"
+  ],
+  "metrics": [
+    [
+      "All-time Installers",
+      "9",
+      ""
+    ],
+    [
+      "Active Devices",
+      "40",
+      ""
+    ],
+    [
+      "Installers",
+      "9",
+      ""
+    ],
+    [
+      "Uninstallers",
+      "2",
+      ""
+    ],
+    [
+      "Net Installs",
+      "7",
+      ""
+    ],
+    [
+      "Churn Rate",
+      "22.22%",
+      ""
+    ],
+    [
+      "All-time Installers",
+      "5",
+      ""
+    ],
+    [
+      "Active Devices",
+      "20",
+      ""
+    ],
+    [
+      "Installers",
+      "5",
+      ""
+    ],
+    [
+      "Uninstallers",
+      "0",
+      ""
+    ],
+    [
+      "Net Installs",
+      "5",
+      ""
+    ],
+    [
+      "Churn Rate",
+      "0.00%",
+      ""
+    ]
+  ],
+  "selectboxes": [
+    [
+      "Periods",
+      [
+        "Last 7 Day",
+        "Last 30 Day",
+        "This Month",
+        "Last Month",
+        "Custom Range"
+      ],
+      "This Month",
+      "install_period"
+    ]
+  ],
+  "segmented_controls": [],
+  "info": [],
+  "warning": [
+    "The widget with key \"install_platform_view\" was created with a default value but also had its value set via the Session State API."
+  ],
+  "error": [],
+  "charts": [
+    {
+      "data": [
+        {
+          "legendgroup": "Google Play",
+          "marker": {
+            "color": "#4C78FF"
+          },
+          "name": "Google Play Installers",
+          "offsetgroup": "installers",
+          "x": [
+            "Nov 01\n2026"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "CQ=="
+          },
+          "type": "bar"
+        },
+        {
+          "legendgroup": "Google Play",
+          "marker": {
+            "color": "#4C78FF",
+            "pattern": {
+              "shape": "/"
+            }
+          },
+          "name": "Google Play Uninstallers",
+          "offsetgroup": "uninstallers",
+          "x": [
+            "Nov 01\n2026"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "Ag=="
+          },
+          "type": "bar"
+        },
+        {
+          "legendgroup": "Apple App Store",
+          "marker": {
+            "color": "#FF4B4B"
+          },
+          "name": "Apple App Store Installers",
+          "offsetgroup": "installers",
+          "x": [
+            "Nov 01\n2026"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "BQ=="
+          },
+          "type": "bar"
+        },
+        {
+          "legendgroup": "Apple App Store",
+          "marker": {
+            "color": "#FF4B4B",
+            "pattern": {
+              "shape": "/"
+            }
+          },
+          "name": "Apple App Store Uninstallers",
+          "offsetgroup": "uninstallers",
+          "x": [
+            "Nov 01\n2026"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "AA=="
+          },
+          "type": "bar"
+        }
+      ],
+      "layout": {
+        "template": {
+          "data": {
+            "candlestick": [
+              {
+                "decreasing": {
+                  "line": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "line": {
+                    "color": "#000032"
+                  }
+                },
+                "type": "candlestick"
+              }
+            ],
+            "contourcarpet": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contourcarpet"
+              }
+            ],
+            "contour": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contour"
+              }
+            ],
+            "heatmap": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "heatmap"
+              }
+            ],
+            "histogram2d": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "histogram2d"
+              }
+            ],
+            "icicle": [
+              {
+                "textfont": {
+                  "color": "white"
+                },
+                "type": "icicle"
+              }
+            ],
+            "sankey": [
+              {
+                "textfont": {
+                  "color": "#000036"
+                },
+                "type": "sankey"
+              }
+            ],
+            "scatter": [
+              {
+                "marker": {
+                  "line": {
+                    "width": 0
+                  }
+                },
+                "type": "scatter"
+              }
+            ],
+            "table": [
+              {
+                "cells": {
+                  "fill": {
+                    "color": "#000038"
+                  },
+                  "font": {
+                    "color": "#000037"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "header": {
+                  "fill": {
+                    "color": "#000040"
+                  },
+                  "font": {
+                    "color": "#000036"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "type": "table"
+              }
+            ],
+            "waterfall": [
+              {
+                "connector": {
+                  "line": {
+                    "color": "#000036",
+                    "width": 2
+                  }
+                },
+                "decreasing": {
+                  "marker": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "marker": {
+                    "color": "#000032"
+                  }
+                },
+                "totals": {
+                  "marker": {
+                    "color": "#000034"
+                  }
+                },
+                "type": "waterfall"
+              }
+            ]
+          },
+          "layout": {
+            "coloraxis": {
+              "colorscale": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorscale": {
+              "diverging": [
+                [
+                  0.0,
+                  "#000021"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000022"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000023"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000024"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000025"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000026"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000027"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000028"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000029"
+                ],
+                [
+                  1.0,
+                  "#000030"
+                ]
+              ],
+              "sequential": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ],
+              "sequentialminus": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorway": [
+              "#000001",
+              "#000002",
+              "#000003",
+              "#000004",
+              "#000005",
+              "#000006",
+              "#000007",
+              "#000008",
+              "#000009",
+              "#000010"
+            ]
+          }
+        },
+        "xaxis": {
+          "title": {
+            "text": "Date"
+          },
+          "type": "category"
+        },
+        "legend": {
+          "orientation": "h",
+          "y": 1.18,
+          "x": 0
+        },
+        "title": {
+          "text": "Daily Installers & Uninstallers - All Platforms"
+        },
+        "barmode": "relative",
+        "yaxis": {
+          "title": {
+            "text": "Installs"
+          }
+        },
+        "paper_bgcolor": "rgba(0,0,0,0)",
+        "plot_bgcolor": "rgba(0,0,0,0)",
+        "height": 460
+      }
+    },
+    {
+      "data": [
+        {
+          "customdata": {
+            "dtype": "i1",
+            "bdata": "KA==",
+            "shape": "1, 1"
+          },
+          "hovertemplate": "<b>%{x}</b><br>Trend Index: %{y:.2f}<br>Active Devices: %{customdata[0]:,}<extra></extra>",
+          "line": {
+            "color": "#4C78FF",
+            "width": 3
+          },
+          "mode": "lines+markers",
+          "name": "Google Play",
+          "x": [
+            "Nov 01\n2026"
+          ],
+          "y": {
+            "dtype": "f8",
+            "bdata": "AAAAAAAAWUA="
+          },
+          "type": "scatter"
+        },
+        {
+          "customdata": {
+            "dtype": "i1",
+            "bdata": "FA==",
+            "shape": "1, 1"
+          },
+          "hovertemplate": "<b>%{x}</b><br>Trend Index: %{y:.2f}<br>Active Devices: %{customdata[0]:,}<extra></extra>",
+          "line": {
+            "color": "#FF4B4B",
+            "width": 3
+          },
+          "mode": "lines+markers",
+          "name": "Apple App Store",
+          "x": [
+            "Nov 01\n2026"
+          ],
+          "y": {
+            "dtype": "f8",
+            "bdata": "AAAAAAAAWUA="
+          },
+          "type": "scatter"
+        }
+      ],
+      "layout": {
+        "template": {
+          "data": {
+            "candlestick": [
+              {
+                "decreasing": {
+                  "line": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "line": {
+                    "color": "#000032"
+                  }
+                },
+                "type": "candlestick"
+              }
+            ],
+            "contourcarpet": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contourcarpet"
+              }
+            ],
+            "contour": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contour"
+              }
+            ],
+            "heatmap": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "heatmap"
+              }
+            ],
+            "histogram2d": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "histogram2d"
+              }
+            ],
+            "icicle": [
+              {
+                "textfont": {
+                  "color": "white"
+                },
+                "type": "icicle"
+              }
+            ],
+            "sankey": [
+              {
+                "textfont": {
+                  "color": "#000036"
+                },
+                "type": "sankey"
+              }
+            ],
+            "scatter": [
+              {
+                "marker": {
+                  "line": {
+                    "width": 0
+                  }
+                },
+                "type": "scatter"
+              }
+            ],
+            "table": [
+              {
+                "cells": {
+                  "fill": {
+                    "color": "#000038"
+                  },
+                  "font": {
+                    "color": "#000037"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "header": {
+                  "fill": {
+                    "color": "#000040"
+                  },
+                  "font": {
+                    "color": "#000036"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "type": "table"
+              }
+            ],
+            "waterfall": [
+              {
+                "connector": {
+                  "line": {
+                    "color": "#000036",
+                    "width": 2
+                  }
+                },
+                "decreasing": {
+                  "marker": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "marker": {
+                    "color": "#000032"
+                  }
+                },
+                "totals": {
+                  "marker": {
+                    "color": "#000034"
+                  }
+                },
+                "type": "waterfall"
+              }
+            ]
+          },
+          "layout": {
+            "coloraxis": {
+              "colorscale": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorscale": {
+              "diverging": [
+                [
+                  0.0,
+                  "#000021"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000022"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000023"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000024"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000025"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000026"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000027"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000028"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000029"
+                ],
+                [
+                  1.0,
+                  "#000030"
+                ]
+              ],
+              "sequential": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ],
+              "sequentialminus": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorway": [
+              "#000001",
+              "#000002",
+              "#000003",
+              "#000004",
+              "#000005",
+              "#000006",
+              "#000007",
+              "#000008",
+              "#000009",
+              "#000010"
+            ]
+          }
+        },
+        "shapes": [
+          {
+            "line": {
+              "color": "rgba(255,255,255,0.35)",
+              "dash": "dot"
+            },
+            "type": "line",
+            "x0": 0,
+            "x1": 1,
+            "xref": "x domain",
+            "y0": 100,
+            "y1": 100,
+            "yref": "y"
+          }
+        ],
+        "xaxis": {
+          "title": {
+            "text": "Date"
+          },
+          "type": "category"
+        },
+        "legend": {
+          "orientation": "h",
+          "y": 1.15,
+          "x": 0
+        },
+        "title": {
+          "text": "Active Devices Trend (First Available Day = 100)"
+        },
+        "yaxis": {
+          "title": {
+            "text": "Trend Index"
+          }
+        },
+        "paper_bgcolor": "rgba(0,0,0,0)",
+        "plot_bgcolor": "rgba(0,0,0,0)",
+        "height": 420
+      }
+    }
+  ],
+  "tables": [
+    {
+      "columns": [
+        "Date",
+        "Platform",
+        "Installers",
+        "Uninstallers",
+        "Net Installs",
+        "Active Devices",
+        "Churn Rate"
+      ],
+      "index": [
+        1,
+        0
+      ],
+      "data": [
+        [
+          "2026-11-01T00:00:00.000",
+          "Apple App Store",
+          5,
+          0,
+          5,
+          20,
+          0.0
+        ],
+        [
+          "2026-11-01T00:00:00.000",
+          "Google Play",
+          9,
+          2,
+          7,
+          40,
+          0.0
+        ]
+      ]
+    }
+  ]
+}

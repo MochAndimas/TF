@@ -1,0 +1,4023 @@
+{
+  "element_order": [
+    [
+      "main",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "selectbox",
+      "tiktok_analytics_period"
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "toggle",
+      "chart_tiktok_revenue_eace1a49be215dc8_compare"
+    ],
+    [
+      "plotly_chart",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "toggle",
+      "chart_tiktok_revenue_7cb7431bd3640328_compare"
+    ],
+    [
+      "plotly_chart",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "toggle",
+      "chart_tiktok_account_33586fb0dd1e3b9a_compare"
+    ],
+    [
+      "plotly_chart",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "toggle",
+      "chart_tiktok_account_926576642b74c0d5_compare"
+    ],
+    [
+      "plotly_chart",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "arrow_data_frame",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "metric",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "toggle",
+      "chart_tiktok_media_60152477381a4244_compare"
+    ],
+    [
+      "plotly_chart",
+      null
+    ],
+    [
+      "column",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "toggle",
+      "chart_tiktok_media_30b9f2d9aea864e2_compare"
+    ],
+    [
+      "plotly_chart",
+      null
+    ],
+    [
+      "flex_container",
+      null
+    ],
+    [
+      "markdown",
+      null
+    ],
+    [
+      "arrow_data_frame",
+      null
+    ]
+  ],
+  "markdown": [
+    "<style>\n.campaign-title {\n    text-align: center;\n    font-size: 3rem;\n    font-weight: 800;\n    margin-bottom: 1rem;\n}\n.metric-section-title {\n    text-align: center;\n    font-size: 2.6rem;\n    font-weight: 800;\n    margin: 1.6rem 0 1.1rem 0;\n}\n</style>",
+    "<div class=\"campaign-title\">TikTok</div>",
+    "## Revenue",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "## Account insights",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +50.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +50.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "### Daily TikTok Account Snapshot",
+    "## Media Insights",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:#21a76a;background:rgba(33,167,106,.13);\">↑ +100.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "<div class=\"tf-growth-footer\" style=\"display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:-.55rem;line-height:1.45;padding-bottom:2px;\"><span style=\"display:inline-flex;flex-shrink:0;align-items:center;border-radius:6px;padding:3px 7px;font-size:.78rem;font-weight:600;color:var(--text-color);background:rgba(128,128,128,.12);\">0.00%</span><span title=\"vs 01 Nov 2026 – 01 Nov 2026\" style=\"font-size:.72rem;color:var(--text-color);opacity:.58;overflow-wrap:anywhere;min-width:0;\">vs 1 Nov 2026</span></div>",
+    "### Top TikTok Videos"
+  ],
+  "metrics": [
+    [
+      "Register",
+      "0",
+      ""
+    ],
+    [
+      "First Deposit Qty",
+      "0",
+      ""
+    ],
+    [
+      "First Deposit",
+      "$ 0.00",
+      ""
+    ],
+    [
+      "Register to Deposit %",
+      "0.00%",
+      ""
+    ],
+    [
+      "Followers Snapshot",
+      "60",
+      ""
+    ],
+    [
+      "Total Likes",
+      "0",
+      ""
+    ],
+    [
+      "Video Count",
+      "0",
+      ""
+    ],
+    [
+      "Views / Plays",
+      "30",
+      ""
+    ],
+    [
+      "Engagement",
+      "0",
+      ""
+    ],
+    [
+      "Engagement Rate",
+      "0.00%",
+      ""
+    ],
+    [
+      "Likes",
+      "4",
+      ""
+    ],
+    [
+      "Comments",
+      "0",
+      ""
+    ],
+    [
+      "Shares",
+      "0",
+      ""
+    ],
+    [
+      "Videos",
+      "1",
+      ""
+    ],
+    [
+      "Views / Plays",
+      "30",
+      ""
+    ],
+    [
+      "Media Engagement",
+      "0",
+      ""
+    ],
+    [
+      "Engagement Rate",
+      "0.00%",
+      ""
+    ],
+    [
+      "Likes",
+      "4",
+      ""
+    ],
+    [
+      "Comments",
+      "0",
+      ""
+    ],
+    [
+      "Shares",
+      "0",
+      ""
+    ],
+    [
+      "Avg Views / Video",
+      "30.00",
+      ""
+    ],
+    [
+      "Avg Engagement / Video",
+      "0.00",
+      ""
+    ]
+  ],
+  "selectboxes": [
+    [
+      "Periods",
+      [
+        "Last 7 Day",
+        "Last 30 Day",
+        "This Month",
+        "Last Month",
+        "Custom Range"
+      ],
+      "This Month",
+      "tiktok_analytics_period"
+    ]
+  ],
+  "segmented_controls": [],
+  "info": [],
+  "warning": [],
+  "error": [],
+  "charts": [
+    {
+      "data": [
+        {
+          "hovertemplate": "%{x|%d %b %Y}<br>%{y:,.0f}<extra>%{fullData.name}</extra>",
+          "line": {
+            "color": "#6875f5",
+            "width": 2
+          },
+          "mode": "lines+markers",
+          "name": "Register",
+          "x": [
+            "2026-11-02T00:00:00.000000000"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "AA=="
+          },
+          "type": "scatter"
+        },
+        {
+          "hovertemplate": "%{x|%d %b %Y}<br>%{y:,.0f}<extra>%{fullData.name}</extra>",
+          "line": {
+            "color": "#22b895",
+            "width": 2
+          },
+          "mode": "lines+markers",
+          "name": "First Deposit Qty",
+          "x": [
+            "2026-11-02T00:00:00.000000000"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "AA=="
+          },
+          "type": "scatter"
+        }
+      ],
+      "layout": {
+        "template": {
+          "data": {
+            "candlestick": [
+              {
+                "decreasing": {
+                  "line": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "line": {
+                    "color": "#000032"
+                  }
+                },
+                "type": "candlestick"
+              }
+            ],
+            "contourcarpet": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contourcarpet"
+              }
+            ],
+            "contour": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contour"
+              }
+            ],
+            "heatmap": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "heatmap"
+              }
+            ],
+            "histogram2d": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "histogram2d"
+              }
+            ],
+            "icicle": [
+              {
+                "textfont": {
+                  "color": "white"
+                },
+                "type": "icicle"
+              }
+            ],
+            "sankey": [
+              {
+                "textfont": {
+                  "color": "#000036"
+                },
+                "type": "sankey"
+              }
+            ],
+            "scatter": [
+              {
+                "marker": {
+                  "line": {
+                    "width": 0
+                  }
+                },
+                "type": "scatter"
+              }
+            ],
+            "table": [
+              {
+                "cells": {
+                  "fill": {
+                    "color": "#000038"
+                  },
+                  "font": {
+                    "color": "#000037"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "header": {
+                  "fill": {
+                    "color": "#000040"
+                  },
+                  "font": {
+                    "color": "#000036"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "type": "table"
+              }
+            ],
+            "waterfall": [
+              {
+                "connector": {
+                  "line": {
+                    "color": "#000036",
+                    "width": 2
+                  }
+                },
+                "decreasing": {
+                  "marker": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "marker": {
+                    "color": "#000032"
+                  }
+                },
+                "totals": {
+                  "marker": {
+                    "color": "#000034"
+                  }
+                },
+                "type": "waterfall"
+              }
+            ]
+          },
+          "layout": {
+            "coloraxis": {
+              "colorscale": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorscale": {
+              "diverging": [
+                [
+                  0.0,
+                  "#000021"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000022"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000023"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000024"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000025"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000026"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000027"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000028"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000029"
+                ],
+                [
+                  1.0,
+                  "#000030"
+                ]
+              ],
+              "sequential": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ],
+              "sequentialminus": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorway": [
+              "#000001",
+              "#000002",
+              "#000003",
+              "#000004",
+              "#000005",
+              "#000006",
+              "#000007",
+              "#000008",
+              "#000009",
+              "#000010"
+            ]
+          }
+        },
+        "margin": {
+          "l": 20,
+          "r": 20,
+          "t": 60,
+          "b": 105
+        },
+        "legend": {
+          "orientation": "h",
+          "x": 0,
+          "y": -0.3
+        },
+        "xaxis": {
+          "tickformat": "%d %b",
+          "automargin": true
+        },
+        "yaxis": {
+          "title": {
+            "text": "Count"
+          },
+          "rangemode": "tozero"
+        },
+        "title": {
+          "text": "Daily Register & First Deposit"
+        },
+        "height": 370,
+        "hovermode": "x unified",
+        "paper_bgcolor": "rgba(0,0,0,0)",
+        "plot_bgcolor": "rgba(0,0,0,0)"
+      }
+    },
+    {
+      "data": [
+        {
+          "hovertemplate": "%{x|%d %b %Y}<br>%{y:,.0f}<extra>%{fullData.name}</extra>",
+          "marker": {
+            "color": "#6875f5"
+          },
+          "name": "Register",
+          "x": [
+            "2026-11-02T00:00:00.000000000"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "AA=="
+          },
+          "type": "bar",
+          "xaxis": "x",
+          "yaxis": "y"
+        },
+        {
+          "hovertemplate": "%{x|%d %b %Y}<br>%{y:,.0f}<extra>%{fullData.name}</extra>",
+          "marker": {
+            "color": "#22b895"
+          },
+          "name": "First Deposit Qty",
+          "x": [
+            "2026-11-02T00:00:00.000000000"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "AA=="
+          },
+          "type": "bar",
+          "xaxis": "x",
+          "yaxis": "y"
+        },
+        {
+          "hovertemplate": "%{x|%d %b %Y}<br>%{y:.2f}%<extra>%{fullData.name}</extra>",
+          "line": {
+            "color": "#e6ae54",
+            "width": 3
+          },
+          "mode": "lines+markers",
+          "name": "Register to Deposit %",
+          "x": [
+            "2026-11-02T00:00:00.000000000"
+          ],
+          "y": {
+            "dtype": "f8",
+            "bdata": "AAAAAAAAAAA="
+          },
+          "type": "scatter",
+          "xaxis": "x",
+          "yaxis": "y2"
+        }
+      ],
+      "layout": {
+        "template": {
+          "data": {
+            "candlestick": [
+              {
+                "decreasing": {
+                  "line": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "line": {
+                    "color": "#000032"
+                  }
+                },
+                "type": "candlestick"
+              }
+            ],
+            "contourcarpet": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contourcarpet"
+              }
+            ],
+            "contour": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contour"
+              }
+            ],
+            "heatmap": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "heatmap"
+              }
+            ],
+            "histogram2d": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "histogram2d"
+              }
+            ],
+            "icicle": [
+              {
+                "textfont": {
+                  "color": "white"
+                },
+                "type": "icicle"
+              }
+            ],
+            "sankey": [
+              {
+                "textfont": {
+                  "color": "#000036"
+                },
+                "type": "sankey"
+              }
+            ],
+            "scatter": [
+              {
+                "marker": {
+                  "line": {
+                    "width": 0
+                  }
+                },
+                "type": "scatter"
+              }
+            ],
+            "table": [
+              {
+                "cells": {
+                  "fill": {
+                    "color": "#000038"
+                  },
+                  "font": {
+                    "color": "#000037"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "header": {
+                  "fill": {
+                    "color": "#000040"
+                  },
+                  "font": {
+                    "color": "#000036"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "type": "table"
+              }
+            ],
+            "waterfall": [
+              {
+                "connector": {
+                  "line": {
+                    "color": "#000036",
+                    "width": 2
+                  }
+                },
+                "decreasing": {
+                  "marker": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "marker": {
+                    "color": "#000032"
+                  }
+                },
+                "totals": {
+                  "marker": {
+                    "color": "#000034"
+                  }
+                },
+                "type": "waterfall"
+              }
+            ]
+          },
+          "layout": {
+            "coloraxis": {
+              "colorscale": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorscale": {
+              "diverging": [
+                [
+                  0.0,
+                  "#000021"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000022"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000023"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000024"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000025"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000026"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000027"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000028"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000029"
+                ],
+                [
+                  1.0,
+                  "#000030"
+                ]
+              ],
+              "sequential": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ],
+              "sequentialminus": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorway": [
+              "#000001",
+              "#000002",
+              "#000003",
+              "#000004",
+              "#000005",
+              "#000006",
+              "#000007",
+              "#000008",
+              "#000009",
+              "#000010"
+            ]
+          }
+        },
+        "xaxis": {
+          "anchor": "y",
+          "domain": [
+            0.0,
+            0.94
+          ],
+          "tickformat": "%d %b",
+          "automargin": true
+        },
+        "yaxis": {
+          "anchor": "x",
+          "domain": [
+            0.0,
+            1.0
+          ],
+          "title": {
+            "text": "Count"
+          },
+          "rangemode": "tozero"
+        },
+        "yaxis2": {
+          "anchor": "x",
+          "overlaying": "y",
+          "side": "right",
+          "title": {
+            "text": "Conversion (%)"
+          },
+          "rangemode": "tozero",
+          "ticksuffix": "%"
+        },
+        "margin": {
+          "l": 20,
+          "r": 20,
+          "t": 60,
+          "b": 105
+        },
+        "legend": {
+          "orientation": "h",
+          "x": 0,
+          "y": -0.3
+        },
+        "title": {
+          "text": "Daily Register to Deposit Conversion"
+        },
+        "height": 370,
+        "barmode": "group",
+        "hovermode": "x unified",
+        "paper_bgcolor": "rgba(0,0,0,0)",
+        "plot_bgcolor": "rgba(0,0,0,0)"
+      }
+    },
+    {
+      "data": [
+        {
+          "hovertemplate": "<b>%{x}</b><br>Followers: %{y:,}<extra></extra>",
+          "mode": "lines+markers",
+          "name": "Followers",
+          "x": [
+            "Nov 02\n2026"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "PA=="
+          },
+          "type": "scatter"
+        },
+        {
+          "hovertemplate": "<b>%{x}</b><br>Video Count: %{y:,}<extra></extra>",
+          "mode": "lines+markers",
+          "name": "Video Count",
+          "x": [
+            "Nov 02\n2026"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "AA=="
+          },
+          "yaxis": "y2",
+          "type": "scatter"
+        }
+      ],
+      "layout": {
+        "template": {
+          "data": {
+            "candlestick": [
+              {
+                "decreasing": {
+                  "line": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "line": {
+                    "color": "#000032"
+                  }
+                },
+                "type": "candlestick"
+              }
+            ],
+            "contourcarpet": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contourcarpet"
+              }
+            ],
+            "contour": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contour"
+              }
+            ],
+            "heatmap": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "heatmap"
+              }
+            ],
+            "histogram2d": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "histogram2d"
+              }
+            ],
+            "icicle": [
+              {
+                "textfont": {
+                  "color": "white"
+                },
+                "type": "icicle"
+              }
+            ],
+            "sankey": [
+              {
+                "textfont": {
+                  "color": "#000036"
+                },
+                "type": "sankey"
+              }
+            ],
+            "scatter": [
+              {
+                "marker": {
+                  "line": {
+                    "width": 0
+                  }
+                },
+                "type": "scatter"
+              }
+            ],
+            "table": [
+              {
+                "cells": {
+                  "fill": {
+                    "color": "#000038"
+                  },
+                  "font": {
+                    "color": "#000037"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "header": {
+                  "fill": {
+                    "color": "#000040"
+                  },
+                  "font": {
+                    "color": "#000036"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "type": "table"
+              }
+            ],
+            "waterfall": [
+              {
+                "connector": {
+                  "line": {
+                    "color": "#000036",
+                    "width": 2
+                  }
+                },
+                "decreasing": {
+                  "marker": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "marker": {
+                    "color": "#000032"
+                  }
+                },
+                "totals": {
+                  "marker": {
+                    "color": "#000034"
+                  }
+                },
+                "type": "waterfall"
+              }
+            ]
+          },
+          "layout": {
+            "coloraxis": {
+              "colorscale": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorscale": {
+              "diverging": [
+                [
+                  0.0,
+                  "#000021"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000022"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000023"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000024"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000025"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000026"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000027"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000028"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000029"
+                ],
+                [
+                  1.0,
+                  "#000030"
+                ]
+              ],
+              "sequential": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ],
+              "sequentialminus": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorway": [
+              "#000001",
+              "#000002",
+              "#000003",
+              "#000004",
+              "#000005",
+              "#000006",
+              "#000007",
+              "#000008",
+              "#000009",
+              "#000010"
+            ]
+          }
+        },
+        "yaxis2": {
+          "title": {
+            "text": "Video Count"
+          },
+          "overlaying": "y",
+          "side": "right",
+          "showgrid": false
+        },
+        "xaxis": {
+          "title": {
+            "text": "Date"
+          },
+          "type": "category"
+        },
+        "legend": {
+          "orientation": "h",
+          "y": 1.14,
+          "x": 0
+        },
+        "title": {
+          "text": "Account Snapshot"
+        },
+        "yaxis": {
+          "title": {
+            "text": "Followers"
+          }
+        },
+        "paper_bgcolor": "rgba(0,0,0,0)",
+        "plot_bgcolor": "rgba(0,0,0,0)",
+        "height": 440
+      }
+    },
+    {
+      "data": [
+        {
+          "hovertemplate": "<b>%{x}</b><br>Views / Plays: %{y:,}<extra></extra>",
+          "mode": "lines+markers",
+          "name": "Views / Plays",
+          "x": [
+            "Nov 02\n2026"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "Hg=="
+          },
+          "type": "scatter"
+        },
+        {
+          "hovertemplate": "<b>%{x}</b><br>Engagement: %{y:,}<extra></extra>",
+          "mode": "lines+markers",
+          "name": "Engagement",
+          "x": [
+            "Nov 02\n2026"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "AA=="
+          },
+          "type": "scatter"
+        }
+      ],
+      "layout": {
+        "template": {
+          "data": {
+            "candlestick": [
+              {
+                "decreasing": {
+                  "line": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "line": {
+                    "color": "#000032"
+                  }
+                },
+                "type": "candlestick"
+              }
+            ],
+            "contourcarpet": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contourcarpet"
+              }
+            ],
+            "contour": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contour"
+              }
+            ],
+            "heatmap": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "heatmap"
+              }
+            ],
+            "histogram2d": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "histogram2d"
+              }
+            ],
+            "icicle": [
+              {
+                "textfont": {
+                  "color": "white"
+                },
+                "type": "icicle"
+              }
+            ],
+            "sankey": [
+              {
+                "textfont": {
+                  "color": "#000036"
+                },
+                "type": "sankey"
+              }
+            ],
+            "scatter": [
+              {
+                "marker": {
+                  "line": {
+                    "width": 0
+                  }
+                },
+                "type": "scatter"
+              }
+            ],
+            "table": [
+              {
+                "cells": {
+                  "fill": {
+                    "color": "#000038"
+                  },
+                  "font": {
+                    "color": "#000037"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "header": {
+                  "fill": {
+                    "color": "#000040"
+                  },
+                  "font": {
+                    "color": "#000036"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "type": "table"
+              }
+            ],
+            "waterfall": [
+              {
+                "connector": {
+                  "line": {
+                    "color": "#000036",
+                    "width": 2
+                  }
+                },
+                "decreasing": {
+                  "marker": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "marker": {
+                    "color": "#000032"
+                  }
+                },
+                "totals": {
+                  "marker": {
+                    "color": "#000034"
+                  }
+                },
+                "type": "waterfall"
+              }
+            ]
+          },
+          "layout": {
+            "coloraxis": {
+              "colorscale": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorscale": {
+              "diverging": [
+                [
+                  0.0,
+                  "#000021"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000022"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000023"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000024"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000025"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000026"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000027"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000028"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000029"
+                ],
+                [
+                  1.0,
+                  "#000030"
+                ]
+              ],
+              "sequential": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ],
+              "sequentialminus": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorway": [
+              "#000001",
+              "#000002",
+              "#000003",
+              "#000004",
+              "#000005",
+              "#000006",
+              "#000007",
+              "#000008",
+              "#000009",
+              "#000010"
+            ]
+          }
+        },
+        "xaxis": {
+          "title": {
+            "text": "Date"
+          },
+          "type": "category"
+        },
+        "legend": {
+          "orientation": "h",
+          "y": 1.14,
+          "x": 0
+        },
+        "title": {
+          "text": "Account Performance Snapshot"
+        },
+        "yaxis": {
+          "title": {
+            "text": "Lifetime Count"
+          }
+        },
+        "paper_bgcolor": "rgba(0,0,0,0)",
+        "plot_bgcolor": "rgba(0,0,0,0)",
+        "height": 440
+      }
+    },
+    {
+      "data": [
+        {
+          "customdata": {
+            "dtype": "f8",
+            "bdata": "AAAAAAAA8D8AAAAAAAAAAAAAAAAAAAAA",
+            "shape": "1, 3"
+          },
+          "hovertemplate": "<b>%{x}</b><br>Views: %{y:,}<br>Videos: %{customdata[0]:,}<br>Engagement: %{customdata[1]:,}<br>Engagement Rate: %{customdata[2]:.2f}%<extra></extra>",
+          "name": "Views / Plays",
+          "x": [
+            "Nov 02\n2026"
+          ],
+          "y": {
+            "dtype": "i1",
+            "bdata": "Hg=="
+          },
+          "type": "bar"
+        }
+      ],
+      "layout": {
+        "template": {
+          "data": {
+            "candlestick": [
+              {
+                "decreasing": {
+                  "line": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "line": {
+                    "color": "#000032"
+                  }
+                },
+                "type": "candlestick"
+              }
+            ],
+            "contourcarpet": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contourcarpet"
+              }
+            ],
+            "contour": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contour"
+              }
+            ],
+            "heatmap": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "heatmap"
+              }
+            ],
+            "histogram2d": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "histogram2d"
+              }
+            ],
+            "icicle": [
+              {
+                "textfont": {
+                  "color": "white"
+                },
+                "type": "icicle"
+              }
+            ],
+            "sankey": [
+              {
+                "textfont": {
+                  "color": "#000036"
+                },
+                "type": "sankey"
+              }
+            ],
+            "scatter": [
+              {
+                "marker": {
+                  "line": {
+                    "width": 0
+                  }
+                },
+                "type": "scatter"
+              }
+            ],
+            "table": [
+              {
+                "cells": {
+                  "fill": {
+                    "color": "#000038"
+                  },
+                  "font": {
+                    "color": "#000037"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "header": {
+                  "fill": {
+                    "color": "#000040"
+                  },
+                  "font": {
+                    "color": "#000036"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "type": "table"
+              }
+            ],
+            "waterfall": [
+              {
+                "connector": {
+                  "line": {
+                    "color": "#000036",
+                    "width": 2
+                  }
+                },
+                "decreasing": {
+                  "marker": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "marker": {
+                    "color": "#000032"
+                  }
+                },
+                "totals": {
+                  "marker": {
+                    "color": "#000034"
+                  }
+                },
+                "type": "waterfall"
+              }
+            ]
+          },
+          "layout": {
+            "coloraxis": {
+              "colorscale": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorscale": {
+              "diverging": [
+                [
+                  0.0,
+                  "#000021"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000022"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000023"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000024"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000025"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000026"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000027"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000028"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000029"
+                ],
+                [
+                  1.0,
+                  "#000030"
+                ]
+              ],
+              "sequential": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ],
+              "sequentialminus": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorway": [
+              "#000001",
+              "#000002",
+              "#000003",
+              "#000004",
+              "#000005",
+              "#000006",
+              "#000007",
+              "#000008",
+              "#000009",
+              "#000010"
+            ]
+          }
+        },
+        "xaxis": {
+          "title": {
+            "text": "Upload Date"
+          },
+          "type": "category"
+        },
+        "title": {
+          "text": "Media Views by Upload Date"
+        },
+        "yaxis": {
+          "title": {
+            "text": "Views / Plays"
+          }
+        },
+        "paper_bgcolor": "rgba(0,0,0,0)",
+        "plot_bgcolor": "rgba(0,0,0,0)",
+        "height": 440
+      }
+    },
+    {
+      "data": [
+        {
+          "customdata": {
+            "dtype": "f8",
+            "bdata": "AAAAAAAAPkAAAAAAAAAAAAAAAAAAAAAA",
+            "shape": "1, 3"
+          },
+          "hovertemplate": "<b>%{y}</b><br>Likes: %{x:,}<br>Views: %{customdata[0]:,}<br>Engagement: %{customdata[1]:,}<br>Engagement Rate: %{customdata[2]:.2f}%<extra></extra>",
+          "name": "Likes",
+          "orientation": "h",
+          "x": {
+            "dtype": "i1",
+            "bdata": "BA=="
+          },
+          "y": [
+            "Nov 02 | video"
+          ],
+          "type": "bar"
+        },
+        {
+          "customdata": {
+            "dtype": "f8",
+            "bdata": "AAAAAAAAPkAAAAAAAAAAAAAAAAAAAAAA",
+            "shape": "1, 3"
+          },
+          "hovertemplate": "<b>%{y}</b><br>Comments: %{x:,}<br>Views: %{customdata[0]:,}<br>Engagement: %{customdata[1]:,}<br>Engagement Rate: %{customdata[2]:.2f}%<extra></extra>",
+          "name": "Comments",
+          "orientation": "h",
+          "x": {
+            "dtype": "i1",
+            "bdata": "AA=="
+          },
+          "y": [
+            "Nov 02 | video"
+          ],
+          "type": "bar"
+        },
+        {
+          "customdata": {
+            "dtype": "f8",
+            "bdata": "AAAAAAAAPkAAAAAAAAAAAAAAAAAAAAAA",
+            "shape": "1, 3"
+          },
+          "hovertemplate": "<b>%{y}</b><br>Shares: %{x:,}<br>Views: %{customdata[0]:,}<br>Engagement: %{customdata[1]:,}<br>Engagement Rate: %{customdata[2]:.2f}%<extra></extra>",
+          "name": "Shares",
+          "orientation": "h",
+          "x": {
+            "dtype": "i1",
+            "bdata": "AA=="
+          },
+          "y": [
+            "Nov 02 | video"
+          ],
+          "type": "bar"
+        }
+      ],
+      "layout": {
+        "template": {
+          "data": {
+            "candlestick": [
+              {
+                "decreasing": {
+                  "line": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "line": {
+                    "color": "#000032"
+                  }
+                },
+                "type": "candlestick"
+              }
+            ],
+            "contourcarpet": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contourcarpet"
+              }
+            ],
+            "contour": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "contour"
+              }
+            ],
+            "heatmap": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "heatmap"
+              }
+            ],
+            "histogram2d": [
+              {
+                "colorscale": [
+                  [
+                    0.0,
+                    "#000011"
+                  ],
+                  [
+                    0.1111111111111111,
+                    "#000012"
+                  ],
+                  [
+                    0.2222222222222222,
+                    "#000013"
+                  ],
+                  [
+                    0.3333333333333333,
+                    "#000014"
+                  ],
+                  [
+                    0.4444444444444444,
+                    "#000015"
+                  ],
+                  [
+                    0.5555555555555556,
+                    "#000016"
+                  ],
+                  [
+                    0.6666666666666666,
+                    "#000017"
+                  ],
+                  [
+                    0.7777777777777778,
+                    "#000018"
+                  ],
+                  [
+                    0.8888888888888888,
+                    "#000019"
+                  ],
+                  [
+                    1.0,
+                    "#000020"
+                  ]
+                ],
+                "type": "histogram2d"
+              }
+            ],
+            "icicle": [
+              {
+                "textfont": {
+                  "color": "white"
+                },
+                "type": "icicle"
+              }
+            ],
+            "sankey": [
+              {
+                "textfont": {
+                  "color": "#000036"
+                },
+                "type": "sankey"
+              }
+            ],
+            "scatter": [
+              {
+                "marker": {
+                  "line": {
+                    "width": 0
+                  }
+                },
+                "type": "scatter"
+              }
+            ],
+            "table": [
+              {
+                "cells": {
+                  "fill": {
+                    "color": "#000038"
+                  },
+                  "font": {
+                    "color": "#000037"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "header": {
+                  "fill": {
+                    "color": "#000040"
+                  },
+                  "font": {
+                    "color": "#000036"
+                  },
+                  "line": {
+                    "color": "#000039"
+                  }
+                },
+                "type": "table"
+              }
+            ],
+            "waterfall": [
+              {
+                "connector": {
+                  "line": {
+                    "color": "#000036",
+                    "width": 2
+                  }
+                },
+                "decreasing": {
+                  "marker": {
+                    "color": "#000033"
+                  }
+                },
+                "increasing": {
+                  "marker": {
+                    "color": "#000032"
+                  }
+                },
+                "totals": {
+                  "marker": {
+                    "color": "#000034"
+                  }
+                },
+                "type": "waterfall"
+              }
+            ]
+          },
+          "layout": {
+            "coloraxis": {
+              "colorscale": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorscale": {
+              "diverging": [
+                [
+                  0.0,
+                  "#000021"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000022"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000023"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000024"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000025"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000026"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000027"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000028"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000029"
+                ],
+                [
+                  1.0,
+                  "#000030"
+                ]
+              ],
+              "sequential": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ],
+              "sequentialminus": [
+                [
+                  0.0,
+                  "#000011"
+                ],
+                [
+                  0.1111111111111111,
+                  "#000012"
+                ],
+                [
+                  0.2222222222222222,
+                  "#000013"
+                ],
+                [
+                  0.3333333333333333,
+                  "#000014"
+                ],
+                [
+                  0.4444444444444444,
+                  "#000015"
+                ],
+                [
+                  0.5555555555555556,
+                  "#000016"
+                ],
+                [
+                  0.6666666666666666,
+                  "#000017"
+                ],
+                [
+                  0.7777777777777778,
+                  "#000018"
+                ],
+                [
+                  0.8888888888888888,
+                  "#000019"
+                ],
+                [
+                  1.0,
+                  "#000020"
+                ]
+              ]
+            },
+            "colorway": [
+              "#000001",
+              "#000002",
+              "#000003",
+              "#000004",
+              "#000005",
+              "#000006",
+              "#000007",
+              "#000008",
+              "#000009",
+              "#000010"
+            ]
+          }
+        },
+        "legend": {
+          "orientation": "h",
+          "y": 1.12,
+          "x": 0
+        },
+        "margin": {
+          "l": 18,
+          "r": 18,
+          "t": 70,
+          "b": 36
+        },
+        "title": {
+          "text": "Top 5 TikTok Videos by Views"
+        },
+        "xaxis": {
+          "title": {
+            "text": "Engagement"
+          }
+        },
+        "barmode": "stack",
+        "paper_bgcolor": "rgba(0,0,0,0)",
+        "plot_bgcolor": "rgba(0,0,0,0)",
+        "height": 440
+      }
+    }
+  ],
+  "tables": [
+    {
+      "columns": [
+        "Date",
+        "Followers Snapshot",
+        "Total Likes",
+        "Video Count",
+        "Views / Plays",
+        "Likes",
+        "Comments",
+        "Shares",
+        "Engagement",
+        "Engagement Rate"
+      ],
+      "index": [
+        0
+      ],
+      "data": [
+        [
+          "2026-11-02T00:00:00.000",
+          60,
+          0,
+          0,
+          30,
+          4,
+          0,
+          0,
+          0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "columns": [
+        "Upload Date",
+        "Video",
+        "Duration",
+        "Views / Plays",
+        "Engagement",
+        "Engagement Rate",
+        "Likes",
+        "Comments",
+        "Shares",
+        "Permalink"
+      ],
+      "index": [
+        0
+      ],
+      "data": [
+        [
+          "2026-11-02T00:00:00.000",
+          "",
+          "0m 0s",
+          30,
+          0,
+          0.0,
+          4,
+          0,
+          0,
+          ""
+        ]
+      ]
+    }
+  ]
+}

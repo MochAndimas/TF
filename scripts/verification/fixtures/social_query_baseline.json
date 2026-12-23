@@ -1,0 +1,826 @@
+{
+  "instagram": {
+    "payload": {
+      "revenue": {
+        "current_period": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-02",
+          "metrics": {
+            "register": 0,
+            "first_deposit_qty": 0,
+            "first_deposit": 0.0,
+            "register_to_deposit": 0.0
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01",
+          "metrics": {
+            "register": 0,
+            "first_deposit_qty": 0,
+            "first_deposit": 0.0,
+            "register_to_deposit": 0.0
+          }
+        },
+        "growth_percentage": {
+          "register": 0.0,
+          "first_deposit_qty": 0.0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        },
+        "daily_rows": []
+      },
+      "start_date": "2026-11-02",
+      "end_date": "2026-11-02",
+      "metrics": {
+        "current_period": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-02",
+          "metrics": {
+            "total_followers": 0,
+            "new_followers": 0,
+            "unfollowers": 0,
+            "total_engagement": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "engagement_rate": 0.0,
+            "engagement_per_new_follower": 0.0
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01",
+          "metrics": {
+            "total_followers": 0,
+            "new_followers": 0,
+            "unfollowers": 0,
+            "total_engagement": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "saves": 0,
+            "engagement_rate": 0.0,
+            "engagement_per_new_follower": 0.0
+          }
+        },
+        "growth_percentage": {
+          "total_followers": 0.0,
+          "new_followers": 0.0,
+          "unfollowers": 0.0,
+          "total_engagement": 0.0,
+          "likes": 0.0,
+          "comments": 0.0,
+          "shares": 0.0,
+          "saves": 0.0,
+          "engagement_rate": 0.0,
+          "engagement_per_new_follower": 0.0
+        }
+      },
+      "daily_rows": [],
+      "media_summary": {
+        "totals": {
+          "media_count": 0,
+          "feed_count": 0,
+          "reels_count": 0,
+          "total_engagement": 0,
+          "reach": 0,
+          "views": 0,
+          "reels_watch_time": 0,
+          "reels_avg_watch_time": 0,
+          "profile_visits": 0,
+          "follows": 0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_media": 0.0
+        },
+        "by_type": [],
+        "current_period": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-02",
+          "metrics": {
+            "media_count": 0,
+            "feed_count": 0,
+            "reels_count": 0,
+            "total_engagement": 0,
+            "reach": 0,
+            "views": 0,
+            "reels_watch_time": 0,
+            "reels_avg_watch_time": 0,
+            "profile_visits": 0,
+            "follows": 0,
+            "engagement_rate": 0.0,
+            "avg_engagement_per_media": 0.0
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01",
+          "metrics": {
+            "media_count": 0,
+            "feed_count": 0,
+            "reels_count": 0,
+            "total_engagement": 0,
+            "reach": 0,
+            "views": 0,
+            "reels_watch_time": 0,
+            "reels_avg_watch_time": 0,
+            "profile_visits": 0,
+            "follows": 0,
+            "engagement_rate": 0.0,
+            "avg_engagement_per_media": 0.0
+          }
+        },
+        "growth_percentage": {
+          "media_count": 0.0,
+          "feed_count": 0.0,
+          "reels_count": 0.0,
+          "total_engagement": 0.0,
+          "reach": 0.0,
+          "views": 0.0,
+          "reels_watch_time": 0.0,
+          "reels_avg_watch_time": 0.0,
+          "profile_visits": 0.0,
+          "follows": 0.0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_media": 0.0
+        }
+      },
+      "media_daily_rows": [],
+      "media_rows": [],
+      "hashtag_rows": [],
+      "best_time": {
+        "summary": {
+          "best_day": "",
+          "best_hour": "",
+          "best_slot": "",
+          "best_slot_post_count": 0,
+          "best_slot_engagement_rate": 0.0,
+          "best_slot_avg_engagement": 0.0,
+          "min_posts": 2
+        },
+        "rows": []
+      }
+    },
+    "queries": [
+      {
+        "sql": "SELECT instagram_insights.date AS date, instagram_insights.total_followers AS total_followers, instagram_insights.new_followers AS new_followers, instagram_insights.unfollowers AS unfollowers, instagram_insights.total_engagement AS total_engagement, instagram_insights.likes AS likes, instagram_insights.comments AS comments, instagram_insights.shares AS shares, instagram_insights.saves AS saves FROM instagram_insights WHERE instagram_insights.date BETWEEN ? AND ? ORDER BY instagram_insights.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT instagram_media_insights.date AS date, instagram_media_insights.media_id AS media_id, instagram_media_insights.media_type AS media_type, instagram_media_insights.media_product_type AS media_product_type, instagram_media_insights.timestamp AS timestamp, instagram_media_insights.caption AS caption, instagram_media_insights.permalink AS permalink, instagram_media_insights.likes AS likes, instagram_media_insights.comments AS comments, instagram_media_insights.shares AS shares, instagram_media_insights.saves AS saves, instagram_media_insights.reach AS reach, instagram_media_insights.views AS views, instagram_media_insights.reels_watch_time AS reels_watch_time, instagram_media_insights.reels_avg_watch_time AS reels_avg_watch_time, instagram_media_insights.profile_visits AS profile_visits, instagram_media_insights.follows AS follows, instagram_media_insights.total_engagement AS total_engagement FROM instagram_media_insights WHERE instagram_media_insights.date BETWEEN ? AND ? ORDER BY instagram_media_insights.date, instagram_media_insights.media_product_type, instagram_media_insights.media_id",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT instagram_insights.date AS date, instagram_insights.total_followers AS total_followers, instagram_insights.new_followers AS new_followers, instagram_insights.unfollowers AS unfollowers, instagram_insights.total_engagement AS total_engagement, instagram_insights.likes AS likes, instagram_insights.comments AS comments, instagram_insights.shares AS shares, instagram_insights.saves AS saves FROM instagram_insights WHERE instagram_insights.date BETWEEN ? AND ? ORDER BY instagram_insights.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT instagram_media_insights.date AS date, instagram_media_insights.media_id AS media_id, instagram_media_insights.media_type AS media_type, instagram_media_insights.media_product_type AS media_product_type, instagram_media_insights.timestamp AS timestamp, instagram_media_insights.caption AS caption, instagram_media_insights.permalink AS permalink, instagram_media_insights.likes AS likes, instagram_media_insights.comments AS comments, instagram_media_insights.shares AS shares, instagram_media_insights.saves AS saves, instagram_media_insights.reach AS reach, instagram_media_insights.views AS views, instagram_media_insights.reels_watch_time AS reels_watch_time, instagram_media_insights.reels_avg_watch_time AS reels_avg_watch_time, instagram_media_insights.profile_visits AS profile_visits, instagram_media_insights.follows AS follows, instagram_media_insights.total_engagement AS total_engagement FROM instagram_media_insights WHERE instagram_media_insights.date BETWEEN ? AND ? ORDER BY instagram_media_insights.date, instagram_media_insights.media_product_type, instagram_media_insights.media_id",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT count(distinct(data_socmed.id)) AS count_1, count(distinct(CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END)) AS count_2, coalesce(sum(data_socmed.first_depo), ?) AS coalesce_1 FROM data_socmed WHERE lower(trim(data_socmed.utm_source)) = ? AND data_socmed.tgl_regis BETWEEN ? AND ?",
+        "parameters": [
+          0,
+          0,
+          "instagram",
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT count(distinct(data_socmed.id)) AS count_1, count(distinct(CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END)) AS count_2, coalesce(sum(data_socmed.first_depo), ?) AS coalesce_1 FROM data_socmed WHERE lower(trim(data_socmed.utm_source)) = ? AND data_socmed.tgl_regis BETWEEN ? AND ?",
+        "parameters": [
+          0,
+          0,
+          "instagram",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT data_socmed.tgl_regis AS date, count(distinct(data_socmed.id)) AS register, count(distinct(CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END)) AS first_deposit_qty FROM data_socmed WHERE lower(trim(data_socmed.utm_source)) = ? AND data_socmed.tgl_regis BETWEEN ? AND ? GROUP BY data_socmed.tgl_regis ORDER BY data_socmed.tgl_regis",
+        "parameters": [
+          0,
+          "instagram",
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      }
+    ]
+  },
+  "facebook": {
+    "payload": {
+      "revenue": {
+        "current_period": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-02",
+          "metrics": {
+            "register": 0,
+            "first_deposit_qty": 0,
+            "first_deposit": 0.0,
+            "register_to_deposit": 0.0
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01",
+          "metrics": {
+            "register": 0,
+            "first_deposit_qty": 0,
+            "first_deposit": 0.0,
+            "register_to_deposit": 0.0
+          }
+        },
+        "growth_percentage": {
+          "register": 0.0,
+          "first_deposit_qty": 0.0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        },
+        "daily_rows": []
+      },
+      "start_date": "2026-11-02",
+      "end_date": "2026-11-02",
+      "metrics": {
+        "current_period": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-02",
+          "metrics": {
+            "page_fans": 0,
+            "page_fan_adds": 0,
+            "page_fan_removes": 0,
+            "net_followers": 0,
+            "organic_impressions": 0,
+            "post_engagements": 0,
+            "total_reactions": 0,
+            "engagement_rate": 0,
+            "video_views": 0,
+            "video_view_time": 0,
+            "page_views": 0
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01",
+          "metrics": {
+            "page_fans": 0,
+            "page_fan_adds": 0,
+            "page_fan_removes": 0,
+            "net_followers": 0,
+            "organic_impressions": 0,
+            "post_engagements": 0,
+            "total_reactions": 0,
+            "engagement_rate": 0,
+            "video_views": 0,
+            "video_view_time": 0,
+            "page_views": 0
+          }
+        },
+        "growth_percentage": {
+          "page_fans": 0.0,
+          "page_fan_adds": 0.0,
+          "page_fan_removes": 0.0,
+          "net_followers": 0.0,
+          "organic_impressions": 0.0,
+          "post_engagements": 0.0,
+          "total_reactions": 0.0,
+          "engagement_rate": 0.0,
+          "video_views": 0.0,
+          "video_view_time": 0.0,
+          "page_views": 0.0
+        }
+      },
+      "daily_rows": [],
+      "media_summary": {
+        "post_count": 0,
+        "total_engagement": 0,
+        "total_reactions": 0,
+        "post_clicks": 0,
+        "post_media_view": 0,
+        "post_video_views": 0,
+        "post_video_view_time": 0,
+        "post_video_avg_time_watched": 0,
+        "post_video_length": 0,
+        "engagement_rate": 0.0,
+        "avg_engagement_per_post": 0.0,
+        "by_type": [],
+        "current_period": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-02",
+          "metrics": {
+            "post_count": 0,
+            "total_engagement": 0,
+            "total_reactions": 0,
+            "post_clicks": 0,
+            "post_media_view": 0,
+            "post_video_views": 0,
+            "post_video_view_time": 0,
+            "post_video_avg_time_watched": 0,
+            "post_video_length": 0,
+            "engagement_rate": 0.0,
+            "avg_engagement_per_post": 0.0
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01",
+          "metrics": {
+            "post_count": 0,
+            "total_engagement": 0,
+            "total_reactions": 0,
+            "post_clicks": 0,
+            "post_media_view": 0,
+            "post_video_views": 0,
+            "post_video_view_time": 0,
+            "post_video_avg_time_watched": 0,
+            "post_video_length": 0,
+            "engagement_rate": 0.0,
+            "avg_engagement_per_post": 0.0
+          }
+        },
+        "growth_percentage": {
+          "post_count": 0.0,
+          "total_engagement": 0.0,
+          "total_reactions": 0.0,
+          "post_clicks": 0.0,
+          "post_media_view": 0.0,
+          "post_video_views": 0.0,
+          "post_video_view_time": 0.0,
+          "post_video_avg_time_watched": 0.0,
+          "post_video_length": 0.0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_post": 0.0
+        }
+      },
+      "media_daily_rows": [],
+      "media_rows": []
+    },
+    "queries": [
+      {
+        "sql": "SELECT facebook_page_insights.date AS date, facebook_page_insights.page_fans AS page_fans, facebook_page_insights.page_fan_adds AS page_fan_adds, facebook_page_insights.page_fan_removes AS page_fan_removes, facebook_page_insights.page_impressions_organic_v2 AS organic_impressions, facebook_page_insights.page_post_engagements AS post_engagements, facebook_page_insights.reaction_like AS reaction_like, facebook_page_insights.reaction_love AS reaction_love, facebook_page_insights.reaction_wow AS reaction_wow, facebook_page_insights.reaction_haha AS reaction_haha, facebook_page_insights.reaction_sorry AS reaction_sorry, facebook_page_insights.reaction_anger AS reaction_anger, facebook_page_insights.page_video_views AS video_views, facebook_page_insights.page_video_view_time AS video_view_time, facebook_page_insights.page_views_total AS page_views FROM facebook_page_insights WHERE facebook_page_insights.date BETWEEN ? AND ? ORDER BY facebook_page_insights.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT facebook_page_media_insights.date AS date, facebook_page_media_insights.post_id AS post_id, facebook_page_media_insights.post_type AS post_type, facebook_page_media_insights.created_time AS created_time, facebook_page_media_insights.message AS message, facebook_page_media_insights.permalink_url AS permalink_url, facebook_page_media_insights.comments AS comments, facebook_page_media_insights.shares AS shares, facebook_page_media_insights.reaction_like AS reaction_like, facebook_page_media_insights.reaction_love AS reaction_love, facebook_page_media_insights.reaction_wow AS reaction_wow, facebook_page_media_insights.reaction_haha AS reaction_haha, facebook_page_media_insights.reaction_sorry AS reaction_sorry, facebook_page_media_insights.reaction_anger AS reaction_anger, facebook_page_media_insights.post_clicks AS post_clicks, facebook_page_media_insights.post_media_view AS post_media_view, facebook_page_media_insights.post_video_views AS post_video_views, facebook_page_media_insights.post_video_view_time AS post_video_view_time, facebook_page_media_insights.post_video_avg_time_watched AS post_video_avg_time_watched, facebook_page_media_insights.post_video_length AS post_video_length, facebook_page_media_insights.total_engagement AS total_engagement FROM facebook_page_media_insights WHERE facebook_page_media_insights.date BETWEEN ? AND ? ORDER BY facebook_page_media_insights.date, facebook_page_media_insights.post_id",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT facebook_page_insights.date AS date, facebook_page_insights.page_fans AS page_fans, facebook_page_insights.page_fan_adds AS page_fan_adds, facebook_page_insights.page_fan_removes AS page_fan_removes, facebook_page_insights.page_impressions_organic_v2 AS organic_impressions, facebook_page_insights.page_post_engagements AS post_engagements, facebook_page_insights.reaction_like AS reaction_like, facebook_page_insights.reaction_love AS reaction_love, facebook_page_insights.reaction_wow AS reaction_wow, facebook_page_insights.reaction_haha AS reaction_haha, facebook_page_insights.reaction_sorry AS reaction_sorry, facebook_page_insights.reaction_anger AS reaction_anger, facebook_page_insights.page_video_views AS video_views, facebook_page_insights.page_video_view_time AS video_view_time, facebook_page_insights.page_views_total AS page_views FROM facebook_page_insights WHERE facebook_page_insights.date BETWEEN ? AND ? ORDER BY facebook_page_insights.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT facebook_page_media_insights.date AS date, facebook_page_media_insights.post_id AS post_id, facebook_page_media_insights.post_type AS post_type, facebook_page_media_insights.created_time AS created_time, facebook_page_media_insights.message AS message, facebook_page_media_insights.permalink_url AS permalink_url, facebook_page_media_insights.comments AS comments, facebook_page_media_insights.shares AS shares, facebook_page_media_insights.reaction_like AS reaction_like, facebook_page_media_insights.reaction_love AS reaction_love, facebook_page_media_insights.reaction_wow AS reaction_wow, facebook_page_media_insights.reaction_haha AS reaction_haha, facebook_page_media_insights.reaction_sorry AS reaction_sorry, facebook_page_media_insights.reaction_anger AS reaction_anger, facebook_page_media_insights.post_clicks AS post_clicks, facebook_page_media_insights.post_media_view AS post_media_view, facebook_page_media_insights.post_video_views AS post_video_views, facebook_page_media_insights.post_video_view_time AS post_video_view_time, facebook_page_media_insights.post_video_avg_time_watched AS post_video_avg_time_watched, facebook_page_media_insights.post_video_length AS post_video_length, facebook_page_media_insights.total_engagement AS total_engagement FROM facebook_page_media_insights WHERE facebook_page_media_insights.date BETWEEN ? AND ? ORDER BY facebook_page_media_insights.date, facebook_page_media_insights.post_id",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT count(distinct(data_socmed.id)) AS count_1, count(distinct(CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END)) AS count_2, coalesce(sum(data_socmed.first_depo), ?) AS coalesce_1 FROM data_socmed WHERE lower(trim(data_socmed.utm_source)) = ? AND data_socmed.tgl_regis BETWEEN ? AND ?",
+        "parameters": [
+          0,
+          0,
+          "facebook",
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT count(distinct(data_socmed.id)) AS count_1, count(distinct(CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END)) AS count_2, coalesce(sum(data_socmed.first_depo), ?) AS coalesce_1 FROM data_socmed WHERE lower(trim(data_socmed.utm_source)) = ? AND data_socmed.tgl_regis BETWEEN ? AND ?",
+        "parameters": [
+          0,
+          0,
+          "facebook",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT data_socmed.tgl_regis AS date, count(distinct(data_socmed.id)) AS register, count(distinct(CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END)) AS first_deposit_qty FROM data_socmed WHERE lower(trim(data_socmed.utm_source)) = ? AND data_socmed.tgl_regis BETWEEN ? AND ? GROUP BY data_socmed.tgl_regis ORDER BY data_socmed.tgl_regis",
+        "parameters": [
+          0,
+          "facebook",
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      }
+    ]
+  },
+  "tiktok": {
+    "payload": {
+      "revenue": {
+        "current_period": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-02",
+          "metrics": {
+            "register": 0,
+            "first_deposit_qty": 0,
+            "first_deposit": 0.0,
+            "register_to_deposit": 0.0
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01",
+          "metrics": {
+            "register": 0,
+            "first_deposit_qty": 0,
+            "first_deposit": 0.0,
+            "register_to_deposit": 0.0
+          }
+        },
+        "growth_percentage": {
+          "register": 0.0,
+          "first_deposit_qty": 0.0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        },
+        "daily_rows": []
+      },
+      "start_date": "2026-11-02",
+      "end_date": "2026-11-02",
+      "metrics": {
+        "current_period": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-02",
+          "metrics": {
+            "followers_snapshot": 0,
+            "total_likes": 0,
+            "video_count": 0,
+            "views": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "engagement": 0,
+            "engagement_rate": 0.0
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01",
+          "metrics": {
+            "followers_snapshot": 0,
+            "total_likes": 0,
+            "video_count": 0,
+            "views": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "engagement": 0,
+            "engagement_rate": 0.0
+          }
+        },
+        "growth_percentage": {
+          "followers_snapshot": 0.0,
+          "total_likes": 0.0,
+          "video_count": 0.0,
+          "views": 0.0,
+          "likes": 0.0,
+          "comments": 0.0,
+          "shares": 0.0,
+          "engagement": 0.0,
+          "engagement_rate": 0.0
+        }
+      },
+      "daily_rows": [],
+      "media_summary": {
+        "video_count": 0,
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "engagement": 0,
+        "engagement_rate": 0.0,
+        "avg_engagement_per_video": 0.0,
+        "avg_views_per_video": 0.0,
+        "current_period": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-02",
+          "metrics": {
+            "video_count": 0,
+            "views": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "engagement": 0,
+            "engagement_rate": 0.0,
+            "avg_engagement_per_video": 0.0,
+            "avg_views_per_video": 0.0
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01",
+          "metrics": {
+            "video_count": 0,
+            "views": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "engagement": 0,
+            "engagement_rate": 0.0,
+            "avg_engagement_per_video": 0.0,
+            "avg_views_per_video": 0.0
+          }
+        },
+        "growth_percentage": {
+          "video_count": 0.0,
+          "views": 0.0,
+          "likes": 0.0,
+          "comments": 0.0,
+          "shares": 0.0,
+          "engagement": 0.0,
+          "engagement_rate": 0.0,
+          "avg_engagement_per_video": 0.0,
+          "avg_views_per_video": 0.0
+        }
+      },
+      "media_daily_rows": [],
+      "media_rows": []
+    },
+    "queries": [
+      {
+        "sql": "SELECT tiktok_insights.date AS date, tiktok_insights.followers_snapshot AS followers_snapshot, tiktok_insights.total_likes AS total_likes, tiktok_insights.video_count AS video_count, tiktok_insights.views AS views, tiktok_insights.likes AS likes, tiktok_insights.comments AS comments, tiktok_insights.shares AS shares, tiktok_insights.engagement AS engagement, tiktok_insights.engagement_rate AS engagement_rate FROM tiktok_insights WHERE tiktok_insights.date BETWEEN ? AND ? ORDER BY tiktok_insights.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT tiktok_media_insights.date AS date, tiktok_media_insights.video_id AS video_id, tiktok_media_insights.created_at AS created_at, tiktok_media_insights.description AS description, tiktok_media_insights.permalink AS permalink, tiktok_media_insights.cover_image_url AS cover_image_url, tiktok_media_insights.duration AS duration, tiktok_media_insights.views AS views, tiktok_media_insights.likes AS likes, tiktok_media_insights.comments AS comments, tiktok_media_insights.shares AS shares, tiktok_media_insights.engagement AS engagement, tiktok_media_insights.engagement_rate AS engagement_rate FROM tiktok_media_insights WHERE tiktok_media_insights.date BETWEEN ? AND ? ORDER BY tiktok_media_insights.date, tiktok_media_insights.video_id",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT tiktok_insights.date AS date, tiktok_insights.followers_snapshot AS followers_snapshot, tiktok_insights.total_likes AS total_likes, tiktok_insights.video_count AS video_count, tiktok_insights.views AS views, tiktok_insights.likes AS likes, tiktok_insights.comments AS comments, tiktok_insights.shares AS shares, tiktok_insights.engagement AS engagement, tiktok_insights.engagement_rate AS engagement_rate FROM tiktok_insights WHERE tiktok_insights.date BETWEEN ? AND ? ORDER BY tiktok_insights.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT tiktok_media_insights.date AS date, tiktok_media_insights.video_id AS video_id, tiktok_media_insights.created_at AS created_at, tiktok_media_insights.description AS description, tiktok_media_insights.permalink AS permalink, tiktok_media_insights.cover_image_url AS cover_image_url, tiktok_media_insights.duration AS duration, tiktok_media_insights.views AS views, tiktok_media_insights.likes AS likes, tiktok_media_insights.comments AS comments, tiktok_media_insights.shares AS shares, tiktok_media_insights.engagement AS engagement, tiktok_media_insights.engagement_rate AS engagement_rate FROM tiktok_media_insights WHERE tiktok_media_insights.date BETWEEN ? AND ? ORDER BY tiktok_media_insights.date, tiktok_media_insights.video_id",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT count(distinct(data_socmed.id)) AS count_1, count(distinct(CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END)) AS count_2, coalesce(sum(data_socmed.first_depo), ?) AS coalesce_1 FROM data_socmed WHERE lower(trim(data_socmed.utm_source)) = ? AND data_socmed.tgl_regis BETWEEN ? AND ?",
+        "parameters": [
+          0,
+          0,
+          "tiktok",
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT count(distinct(data_socmed.id)) AS count_1, count(distinct(CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END)) AS count_2, coalesce(sum(data_socmed.first_depo), ?) AS coalesce_1 FROM data_socmed WHERE lower(trim(data_socmed.utm_source)) = ? AND data_socmed.tgl_regis BETWEEN ? AND ?",
+        "parameters": [
+          0,
+          0,
+          "tiktok",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT data_socmed.tgl_regis AS date, count(distinct(data_socmed.id)) AS register, count(distinct(CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END)) AS first_deposit_qty FROM data_socmed WHERE lower(trim(data_socmed.utm_source)) = ? AND data_socmed.tgl_regis BETWEEN ? AND ? GROUP BY data_socmed.tgl_regis ORDER BY data_socmed.tgl_regis",
+        "parameters": [
+          0,
+          "tiktok",
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      }
+    ]
+  },
+  "youtube": {
+    "payload": {
+      "revenue": {
+        "current_period": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-02",
+          "metrics": {
+            "register": 0,
+            "first_deposit_qty": 0,
+            "first_deposit": 0.0,
+            "register_to_deposit": 0.0
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01",
+          "metrics": {
+            "register": 0,
+            "first_deposit_qty": 0,
+            "first_deposit": 0.0,
+            "register_to_deposit": 0.0
+          }
+        },
+        "growth_percentage": {
+          "register": 0.0,
+          "first_deposit_qty": 0.0,
+          "first_deposit": 0.0,
+          "register_to_deposit": 0.0
+        },
+        "daily_rows": []
+      },
+      "start_date": "2026-11-02",
+      "end_date": "2026-11-02",
+      "metrics": {
+        "current_period": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-02",
+          "metrics": {
+            "views": 0,
+            "watch_hours": 0.0,
+            "subscribers_gained": 0,
+            "subscribers_lost": 0,
+            "net_subscribers": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "total_engagement": 0,
+            "average_view_duration": 0.0
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01",
+          "metrics": {
+            "views": 0,
+            "watch_hours": 0.0,
+            "subscribers_gained": 0,
+            "subscribers_lost": 0,
+            "net_subscribers": 0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "total_engagement": 0,
+            "average_view_duration": 0.0
+          }
+        },
+        "growth_percentage": {
+          "views": 0.0,
+          "watch_hours": 0.0,
+          "subscribers_gained": 0.0,
+          "subscribers_lost": 0.0,
+          "net_subscribers": 0.0,
+          "likes": 0.0,
+          "comments": 0.0,
+          "shares": 0.0,
+          "total_engagement": 0.0,
+          "average_view_duration": 0.0
+        }
+      },
+      "daily_rows": [],
+      "media_summary": {
+        "totals": {
+          "video_count": 0,
+          "views": 0,
+          "watch_hours": 0.0,
+          "average_view_percentage": 0.0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "subscribers_gained": 0,
+          "total_engagement": 0,
+          "avg_engagement_per_video": 0.0
+        },
+        "by_type": [],
+        "current_period": {
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-02",
+          "metrics": {
+            "video_count": 0,
+            "views": 0,
+            "watch_hours": 0.0,
+            "average_view_percentage": 0.0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribers_gained": 0,
+            "total_engagement": 0,
+            "avg_engagement_per_video": 0.0
+          }
+        },
+        "previous_period": {
+          "start_date": "2026-11-01",
+          "end_date": "2026-11-01",
+          "metrics": {
+            "video_count": 0,
+            "views": 0,
+            "watch_hours": 0.0,
+            "average_view_percentage": 0.0,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "subscribers_gained": 0,
+            "total_engagement": 0,
+            "avg_engagement_per_video": 0.0
+          }
+        },
+        "growth_percentage": {
+          "video_count": 0.0,
+          "views": 0.0,
+          "watch_hours": 0.0,
+          "average_view_percentage": 0.0,
+          "likes": 0.0,
+          "comments": 0.0,
+          "shares": 0.0,
+          "subscribers_gained": 0.0,
+          "total_engagement": 0.0,
+          "avg_engagement_per_video": 0.0
+        }
+      },
+      "media_daily_rows": [],
+      "media_rows": []
+    },
+    "queries": [
+      {
+        "sql": "SELECT youtube_daily_insight.date AS date, youtube_daily_insight.views AS views, youtube_daily_insight.watch_hours AS watch_hours, youtube_daily_insight.subscribers_gained AS subscribers_gained, youtube_daily_insight.subscribers_lost AS subscribers_lost, youtube_daily_insight.net_subscribers AS net_subscribers, youtube_daily_insight.likes AS likes, youtube_daily_insight.comments AS comments, youtube_daily_insight.shares AS shares, youtube_daily_insight.average_view_duration AS average_view_duration FROM youtube_daily_insight WHERE youtube_daily_insight.date BETWEEN ? AND ? ORDER BY youtube_daily_insight.date",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT youtube_media_insight.date AS date, youtube_media_insight.video_id AS video_id, youtube_media_insight.title AS title, youtube_media_insight.published_at AS published_at, youtube_media_insight.content_type AS content_type, youtube_media_insight.thumbnail_url AS thumbnail_url, youtube_media_insight.permalink AS permalink, youtube_media_insight.views AS views, youtube_media_insight.watch_hours AS watch_hours, youtube_media_insight.average_view_percentage AS average_view_percentage, youtube_media_insight.likes AS likes, youtube_media_insight.comments AS comments, youtube_media_insight.shares AS shares, youtube_media_insight.subscribers_gained AS subscribers_gained FROM youtube_media_insight WHERE youtube_media_insight.date BETWEEN ? AND ? ORDER BY youtube_media_insight.date, youtube_media_insight.video_id",
+        "parameters": [
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT youtube_daily_insight.date AS date, youtube_daily_insight.views AS views, youtube_daily_insight.watch_hours AS watch_hours, youtube_daily_insight.subscribers_gained AS subscribers_gained, youtube_daily_insight.subscribers_lost AS subscribers_lost, youtube_daily_insight.net_subscribers AS net_subscribers, youtube_daily_insight.likes AS likes, youtube_daily_insight.comments AS comments, youtube_daily_insight.shares AS shares, youtube_daily_insight.average_view_duration AS average_view_duration FROM youtube_daily_insight WHERE youtube_daily_insight.date BETWEEN ? AND ? ORDER BY youtube_daily_insight.date",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT youtube_media_insight.date AS date, youtube_media_insight.video_id AS video_id, youtube_media_insight.title AS title, youtube_media_insight.published_at AS published_at, youtube_media_insight.content_type AS content_type, youtube_media_insight.thumbnail_url AS thumbnail_url, youtube_media_insight.permalink AS permalink, youtube_media_insight.views AS views, youtube_media_insight.watch_hours AS watch_hours, youtube_media_insight.average_view_percentage AS average_view_percentage, youtube_media_insight.likes AS likes, youtube_media_insight.comments AS comments, youtube_media_insight.shares AS shares, youtube_media_insight.subscribers_gained AS subscribers_gained FROM youtube_media_insight WHERE youtube_media_insight.date BETWEEN ? AND ? ORDER BY youtube_media_insight.date, youtube_media_insight.video_id",
+        "parameters": [
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT count(distinct(data_socmed.id)) AS count_1, count(distinct(CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END)) AS count_2, coalesce(sum(data_socmed.first_depo), ?) AS coalesce_1 FROM data_socmed WHERE lower(trim(data_socmed.utm_source)) = ? AND data_socmed.tgl_regis BETWEEN ? AND ?",
+        "parameters": [
+          0,
+          0,
+          "youtube",
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      },
+      {
+        "sql": "SELECT count(distinct(data_socmed.id)) AS count_1, count(distinct(CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END)) AS count_2, coalesce(sum(data_socmed.first_depo), ?) AS coalesce_1 FROM data_socmed WHERE lower(trim(data_socmed.utm_source)) = ? AND data_socmed.tgl_regis BETWEEN ? AND ?",
+        "parameters": [
+          0,
+          0,
+          "youtube",
+          "2026-11-01",
+          "2026-11-01"
+        ]
+      },
+      {
+        "sql": "SELECT data_socmed.tgl_regis AS date, count(distinct(data_socmed.id)) AS register, count(distinct(CASE WHEN (data_socmed.first_depo > ?) THEN data_socmed.id END)) AS first_deposit_qty FROM data_socmed WHERE lower(trim(data_socmed.utm_source)) = ? AND data_socmed.tgl_regis BETWEEN ? AND ? GROUP BY data_socmed.tgl_regis ORDER BY data_socmed.tgl_regis",
+        "parameters": [
+          0,
+          "youtube",
+          "2026-11-02",
+          "2026-11-02"
+        ]
+      }
+    ]
+  }
+}

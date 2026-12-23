@@ -100,6 +100,9 @@ def sync_page_url_hash(page_key: str | None) -> None:
         st.query_params["page"] = slug
 
 
+sync_page_query_param = sync_page_url_hash
+
+
 def allowed_pages_for_role(role: str | None) -> list[str]:
     """Get allowed page keys based on active authenticated role."""
     return ROLE_PAGE_ACCESS.get(role or "", [])

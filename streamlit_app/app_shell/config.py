@@ -175,7 +175,7 @@ PAGE_HANDLERS: dict[str, PageHandler] = {
     "deposit_report": deposit.show_deposit_page,
     "deposit_ba": deposit_ba.show_deposit_ba_page,
     "remarketing_deposit": remarketing_deposit.show_remarketing_deposit_page,
-    "register": register.create_account,
+    "register": register.show_account_management_page,
     "update_data": update_data.show_update_page,
     "export_data_adjust": export_data_adjust.show_export_data_adjust_page,
     "database_maintenance": database_maintenance.show_database_maintenance_page,

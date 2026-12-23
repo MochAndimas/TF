@@ -1,0 +1,2297 @@
+{
+  "False:None": {
+    "first": true,
+    "calls": [
+      [
+        "overview/campaign-cost",
+        null
+      ],
+      [
+        "overview/active-users",
+        "app"
+      ],
+      [
+        "overview/active-users",
+        "web"
+      ],
+      [
+        "overview/active-users",
+        "app_web"
+      ],
+      [
+        "overview/leads-acquisition",
+        null
+      ],
+      [
+        "overview/brand-awareness",
+        null
+      ],
+      [
+        "overview/remarketing",
+        null
+      ]
+    ],
+    "state": {
+      "access_token": "synthetic",
+      "allowed_pages": [],
+      "overview_campaign_cost_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/campaign-cost"
+      },
+      "overview_cost_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_leads_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/leads-acquisition"
+      },
+      "overview_leads_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_brand_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/brand-awareness"
+      },
+      "overview_brand_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_remarketing_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/remarketing"
+      },
+      "overview_remarketing_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_active_users_payload_by_source": {
+        "app": {
+          "data": {
+            "cost_metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "stickiness_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "daily_rows": [
+              {
+                "date": "2026-11-02"
+              }
+            ],
+            "cost_to_revenue_modes": {
+              "user_acquisition": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              },
+              "brand_awareness": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "source": "overview/active-users"
+        },
+        "web": {
+          "data": {
+            "cost_metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "stickiness_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "daily_rows": [
+              {
+                "date": "2026-11-02"
+              }
+            ],
+            "cost_to_revenue_modes": {
+              "user_acquisition": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              },
+              "brand_awareness": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "source": "overview/active-users"
+        },
+        "app_web": {
+          "data": {
+            "cost_metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "stickiness_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "daily_rows": [
+              {
+                "date": "2026-11-02"
+              }
+            ],
+            "cost_to_revenue_modes": {
+              "user_acquisition": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              },
+              "brand_awareness": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "source": "overview/active-users"
+        }
+      },
+      "overview_active_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ]
+    },
+    "second": true,
+    "second_calls": [],
+    "errors": []
+  },
+  "True:None": {
+    "first": true,
+    "calls": [
+      [
+        "overview/campaign-cost",
+        null
+      ],
+      [
+        "overview/active-users",
+        "app"
+      ],
+      [
+        "overview/active-users",
+        "web"
+      ],
+      [
+        "overview/active-users",
+        "app_web"
+      ],
+      [
+        "install/analytics",
+        null
+      ],
+      [
+        "overview/leads-acquisition",
+        null
+      ],
+      [
+        "overview/brand-awareness",
+        null
+      ],
+      [
+        "overview/remarketing",
+        null
+      ]
+    ],
+    "state": {
+      "access_token": "synthetic",
+      "allowed_pages": [
+        "install"
+      ],
+      "overview_campaign_cost_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/campaign-cost"
+      },
+      "overview_cost_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_leads_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/leads-acquisition"
+      },
+      "overview_leads_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_brand_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/brand-awareness"
+      },
+      "overview_brand_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_remarketing_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/remarketing"
+      },
+      "overview_remarketing_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_active_users_payload_by_source": {
+        "app": {
+          "data": {
+            "cost_metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "stickiness_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "daily_rows": [
+              {
+                "date": "2026-11-02"
+              }
+            ],
+            "cost_to_revenue_modes": {
+              "user_acquisition": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              },
+              "brand_awareness": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "source": "overview/active-users"
+        },
+        "web": {
+          "data": {
+            "cost_metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "stickiness_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "daily_rows": [
+              {
+                "date": "2026-11-02"
+              }
+            ],
+            "cost_to_revenue_modes": {
+              "user_acquisition": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              },
+              "brand_awareness": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "source": "overview/active-users"
+        },
+        "app_web": {
+          "data": {
+            "cost_metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "stickiness_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "daily_rows": [
+              {
+                "date": "2026-11-02"
+              }
+            ],
+            "cost_to_revenue_modes": {
+              "user_acquisition": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              },
+              "brand_awareness": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "source": "overview/active-users"
+        }
+      },
+      "overview_active_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_install_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "install/analytics"
+      },
+      "overview_install_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ]
+    },
+    "second": true,
+    "second_calls": [],
+    "errors": []
+  },
+  "True:install/analytics": {
+    "first": true,
+    "calls": [
+      [
+        "overview/campaign-cost",
+        null
+      ],
+      [
+        "overview/active-users",
+        "app"
+      ],
+      [
+        "overview/active-users",
+        "web"
+      ],
+      [
+        "overview/active-users",
+        "app_web"
+      ],
+      [
+        "install/analytics",
+        null
+      ],
+      [
+        "overview/leads-acquisition",
+        null
+      ],
+      [
+        "overview/brand-awareness",
+        null
+      ],
+      [
+        "overview/remarketing",
+        null
+      ]
+    ],
+    "state": {
+      "access_token": "synthetic",
+      "allowed_pages": [
+        "install"
+      ],
+      "overview_campaign_cost_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/campaign-cost"
+      },
+      "overview_cost_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_leads_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/leads-acquisition"
+      },
+      "overview_leads_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_brand_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/brand-awareness"
+      },
+      "overview_brand_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_remarketing_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/remarketing"
+      },
+      "overview_remarketing_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_active_users_payload_by_source": {
+        "app": {
+          "data": {
+            "cost_metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "stickiness_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "daily_rows": [
+              {
+                "date": "2026-11-02"
+              }
+            ],
+            "cost_to_revenue_modes": {
+              "user_acquisition": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              },
+              "brand_awareness": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "source": "overview/active-users"
+        },
+        "web": {
+          "data": {
+            "cost_metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "stickiness_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "daily_rows": [
+              {
+                "date": "2026-11-02"
+              }
+            ],
+            "cost_to_revenue_modes": {
+              "user_acquisition": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              },
+              "brand_awareness": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "source": "overview/active-users"
+        },
+        "app_web": {
+          "data": {
+            "cost_metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "stickiness_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "metrics_with_growth": {
+              "current_period": {
+                "metrics": {
+                  "total_ad_cost": 1,
+                  "active_user": 1,
+                  "cost_leads": 1,
+                  "cost_to_revenue_cost": 1,
+                  "ctr": 1
+                }
+              }
+            },
+            "daily_rows": [
+              {
+                "date": "2026-11-02"
+              }
+            ],
+            "cost_to_revenue_modes": {
+              "user_acquisition": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              },
+              "brand_awareness": {
+                "metrics_with_growth": {
+                  "current_period": {
+                    "metrics": {
+                      "total_ad_cost": 1,
+                      "active_user": 1,
+                      "cost_leads": 1,
+                      "cost_to_revenue_cost": 1,
+                      "ctr": 1
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "source": "overview/active-users"
+        }
+      },
+      "overview_active_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ]
+    },
+    "second": true,
+    "second_calls": [
+      [
+        "install/analytics",
+        null
+      ]
+    ],
+    "errors": [
+      "synthetic failure",
+      "synthetic failure"
+    ]
+  },
+  "True:overview/leads-acquisition": {
+    "first": false,
+    "calls": [
+      [
+        "overview/campaign-cost",
+        null
+      ],
+      [
+        "overview/active-users",
+        "app"
+      ],
+      [
+        "overview/active-users",
+        "web"
+      ],
+      [
+        "overview/active-users",
+        "app_web"
+      ],
+      [
+        "install/analytics",
+        null
+      ],
+      [
+        "overview/leads-acquisition",
+        null
+      ],
+      [
+        "overview/brand-awareness",
+        null
+      ],
+      [
+        "overview/remarketing",
+        null
+      ]
+    ],
+    "state": {
+      "access_token": "synthetic",
+      "allowed_pages": [
+        "install"
+      ],
+      "overview_campaign_cost_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/campaign-cost"
+      },
+      "overview_cost_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ]
+    },
+    "second": false,
+    "second_calls": [
+      [
+        "overview/active-users",
+        "app"
+      ],
+      [
+        "overview/active-users",
+        "web"
+      ],
+      [
+        "overview/active-users",
+        "app_web"
+      ],
+      [
+        "install/analytics",
+        null
+      ],
+      [
+        "overview/leads-acquisition",
+        null
+      ],
+      [
+        "overview/brand-awareness",
+        null
+      ],
+      [
+        "overview/remarketing",
+        null
+      ]
+    ],
+    "errors": [
+      "synthetic failure",
+      "synthetic failure"
+    ]
+  },
+  "True:overview/active-users": {
+    "first": false,
+    "calls": [
+      [
+        "overview/campaign-cost",
+        null
+      ],
+      [
+        "overview/active-users",
+        "app"
+      ],
+      [
+        "overview/active-users",
+        "web"
+      ],
+      [
+        "overview/active-users",
+        "app_web"
+      ],
+      [
+        "install/analytics",
+        null
+      ],
+      [
+        "overview/leads-acquisition",
+        null
+      ],
+      [
+        "overview/brand-awareness",
+        null
+      ],
+      [
+        "overview/remarketing",
+        null
+      ]
+    ],
+    "state": {
+      "access_token": "synthetic",
+      "allowed_pages": [
+        "install"
+      ],
+      "overview_campaign_cost_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/campaign-cost"
+      },
+      "overview_cost_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_leads_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/leads-acquisition"
+      },
+      "overview_leads_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_brand_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/brand-awareness"
+      },
+      "overview_brand_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ],
+      "overview_remarketing_payload": {
+        "data": {
+          "cost_metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "stickiness_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "metrics_with_growth": {
+            "current_period": {
+              "metrics": {
+                "total_ad_cost": 1,
+                "active_user": 1,
+                "cost_leads": 1,
+                "cost_to_revenue_cost": 1,
+                "ctr": 1
+              }
+            }
+          },
+          "daily_rows": [
+            {
+              "date": "2026-11-02"
+            }
+          ],
+          "cost_to_revenue_modes": {
+            "user_acquisition": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            },
+            "brand_awareness": {
+              "metrics_with_growth": {
+                "current_period": {
+                  "metrics": {
+                    "total_ad_cost": 1,
+                    "active_user": 1,
+                    "cost_leads": 1,
+                    "cost_to_revenue_cost": 1,
+                    "ctr": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "source": "overview/remarketing"
+      },
+      "overview_remarketing_range": [
+        "2026-11-02",
+        "2026-11-02"
+      ]
+    },
+    "second": false,
+    "second_calls": [
+      [
+        "overview/active-users",
+        "app"
+      ],
+      [
+        "overview/active-users",
+        "web"
+      ],
+      [
+        "overview/active-users",
+        "app_web"
+      ],
+      [
+        "install/analytics",
+        null
+      ]
+    ],
+    "errors": [
+      "synthetic failure",
+      "synthetic failure",
+      "synthetic failure",
+      "synthetic failure",
+      "synthetic failure",
+      "synthetic failure"
+    ]
+  }
+}

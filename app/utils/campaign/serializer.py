@@ -43,6 +43,9 @@ class CampaignSerializer:
             }
         )
 
+    placeholder_ads_frame = empty_ads_frame
+    placeholder_deposit_frame = empty_depo_frame
+
     @staticmethod
     def serialize_daily_rows(daily: pd.DataFrame) -> list[dict[str, object]]:
         if daily.empty:

@@ -83,6 +83,9 @@ def build_performance_table(
     return selected_level, level_column, level_label, display_df
 
 
+select_and_build_performance_table = build_performance_table
+
+
 def render_performance_table(level_label: str, display_df: pd.DataFrame) -> None:
     """Render the prepared BA performance table."""
     if display_df is None or display_df.empty:

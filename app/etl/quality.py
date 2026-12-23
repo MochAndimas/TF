@@ -4,24 +4,13 @@ from __future__ import annotations
 
 import pandas as pd
 
-MIN_HISTORICAL_DATE = pd.Timestamp("2020-01-01").date()
-
-
-def _duplicate_ratio(df: pd.DataFrame, keys: list[str]) -> float:
-    """Compute duplicate ratio for a dataframe business-key definition.
-
-    Args:
-        df (pd.DataFrame): Dataframe to evaluate.
-        keys (list[str]): Column set used as uniqueness key.
-
-    Returns:
-        float: Duplicate-row ratio in range ``0.0`` to ``1.0``.
-    """
-    if df.empty:
-        return 0.0
-    duplicate_count = int(df.duplicated(subset=keys, keep=False).sum())
-    return duplicate_count / len(df)
-
+from app.etl.quality_common import MIN_HISTORICAL_DATE, _duplicate_ratio
+from app.etl.social_quality import (  # noqa: F401 - preserve import paths
+    validate_instagram_insights_dataframe, validate_instagram_media_insights_dataframe,
+    validate_facebook_page_insights_dataframe, validate_facebook_page_media_insights_dataframe,
+    validate_tiktok_insights_dataframe, validate_tiktok_media_insights_dataframe,
+    validate_youtube_daily_insight_dataframe, validate_youtube_media_insight_dataframe,
+)
 
 def validate_ads_dataframe(df: pd.DataFrame) -> None:
     """Validate transformed ads dataframe before load.
@@ -142,394 +131,6 @@ def validate_regis_utm_daily_dataframe(df: pd.DataFrame) -> None:
         raise ValueError("DQ failed: Regis UTM data has invalid values.")
     if _duplicate_ratio(df, ["date", "source"]) > 0:
         raise ValueError("DQ failed: Regis UTM data contains duplicate date/source keys.")
-
-
-def validate_instagram_insights_dataframe(df: pd.DataFrame) -> None:
-    """Validate transformed Instagram insights data before load."""
-    if df.empty:
-        return
-
-    missing_key = df[["date"]].isna().any(axis=1).sum()
-    if missing_key:
-        raise ValueError(
-            f"DQ failed: Instagram insights data has {int(missing_key)} rows with missing date."
-        )
-
-    invalid_dates = ((df["date"].isna()) | (df["date"] < MIN_HISTORICAL_DATE)).sum()
-    if invalid_dates:
-        raise ValueError(
-            f"DQ failed: Instagram insights data has {int(invalid_dates)} rows with invalid dates."
-        )
-
-    metric_columns = [
-        "total_followers",
-        "new_followers",
-        "unfollowers",
-        "total_engagement",
-        "likes",
-        "comments",
-        "shares",
-        "saves",
-    ]
-    negative_metric = (
-        df[metric_columns]
-        .apply(lambda column: pd.to_numeric(column, errors="coerce").fillna(0) < 0)
-        .any(axis=1)
-        .sum()
-    )
-    if negative_metric:
-        raise ValueError(
-            f"DQ failed: Instagram insights data has {int(negative_metric)} rows with negative metrics."
-        )
-
-    dup_ratio = _duplicate_ratio(df, ["date"])
-    if dup_ratio > 0:
-        raise ValueError(f"DQ failed: Instagram insights duplicate key ratio {dup_ratio:.2%}.")
-
-
-def validate_tiktok_insights_dataframe(df: pd.DataFrame) -> None:
-    """Validate transformed TikTok account snapshot data before load."""
-    if df.empty:
-        return
-
-    missing_key = df[["date"]].isna().any(axis=1).sum()
-    if missing_key:
-        raise ValueError(
-            f"DQ failed: TikTok insights data has {int(missing_key)} rows with missing date."
-        )
-
-    invalid_dates = ((df["date"].isna()) | (df["date"] < MIN_HISTORICAL_DATE)).sum()
-    if invalid_dates:
-        raise ValueError(
-            f"DQ failed: TikTok insights data has {int(invalid_dates)} rows with invalid dates."
-        )
-
-    metric_columns = [
-        "followers_snapshot",
-        "total_likes",
-        "video_count",
-        "views",
-        "likes",
-        "comments",
-        "shares",
-        "engagement",
-        "engagement_rate",
-    ]
-    negative_metric = (
-        df[metric_columns]
-        .apply(lambda column: pd.to_numeric(column, errors="coerce").fillna(0) < 0)
-        .any(axis=1)
-        .sum()
-    )
-    if negative_metric:
-        raise ValueError(
-            f"DQ failed: TikTok insights data has {int(negative_metric)} rows with negative metrics."
-        )
-
-    dup_ratio = _duplicate_ratio(df, ["date"])
-    if dup_ratio > 0:
-        raise ValueError(f"DQ failed: TikTok insights duplicate key ratio {dup_ratio:.2%}.")
-
-
-def validate_tiktok_media_insights_dataframe(df: pd.DataFrame) -> None:
-    """Validate transformed TikTok media insight data before load."""
-    if df.empty:
-        return
-
-    missing_key = df[["date", "video_id", "created_at"]].isna().any(axis=1).sum()
-    if missing_key:
-        raise ValueError(
-            f"DQ failed: TikTok media insights data has {int(missing_key)} rows with missing keys."
-        )
-
-    invalid_dates = ((df["date"].isna()) | (df["date"] < MIN_HISTORICAL_DATE)).sum()
-    if invalid_dates:
-        raise ValueError(
-            f"DQ failed: TikTok media insights data has {int(invalid_dates)} rows with invalid dates."
-        )
-
-    metric_columns = [
-        "duration",
-        "views",
-        "likes",
-        "comments",
-        "shares",
-        "engagement",
-        "engagement_rate",
-    ]
-    negative_metric = (
-        df[metric_columns]
-        .apply(lambda column: pd.to_numeric(column, errors="coerce").fillna(0) < 0)
-        .any(axis=1)
-        .sum()
-    )
-    if negative_metric:
-        raise ValueError(
-            f"DQ failed: TikTok media insights data has {int(negative_metric)} rows with negative metrics."
-        )
-
-    invalid_engagement = (df["engagement"] != (df["likes"] + df["comments"] + df["shares"])).sum()
-    if invalid_engagement:
-        raise ValueError(
-            f"DQ failed: TikTok media insights data has {int(invalid_engagement)} inconsistent engagement rows."
-        )
-
-    dup_ratio = _duplicate_ratio(df, ["video_id"])
-    if dup_ratio > 0:
-        raise ValueError(f"DQ failed: TikTok media insights duplicate video_id ratio {dup_ratio:.2%}.")
-
-
-def validate_youtube_daily_insight_dataframe(df: pd.DataFrame) -> None:
-    """Validate transformed YouTube channel metrics before load."""
-    if df.empty:
-        return
-
-    missing_key = df[["date"]].isna().any(axis=1).sum()
-    if missing_key:
-        raise ValueError(
-            f"DQ failed: YouTube daily insight data has {int(missing_key)} rows with missing date."
-        )
-
-    invalid_dates = ((df["date"].isna()) | (df["date"] < MIN_HISTORICAL_DATE)).sum()
-    if invalid_dates:
-        raise ValueError(
-            f"DQ failed: YouTube daily insight data has {int(invalid_dates)} rows with invalid dates."
-        )
-
-    # YouTube can return negative daily likes after removals/corrections.
-    # Preserve this signed API value; other activity counts stay nonnegative.
-    nonnegative_columns = [
-        "views",
-        "watch_hours",
-        "subscribers_gained",
-        "subscribers_lost",
-        "comments",
-        "shares",
-        "average_view_duration",
-    ]
-    negative_metric = (
-        df[nonnegative_columns]
-        .apply(lambda column: pd.to_numeric(column, errors="coerce").fillna(0) < 0)
-        .any(axis=1)
-        .sum()
-    )
-    if negative_metric:
-        raise ValueError(
-            f"DQ failed: YouTube daily insight data has {int(negative_metric)} rows with negative metrics."
-        )
-
-    invalid_net = (
-        df["net_subscribers"]
-        != (df["subscribers_gained"] - df["subscribers_lost"])
-    ).sum()
-    if invalid_net:
-        raise ValueError(
-            f"DQ failed: YouTube daily insight data has {int(invalid_net)} inconsistent net subscriber rows."
-        )
-
-    dup_ratio = _duplicate_ratio(df, ["date"])
-    if dup_ratio > 0:
-        raise ValueError(
-            f"DQ failed: YouTube daily insight duplicate key ratio {dup_ratio:.2%}."
-        )
-
-
-def validate_youtube_media_insight_dataframe(df: pd.DataFrame) -> None:
-    """Validate transformed YouTube per-content snapshots before load."""
-    if df.empty:
-        return
-
-    missing_key = df[["date", "video_id", "published_at"]].isna().any(axis=1).sum()
-    if missing_key:
-        raise ValueError(
-            f"DQ failed: YouTube media insight has {int(missing_key)} rows with missing keys."
-        )
-
-    invalid_dates = (df["date"] < pd.Timestamp("2005-01-01").date()).sum()
-    if invalid_dates:
-        raise ValueError(
-            f"DQ failed: YouTube media insight has {int(invalid_dates)} invalid dates."
-        )
-
-    metric_columns = [
-        "views",
-        "watch_hours",
-        "average_view_percentage",
-        "likes",
-        "comments",
-        "shares",
-        "subscribers_gained",
-    ]
-    negative_metric = (
-        df[metric_columns]
-        .apply(lambda column: pd.to_numeric(column, errors="coerce") < 0)
-        .any(axis=1)
-        .sum()
-    )
-    if negative_metric:
-        raise ValueError(
-            f"DQ failed: YouTube media insight has {int(negative_metric)} rows with negative metrics."
-        )
-
-    dup_ratio = _duplicate_ratio(df, ["video_id"])
-    if dup_ratio > 0:
-        raise ValueError(
-            f"DQ failed: YouTube media insight duplicate key ratio {dup_ratio:.2%}."
-        )
-
-
-def validate_instagram_media_insights_dataframe(df: pd.DataFrame) -> None:
-    """Validate transformed Instagram post/reels media insights before load."""
-    if df.empty:
-        return
-
-    missing_key = df[["date", "media_id"]].isna().any(axis=1).sum()
-    if missing_key:
-        raise ValueError(
-            f"DQ failed: Instagram media insights data has {int(missing_key)} rows with missing keys."
-        )
-
-    invalid_dates = ((df["date"].isna()) | (df["date"] < MIN_HISTORICAL_DATE)).sum()
-    if invalid_dates:
-        raise ValueError(
-            f"DQ failed: Instagram media insights data has {int(invalid_dates)} rows with invalid dates."
-        )
-
-    invalid_product_type = (~df["media_product_type"].isin(["FEED", "REELS"])).sum()
-    if invalid_product_type:
-        raise ValueError(
-            f"DQ failed: Instagram media insights data has {int(invalid_product_type)} unsupported media types."
-        )
-
-    metric_columns = [
-        "likes",
-        "comments",
-        "shares",
-        "saves",
-        "reach",
-        "views",
-        "reels_watch_time",
-        "reels_avg_watch_time",
-        "profile_visits",
-        "follows",
-        "total_engagement",
-    ]
-    negative_metric = (
-        df[metric_columns]
-        .apply(lambda column: pd.to_numeric(column, errors="coerce").fillna(0) < 0)
-        .any(axis=1)
-        .sum()
-    )
-    if negative_metric:
-        raise ValueError(
-            f"DQ failed: Instagram media insights data has {int(negative_metric)} rows with negative metrics."
-        )
-
-    dup_ratio = _duplicate_ratio(df, ["media_id"])
-    if dup_ratio > 0:
-        raise ValueError(f"DQ failed: Instagram media insights duplicate media_id ratio {dup_ratio:.2%}.")
-
-
-def validate_facebook_page_insights_dataframe(df: pd.DataFrame) -> None:
-    """Validate transformed Facebook Page daily insights before load."""
-    if df.empty:
-        return
-
-    missing_key = df[["page_id", "date"]].isna().any(axis=1).sum()
-    if missing_key:
-        raise ValueError(
-            f"DQ failed: Facebook Page insights data has {int(missing_key)} rows with missing keys."
-        )
-
-    invalid_dates = ((df["date"].isna()) | (df["date"] < MIN_HISTORICAL_DATE)).sum()
-    if invalid_dates:
-        raise ValueError(
-            f"DQ failed: Facebook Page insights data has {int(invalid_dates)} rows with invalid dates."
-        )
-
-    metric_columns = [
-        "page_fans",
-        "page_fan_adds",
-        "page_fan_removes",
-        "page_impressions",
-        "page_impressions_unique",
-        "page_impressions_paid",
-        "page_impressions_organic_v2",
-        "page_post_engagements",
-        "reaction_like",
-        "reaction_love",
-        "reaction_wow",
-        "reaction_haha",
-        "reaction_sorry",
-        "reaction_anger",
-        "page_video_views",
-        "page_views_total",
-    ]
-    negative_metric = (
-        df[metric_columns]
-        .apply(lambda column: pd.to_numeric(column, errors="coerce").fillna(0) < 0)
-        .any(axis=1)
-        .sum()
-    )
-    if negative_metric:
-        raise ValueError(
-            f"DQ failed: Facebook Page insights data has {int(negative_metric)} rows with negative metrics."
-        )
-
-    dup_ratio = _duplicate_ratio(df, ["page_id", "date"])
-    if dup_ratio > 0:
-        raise ValueError(f"DQ failed: Facebook Page insights duplicate key ratio {dup_ratio:.2%}.")
-
-
-def validate_facebook_page_media_insights_dataframe(df: pd.DataFrame) -> None:
-    """Validate transformed Facebook Page post/media insights before load."""
-    if df.empty:
-        return
-
-    missing_key = df[["page_id", "date", "post_id"]].isna().any(axis=1).sum()
-    if missing_key:
-        raise ValueError(
-            f"DQ failed: Facebook Page media insights data has {int(missing_key)} rows with missing keys."
-        )
-
-    invalid_dates = ((df["date"].isna()) | (df["date"] < MIN_HISTORICAL_DATE)).sum()
-    if invalid_dates:
-        raise ValueError(
-            f"DQ failed: Facebook Page media insights data has {int(invalid_dates)} rows with invalid dates."
-        )
-
-    metric_columns = [
-        "likes",
-        "comments",
-        "shares",
-        "reaction_like",
-        "reaction_love",
-        "reaction_wow",
-        "reaction_haha",
-        "reaction_sorry",
-        "reaction_anger",
-        "post_media_view",
-        "post_clicks",
-        "post_video_views",
-        "post_video_view_time",
-        "post_video_avg_time_watched",
-        "post_video_length",
-        "total_engagement",
-    ]
-    negative_metric = (
-        df[metric_columns]
-        .apply(lambda column: pd.to_numeric(column, errors="coerce").fillna(0) < 0)
-        .any(axis=1)
-        .sum()
-    )
-    if negative_metric:
-        raise ValueError(
-            f"DQ failed: Facebook Page media insights data has {int(negative_metric)} rows with negative metrics."
-        )
-
-    dup_ratio = _duplicate_ratio(df, ["post_id"])
-    if dup_ratio > 0:
-        raise ValueError(f"DQ failed: Facebook Page media insights duplicate post_id ratio {dup_ratio:.2%}.")
 
 
 def validate_first_deposit_dataframe(df: pd.DataFrame) -> None:
@@ -670,76 +271,42 @@ def validate_apple_install_dataframe(df: pd.DataFrame) -> None:
 
 
 
-def validate_all_depo_dataframe(df: pd.DataFrame) -> None:
-    """Reject duplicate dates, invalid counts and non-finite or negative amounts."""
+def _validate_daily_aggregate(df: pd.DataFrame, label: str, count_suffixes: tuple[str, ...]) -> None:
+    """Validate shared daily aggregate rules with source-specific count columns."""
     import numpy as np
 
     if df.empty:
         return
     if df["date"].isna().any() or (df["date"] < MIN_HISTORICAL_DATE).any():
-        raise ValueError("DQ failed: All Depo contains invalid dates.")
+        raise ValueError(f"DQ failed: {label} contains invalid dates.")
     if df["date"].duplicated().any():
-        raise ValueError("DQ failed: All Depo contains duplicate dates.")
+        raise ValueError(f"DQ failed: {label} contains duplicate dates.")
     for column in df.columns.drop("date"):
         values = pd.to_numeric(df[column], errors="coerce")
         if not np.isfinite(values).all() or (values < 0).any():
-            raise ValueError(f"DQ failed: All Depo has invalid values in {column}.")
-        if column.endswith("_qty") and (values % 1 != 0).any():
-            raise ValueError(f"DQ failed: All Depo requires whole counts in {column}.")
+            raise ValueError(f"DQ failed: {label} has invalid values in {column}.")
+        if any(column.endswith(suffix) for suffix in count_suffixes) and (values % 1 != 0).any():
+            raise ValueError(f"DQ failed: {label} requires whole counts in {column}.")
+
+
+def validate_all_depo_dataframe(df: pd.DataFrame) -> None:
+    """Reject duplicate dates, invalid counts and non-finite or negative amounts."""
+    _validate_daily_aggregate(df, "All Depo", ("_qty",))
 
 
 def validate_first_depo_dataframe(df: pd.DataFrame) -> None:
     """Reject duplicate dates, invalid counts and non-finite or negative amounts."""
-    import numpy as np
-
-    if df.empty:
-        return
-    if df["date"].isna().any() or (df["date"] < MIN_HISTORICAL_DATE).any():
-        raise ValueError("DQ failed: First Depo contains invalid dates.")
-    if df["date"].duplicated().any():
-        raise ValueError("DQ failed: First Depo contains duplicate dates.")
-    for column in df.columns.drop("date"):
-        values = pd.to_numeric(df[column], errors="coerce")
-        if not np.isfinite(values).all() or (values < 0).any():
-            raise ValueError(f"DQ failed: First Depo has invalid values in {column}.")
-        if column.endswith("_qty") and (values % 1 != 0).any():
-            raise ValueError(f"DQ failed: First Depo requires whole counts in {column}.")
+    _validate_daily_aggregate(df, "First Depo", ("_qty",))
 
 
 def validate_all_subscription_dataframe(df: pd.DataFrame) -> None:
     """Reject duplicate dates, invalid counts and non-finite or negative amounts."""
-    import numpy as np
-
-    if df.empty:
-        return
-    if df["date"].isna().any() or (df["date"] < MIN_HISTORICAL_DATE).any():
-        raise ValueError("DQ failed: All Subscription contains invalid dates.")
-    if df["date"].duplicated().any():
-        raise ValueError("DQ failed: All Subscription contains duplicate dates.")
-    for column in df.columns.drop("date"):
-        values = pd.to_numeric(df[column], errors="coerce")
-        if not np.isfinite(values).all() or (values < 0).any():
-            raise ValueError(f"DQ failed: All Subscription has invalid values in {column}.")
-        if (column.endswith("_qty") or column.endswith("_subscribers")) and (values % 1 != 0).any():
-            raise ValueError(f"DQ failed: All Subscription requires whole counts in {column}.")
+    _validate_daily_aggregate(df, "All Subscription", ("_qty", "_subscribers"))
 
 
 def validate_first_subs_dataframe(df: pd.DataFrame) -> None:
     """Reject duplicate dates, invalid counts and non-finite or negative amounts."""
-    import numpy as np
-
-    if df.empty:
-        return
-    if df["date"].isna().any() or (df["date"] < MIN_HISTORICAL_DATE).any():
-        raise ValueError("DQ failed: First Subs contains invalid dates.")
-    if df["date"].duplicated().any():
-        raise ValueError("DQ failed: First Subs contains duplicate dates.")
-    for column in df.columns.drop("date"):
-        values = pd.to_numeric(df[column], errors="coerce")
-        if not np.isfinite(values).all() or (values < 0).any():
-            raise ValueError(f"DQ failed: First Subs has invalid values in {column}.")
-        if (column.endswith("_qty") or column.endswith("_users")) and (values % 1 != 0).any():
-            raise ValueError(f"DQ failed: First Subs requires whole counts in {column}.")
+    _validate_daily_aggregate(df, "First Subs", ("_qty", "_users"))
 
 
 def validate_data_socmed_dataframe(df: pd.DataFrame) -> None:
